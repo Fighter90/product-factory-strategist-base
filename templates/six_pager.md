@@ -1,4 +1,21 @@
-# Стратегический меморандум (six-pager): <проект>
+# Six-pager для комитета: <проект>
+
+> По умолчанию — **6 Pager защиты Gate 1** (спецификация `SIX_PAGER_PROMPT_GATE.md`): шапка, Executive Summary,
+> Press Release, FAQ 1–6 с таблицами шаблона, источники по ГОСТ 7.0.100, приложения. Меморандум ниже —
+> `pfs export --six-pager --format memo`.
+
+| Раздел | Вопрос комитета | Источник в пакете данных |
+|---|---|---|
+| Executive Summary | Зачем документ и что просим у ревью? | choice, decisions, светофор |
+| Press Release | Как продукт объявят клиенту? | strategy, comms |
+| FAQ 1 | Проблема, масштаб, идея; Segment / Needs / Value proposition | situation, claims |
+| FAQ 2 | Польза, стратегия, почему сейчас; прогноз на 3 года без НДС | calculations, Excel |
+| FAQ 3 | Стейкхолдеры, опасения, обязательства | decisions (commitments) |
+| FAQ 4 | Риски: Blocking / Non blocking, план снижения | strategy, red team |
+| FAQ 5 | Гипотезы, критерии успеха, таймлайн, GATE2 date | validation, decisions |
+| FAQ 6 | Запросы до Gate 2, ресурсы, что если откажут | strategy (capabilities), costs |
+
+## Меморандум (`--format memo`)
 
 > Формат Amazon / Авито, оформление — ГОСТ 7.32. Полная спецификация — `SIX_PAGER_PROMPT.md`;
 > каркас собирает `pfs export --six-pager`, текст пишет субагент `six-pager-writer`, проверка —

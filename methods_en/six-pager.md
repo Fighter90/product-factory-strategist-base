@@ -1,11 +1,11 @@
 ---
 id: M-six-pager
 lang: en
-title: Six-pager — a strategy memo for a committee (Amazon / Avito, GOST 7.32 layout)
+title: Six-pager for a committee — the Gate 1 6 Pager (default), the Amazon memo in GOST 7.32 layout
 course: strategy
 sources: ["EN mirror of the RU methodology card M-six-pager (knowledge/methods/six-pager.md); original sources are listed in the RU card"]
 stages: [options, strategy, validation, review]
-tags: [report, six-pager, memo, committee, gost, excel]
+tags: [report, six-pager, gate, memo, committee, gost, excel]
 related: [M-market-sizing, M-traction-model, M-unit-economics, M-outcome-roadmap, M-success-metrics]
 ---
 
@@ -18,6 +18,25 @@ at the start of the meeting, with unlimited appendices. Numbers are computed in 
 (DOCX and PDF in GOST 7.32 layout).
 
 ## Essence
+**The default format is the Gate 1 6 Pager** (`six_pager_format: gate`, spec `SIX_PAGER_PROMPT_GATE.md`): six
+questions a product committee asks about a new project.
+
+| Section | Committee question | Required table |
+|---|---|---|
+| Executive Summary | Why this document and what do we ask the review for? | readiness traffic light (computed) |
+| Press Release | How will the product be announced? | — |
+| FAQ 1 | What problem, how big, what idea? | Segment / Needs / Value proposition |
+| FAQ 2 | Benefit, strategic fit, why now? | three-year forecast excluding VAT (Output / Input) |
+| FAQ 3 | Which stakeholders signed off, concerns, commitments? | Stakeholder department / Whom / Concerns |
+| FAQ 4 | Risks for customers and the company? | Risks / Blocking/Non blocking / Mitigation Plan |
+| FAQ 5 | Success criteria and the Gate 2 date? | Hypothesis / Verification method / Success criteria, timeline, GATE2 date |
+| FAQ 6 | Requests before Gate 2 and available resources? | — |
+
+Gate cycle: Gate 1 — idea described; Gate 2 (≤ 3 months) — hypothesis tested with fake doors and manual pilots;
+Gate 3 — minimum viable product; then scaling. Never invent stakeholder meetings: a role and its commitment, or
+"meeting not held" and a date.
+
+**The memo (`--format memo`)** — for the strategy of an existing product rather than defending a new one:
 The memo combines Amazon (prose; goals → tenets → state of the business → lessons → priorities; FAQ in the
 appendix; working-backwards press release) and Avito (approvals traffic light from analytics and finance,
 traction and financial model, "what we need to discuss", next review date). Layout follows GOST 7.32: ABSTRACT
