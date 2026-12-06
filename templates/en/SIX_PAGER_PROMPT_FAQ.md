@@ -1,5 +1,7 @@
 # Prompt Specification: Growth Strategy Six-Pager (Detailed, Reference Format)
 
+> Legacy FAQ-1…6 format (projects with `six_pager_format: faq`). The default is the Amazon/Avito memo with GOST 7.32 layout: `SIX_PAGER_PROMPT.md`.
+
 > 🇷🇺 Русская версия: knowledge/templates/SIX_PAGER_PROMPT.md
 
 > The canonical prompt the agent uses to assemble the growth strategy six-pager
@@ -112,6 +114,4 @@ per red-team hit) with alarm thresholds and a recorded action.
 - [ ] FAQ-6 — KPIs in two planes (business/product) with baseline, target, and action threshold.
 - [ ] At the bottom — source footnotes S### + URL.
 - [ ] No screenshots; no untagged numbers; RU and EN in sync.
-- [ ] Main text ≤ 3500 words; no verbatim pastes from 02–07; no undecoded service IDs.
-- [ ] `pfs check --six-pager` — 0 errors.
 - [ ] `pfs check --strict` — 0 errors, 0 warnings.
