@@ -3,6 +3,17 @@
 ## Quick answer
 3–5 lines: what is happening, the main explanation, how confident we are (grade A–D), what remains most unknown.
 
+## Market
+- Size and growth as ranges [C###]; 5–7 trends: trend → implication for the product; window and its deadline.
+
+## Competitors
+| Player / way (incl. do-nothing and DIY) | Advantage | Growth mechanics | Weakness | Risk to us |
+|---|---|---|---|---|
+
+## Segments
+| Segment | Who | Size [C###] | Job (JTBD) | Today's solution | Entry barrier |
+|---|---|---|---|---|---|
+
 ## What we know
 ### <Question Q1>
 - A statement with a number, a unit and a period [C001] (grade B)

@@ -1,64 +1,69 @@
 ---
 id: M-six-pager
 lang: en
-title: Six-pager — a six-page strategy report with Excel appendices
+title: Six-pager — a strategy memo for a committee (Amazon / Avito, GOST 7.32 layout)
 course: strategy
 sources: ["EN mirror of the RU methodology card M-six-pager (knowledge/methods/six-pager.md); original sources are listed in the RU card"]
 stages: [options, strategy, validation, review]
-tags: [report, six-pager, committee, excel]
+tags: [report, six-pager, memo, committee, gost, excel]
 related: [M-market-sizing, M-traction-model, M-unit-economics, M-outcome-roadmap, M-success-metrics]
 ---
 
 # Six-pager
 
-## When to apply
-When a recommendation is defended before a committee/leadership: a compact (≈6 substantive pages) document is needed in a fixed structure, where each section answers a known question and the numbers are computed in Excel appendices rather than "in thin air". In the agent it is assembled by the command `pfs export --six-pager`.
+## When to use
+When a recommendation is defended before a committee: a self-sufficient document of ≈6 body pages, read silently
+at the start of the meeting, with unlimited appendices. Numbers are computed in Excel appendices. In the agent:
+`pfs export --six-pager` → `six-pager-writer` subagent → `pfs check --six-pager` to 0 errors → `pfs finish`
+(DOCX and PDF in GOST 7.32 layout).
 
 ## Essence
-Six FAQ sections, each an answer to the decision-maker's question:
+The memo combines Amazon (prose; goals → tenets → state of the business → lessons → priorities; FAQ in the
+appendix; working-backwards press release) and Avito (approvals traffic light from analytics and finance,
+traction and financial model, "what we need to discuss", next review date). Layout follows GOST 7.32: ABSTRACT
+(5–15 keywords, ≤ 850 characters), CONTENTS, INTRODUCTION, numbered sections, CONCLUSION, REFERENCES ([N]),
+APPENDIX A, B…
 
-| Section | The reader's question | What serves as input (data, not prose) |
-|---|---|---|
-| FAQ-1 | What is happening on the market, who are the competitors, what is the challenge? | numbers and tensions from `02_situation.md` — written anew per the reference 1.1–1.2, not pasted in |
-| FAQ-2 | Who are the users, what are their pains along the journey? | segments/personas from the situation or strategy — tables 2.1–2.2 of the reference |
-| FAQ-3 | Which initiatives are proposed and why exactly those? | options, objections and the recommendation from `03_options.md` — rewritten into the "driver → directions → calculation" construction |
-| FAQ-4 | What exactly does each initiative consist of? | tactics: Focus → Needs & desires → Solutions — the reference matrix |
-| FAQ-5 | How will it be implemented and how will we know it worked? | `06_validation_plan.md` + the initiatives' plan/contribution — sections 5.x of the reference |
-| FAQ-6 | By which metrics do we measure success? | business and product metrics with formulas |
+| Section | Committee question |
+|---|---|
+| INTRODUCTION | What is the problem, what do we propose, what decision do we ask for and at what cost? |
+| 1 Press release | What does success look like for the customer? |
+| 2 Goals · 3 Tenets | What changes in numbers by when; how do we settle priority disputes? |
+| 4 State of the business · 5 Lessons | Market, competitors, segments, journey; what we know, got wrong, don't know |
+| 6 Strategic priorities | Which option and why, what we build, which capabilities we need, in what order |
+| 7 Traction and economics · 8 Metrics | What it brings, under which assumptions; how we know it works |
+| 9 Risks · 10 What to discuss · 11 Next review | What can go wrong; the decision requested; when we return |
 
-The document is **written per the reference** `knowledge/templates/SIX_PAGER_PROMPT.md` (numbered sub-items 1.1, 2.1…, mandatory tables, a "Conclusion (inference)" in every FAQ), not assembled by pasting documents 02/03/04/06 — those serve as sources of data and claims. See the card `M-six-pager-etalon` (a "good/bad" breakdown per FAQ).
-
-Structure rules: the initiatives' contribution to the result sums to 100%; every initiative has strong objections; "keep as is" and "shut the direction down" are present as full-fledged alternatives; a competitor table "advantage → risk for us"; tactics tied to needs, not to features.
+The document is written per the benchmark spec `knowledge/templates/en/SIX_PAGER_PROMPT.md` from the data pack
+only. A good/bad walkthrough per block (market, segments, initiatives, tactics, plan, metrics) — the
+`M-six-pager-etalon` map. The legacy
+FAQ-1…6 format — `SIX_PAGER_PROMPT_FAQ.md` (projects with `six_pager_format: faq`).
 
 ## Procedure (agent)
-1. Wait for documents 02/03/04/06 to be ready — they are the source of numbers and claims, but not the structure of the document
-   (see the skill `six-pager` and the card `M-six-pager-etalon`).
-2. Collect parameters from the claims registry in `projects/<slug>/calcs.json` (every value → C###).
-3. With a background subagent: `pfs calc all` → `outputs/attachments/*.xlsx` (unit economics, growth model,
-   cohorts, market size; an "Input" sheet with editable parameters, calculations as formulas).
-4. `pfs export --six-pager` → the skeleton `outputs/SIX_PAGER.md`; elaborate each FAQ per the reference
-   `knowledge/templates/SIX_PAGER_PROMPT.md` (numbered sub-items, tables, "Conclusion"), not by pasting 02/03/04/06.
-5. `pfs check` with no new errors; show the lead the list of appendices and what can be edited in them.
+1. 02/03/04/06 and calcs.json are ready; `pfs calc all` → Excel appendices.
+2. `pfs export --six-pager` → data pack and skeleton with slots, traffic light, unit economics, tactics matrix, KPIs.
+3. The `six-pager-writer` subagent fills the slots; loop `pfs check --six-pager` to 0 errors.
+4. `pfs finish` → DOCX and PDF in GOST 7.32 layout (Times New Roman 12 pt, 1.5 spacing, margins 30/15/20/20 mm).
 
 ## Template / checklist
-See `knowledge/templates/six_pager.md`. Quality checklist:
-- [ ] every section answers "its own" question, not retells the neighboring one;
-- [ ] numbers only with [C###]/[S###]; values in the text match the Excel;
-- [ ] every initiative has objections and a contribution to the result (the sum = 100%);
-- [ ] metrics with formulas, units, period and target value;
-- [ ] a validation plan: comparison base, time frame, counter-metrics, criteria to continue/change/stop.
+See `knowledge/templates/en/six_pager.md` and `SIX_PAGER_PROMPT.md`. Checklist:
+- [ ] the introduction is self-sufficient: problem, proposal, the ask;
+- [ ] goals as a table (baseline → target → date), 4–6 tenets "we choose X even when Y";
+- [ ] options include keep-as-is and exit; the strongest objection is answered;
+- [ ] initiative contribution = 100 %; the quarterly traction model matches Excel;
+- [ ] risk register with early signals; next review date; ≥ 8 FAQ questions in appendix A.
 
-## Common mistakes
-- "Nice text without calculations": numbers without a model and a source — the reader cannot verify them.
-- Tactics without needs: a feature list instead of "pain → mechanic → expected effect".
-- An overfilled FAQ-1: market history instead of answering "what does this change for the decision".
-- Metrics without a comparison base and a time frame — "we will grow loyalty" is not testable.
-- Excel with "dead" numbers instead of formulas: an assumption cannot be probed.
+## Typical mistakes
+- "Beautiful prose without calculations": numbers without a model or source.
+- An introduction retelling the market instead of stating the ask.
+- A traffic light rewritten to "green" by hand despite open gaps and check errors.
+- Detail in the body instead of appendices: the document grows beyond six pages.
+- Metrics without a baseline and a date.
 
-## Questions that can change the decision
-- What is each initiative's contribution to the target metric, and what is it based on?
-- What would have to happen for us to abandon the initiative (a stopping criterion)?
+## Questions that could change the decision
+- What does each initiative contribute to the target metric and on what basis?
+- What would make us drop an initiative (stop criterion)?
 - Which number in the model is the most fragile, and what would confirm it most cheaply?
 
-## Related cards
+## Related maps
 [[M-market-sizing]], [[M-traction-model]], [[M-unit-economics]], [[M-outcome-roadmap]], [[M-success-metrics]]

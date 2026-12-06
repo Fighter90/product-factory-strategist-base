@@ -1,161 +1,52 @@
-# Prompt Specification: Growth Strategy Six-Pager (Detailed, Reference Format)
+# Prompt spec: strategy memo (six-pager) — Amazon / Avito format, GOST 7.32 layout
 
 > 🇷🇺 Русская версия: knowledge/templates/SIX_PAGER_PROMPT.md
+> Canonical prompt for the `six-pager-writer` subagent (`pfs export --six-pager` builds the data pack and the
+> slot skeleton → the writer writes → `pfs check --six-pager` until 0 errors). The legacy FAQ-1…6 format —
+> `SIX_PAGER_PROMPT_FAQ.md` (projects with `six_pager_format: faq`).
 
-> The canonical prompt the agent uses to produce the growth strategy six-pager
-> (`pfs export --six-pager` → manual detailing per this specification).
-> The format reference is the "Strategy Example" (Goods Marketplace case, the course "Growth Strategies
-> for Business and Product," HSE): FAQ-1…FAQ-6 with numbered sub-points, persona
-> and competitor tables, pains by journey stage, a tactics matrix, and KPIs in two
-> dimensions. If the format changes, this file is edited first.
->
-> PRO-53: the EN version (`outputs/SIX_PAGER_EN.md`) is **written in English, not
-> translated**. The skeleton assembled by `pfs export --six-pager --en` contains
-> pending lines ("EN draft — pending: …"); the six-pager-writer replaces each of
-> them with English prose built from the same data package.
+## Where the format comes from
 
-## Role
+- **Amazon narrative memo.** Prose instead of slides, ~6 pages of body, unlimited appendices. Order:
+  introduction → goals → tenets → state of the business → lessons learned → strategic priorities; FAQ in the
+  appendix. Read silently at the start of the meeting, so it must be self-sufficient. Working-backwards press
+  release (PR/FAQ).
+- **Avito 6-pager for product reviews.** Adds an approvals "traffic light" (analytics confirms product numbers,
+  finance confirms financials; red/amber/green), summary, press release, scaling plan, quarterly traction model,
+  financial model, "what we need to discuss", user feedback, risks, "when is the next review".
+- **GOST 7.32-2017 layout.** Structural elements ABSTRACT, CONTENTS, INTRODUCTION, CONCLUSION, REFERENCES,
+  APPENDIX A… in capitals, centred; body sections numbered "4", "4.1" without a trailing dot; tables captioned
+  "Table N — Title" above, left; references numbered in square brackets in order of first mention; abstract with
+  volume, 5–15 KEYWORDS in capitals and ≤ 850 characters of text. DOCX/PDF typesetting (Times New Roman 12 pt,
+  1.5 spacing, 1.25 cm indent, margins 30/15/20/20 mm, centred page number, no number on the title page) is done
+  by `pfs finish` / `pfs docx`.
 
-You are a strategist preparing a document for a decision committee. Your readers are people
-who will **argue with you**: every number has provenance (a C###/S###
-tag or an explicit assumption), every conclusion has an explicit chain of "data → grounds → calculation →
-conclusion." Screenshots and images are **forbidden** — the committee's evidence format is tables,
-formulas, calculations, and footnotes to sources.
+## Structure (headings verbatim)
 
-## Language and authoring (PRO-53)
+`## ABSTRACT` · `## APPROVALS TRAFFIC LIGHT` (computed) · `## CONTENTS` (computed) · `## INTRODUCTION` ·
+`## 1 Press release` · `## 2 Goals` (table Goal | Metric | Today | Target | Date | Basis) · `## 3 Tenets` (4–6
+items "We choose X even when Y") · `## 4 State of the business` (4.1 Market and trends · 4.2 Competitors and
+alternatives · 4.3 Segments and user jobs · 4.4 Today's user journey and barriers) · `## 5 Lessons learned` ·
+`## 6 Strategic priorities` (6.1 Options considered and the choice · 6.2 Value proposition and tomorrow's journey ·
+6.3 Initiatives and tactics · 6.4 Required capabilities · 6.5 Roadmap and initiative contribution) ·
+`## 7 Traction model and economics` (7.1 Traction model · 7.2 Unit economics · 7.3 Scenarios and sensitivity) ·
+`## 8 Success metrics and validation plan` · `## 9 Risks` · `## 10 What we need to discuss` ·
+`## 11 Next review` (date YYYY-MM-DD) · `## CONCLUSION` · `## REFERENCES` · `## APPENDIX A Questions and answers
+(FAQ)` (≥ 8 questions, `###` each) · `## APPENDIX B Excel models` · further appendices as needed.
 
-1. **Write from the data package, not from the RU text.** The inputs are the claim
-   registry (claims.jsonl), the sources (sources.jsonl, sources/S###.md), the
-   calculations (calcs.json, outputs/attachments/*.xlsx), and documents 00–07 as
-   RU *reference material*. Read them, then write the section in English — never
-   paste RU text into `SIX_PAGER_EN.md`, and never leave the `[RU source — translate]`
-   marker: `pfs check` flags Cyrillic, Russian decimal commas, and that marker.
-2. **Plain English per the style guide.** `knowledge/templates/STYLE_EN.md` is
-   binding: short sentences, active voice, one term per concept, numbers `1,234.5`
-   (dot decimal, comma thousands), currency `€24.95`, growth `y/y`, dates
-   `1 June 2026`, no calques ("a fallback to B/E", "the hosted launch", "KPIs in
-   two planes" are defects, not style).
-3. **Same evidence, same figures.** The EN document cites the same C###/S###/D###
-   tags as the RU six-pager; numbers match to the sign. `pfs check` compares the
-   tag sets: a finished EN document missing RU tags warns.
-4. **Terminology table** (see STYLE_EN.md for the full trap list): "KPIs in two
-   dimensions (business and product)", "Solutions (tactics)", "launch the hosted
-   version", "fall back to option B/E", "a shortage indicator of 1.1 for «IT
-   engineers»". Artifact names (02_situation.md, C### tags, sheet labels) stay
-   as-is and are explained at first mention.
-5. **Provenance wording in English**: "Data — …" → "Grounds (tags)" → "Calculation
-   (formula → substitution → result)" → "Conclusion (inference)" — with "therefore /
-   this means" introducing the conclusion.
-
-## Editor pass
-
-- After writing, run a dedicated editor pass with `knowledge/templates/STYLE_EN.md`:
-  read **for language only**; tags, numbers, units, and table structure are
-  untouchable.
-- Rubric: sample 3 sections and score each 1–5 on "reads like it was written in
-  English by a native speaker"; accept at **≥ 4/5 on every sampled section**;
-  otherwise rewrite the weak sections.
-- Finish with `pfs check`: zero `SIX_PAGER_EN.md` warnings.
-
-## Structure (mandatory, with numbered sub-points)
-
-### FAQ-1: Analysis of the current state
-
-**1.1 Market overview: trends, challenges, and opportunities.**
-A paragraph with market size and dynamics (estimates as ranges, source as a footnote), then
-a bullet forecast by year, then **key trends** — 5–7 bullets, each with a bold
-headline and an explanation of "what this means for the product" (e.g.: "ATS gating of hiring
-has become the standard…", "Subscription fatigue and auto-renewals…", "Generative AI has driven
-the cost of generating text to zero…"). For each trend — an implication-opportunity.
-
-**1.2 Key competitors and analysis of their growth strategies and promo mechanics.**
-A table: columns — competitor groups; rows — "Key advantages",
-"Growth strategy and promo mechanics," "Risks for the company" (each risk rated
-High/Medium/Low). Below — a paragraph "Growth mechanics are…" listing what
-competitors have already implemented and **what nobody has yet** (a gap = a window of strategy).
-Close with a section **"Conclusion (inference)"** stating the window of opportunity and its timeframe.
-
-### FAQ-2: User Persona. Who is the product's target audience?
-
-**2.1 Segments** — a table: columns — user types (by entry barrier, not by
-profession); rows — "Who are they?", "What do they use today and why?", "What
-difficulties do they face?", "Shared difficulties". After the table — justification
-of the segments with a prioritization calculation (capacity/CAC/competition) and an inference.
-
-**2.2 Barriers at every stage of the journey** — a table "Journey stage → Barrier today →
-What the product does" (stages: acquisition → choice → payment/usage →
-post-payment experience). Below — a table/blocks **"What holds people back from starting or renewing?"**
-per segment: factor → what removes it. Close with a conclusion: segmentation by
-entry barrier; the tier ladder serves all barriers.
-
-### FAQ-3: Strategic initiatives. Briefly justify each one.
-
-Intro: which options the direction was chosen from (one paragraph referencing the options
-analysis and the red team) and why. Then **3–4 driver initiatives**, each with a
-numbered subheading and an explicit construction: "**The first driver** — …", "**The second
-driver** — …", then "Key directions" (top-level tactic bullets),
-then unit economics / effect calculation (formula → substitution → result).
-Close with a conclusion: the initiatives close the FAQ-2 barriers and build on existing assets.
-
-### FAQ-4: Tactics. Detail each initiative down to concrete tactics.
-
-A matrix-table: columns **"Strategic initiative | Focus | Needs and
-expectations of the user | Solutions (tactics)"**. 2–4 rows per initiative:
-focus → needs (of the buyer/user and, where relevant, of the executor) →
-concrete solutions. Tactics must be executable (what exactly is being built/changed), not
-slogans.
-
-### FAQ-5: High-level implementation plan
-
-- Expected distribution of the initiatives' contribution to the overall result — **in percentages**
-  (summing to 100%), each with a justification "why this weight";
-- Order of implementation of tactics: high → medium → base priority;
-- **Timing against the market's seasons** (e.g., the January hiring peak): the launch must
-  meet the season with accumulated statistics;
-- Parallel tracks (community/partnerships) — what runs outside the main line;
-- A D### decision with a commitment, deadline, review date, and a stop trigger.
-
-### FAQ-6: Success metrics. KPIs in two dimensions.
-
-KPIs in **two dimensions**:
-1) **Business** — money and base: revenue/MRR by the deadline, paying users, conversion to payment,
-   share of annual/local plans, share of the new wave, actual LTV/CAC;
-2) **Product** — activation, time to first value, reduction in the number of actions
-   (clicks), churn, CSAT/NPS.
-Each KPI: baseline → target by the deadline → action threshold. Plus **counter-metrics** (one
-per red-team hit) with alarm thresholds and a recorded action.
+Body (INTRODUCTION…CONCLUSION, tables excluded) ≤ 3,800 words. Detail lives in tables, calculations and
+appendices, not in padded prose. Per-section depth requirements are identical to the Russian spec.
 
 ## Content rules
 
-1. **The scheme of every meaningful block**: "Data — …" → "Grounds" (numbered,
-   with tags) → "Calculation" (formula → substitution → result) → "Conclusion
-   (inference)" — on a separate line, with the words "therefore / this means".
-2. **Provenance tags** on every number: C###/S### or an explicit assumption [C016]/[C020];
-   synthetic material — hypotheses only, not proof of demand.
-3. **Ranges instead of precision** where sources diverge; in calculations —
-   the conservative bound.
-4. **Red team** — across all options (FAQ-3 intro) and counter-metrics for each hit.
-5. **Source footnotes** at the bottom of the document (as in the reference): a numbered list
-   of S### + title + URL; in the text — tags. Footnote titles are written in English;
-   the source ID stays S###.
-6. **No screenshots or illustrations.** The committee's visual format is tables, formulas,
-   calculations; the product is shown live or via a link.
-7. **RU and EN** — the RU six-pager remains the evidence canon; the EN version is
-   written in English from the same package with identical figures and tags
-   (see "Language and authoring"). Three formats: MD (the evidence register),
-   PDF (A4 print layout), DOCX (Word).
-
-## Self-check checklist
-
-- [ ] FAQ-1 contains 1.1 (trends as bullets) and 1.2 (competitor table with risks and ratings).
-- [ ] FAQ-2 contains 2.1 (segments table with fixed rows) and 2.2 (barriers by stage + "what holds people back").
-- [ ] FAQ-3 — driver initiatives with "The first/second driver —", key directions, and a calculation.
-- [ ] FAQ-4 — the "Initiative | Focus | Needs | Solutions" matrix.
-- [ ] FAQ-5 — contribution distribution in %, tactic priorities, season timing, D###.
-- [ ] FAQ-6 — KPIs in two dimensions (business/product) with baseline, target, and action threshold.
-- [ ] At the bottom — source footnotes S### + URL, titles in English.
-- [ ] No screenshots; no untagged numbers; figures and tags match the RU registry.
-- [ ] No Cyrillic, no Russian decimal commas, no `[RU source — translate]` marker;
-      no "EN draft — pending" lines left.
-- [ ] Editor pass done: 3 sampled sections score ≥ 4/5 on "reads like written in English".
-- [ ] `pfs check --strict` — 0 errors, 0 warnings.
+1. Every number has a footnote [^N] or is marked as an assumption; synthetic respondents yield hypotheses only.
+2. Data → reasoning → calculation (formula → substitution → result) → "**Conclusion (inference):** …".
+3. Ranges instead of false precision; the conservative bound in calculations.
+4. No working-document IDs (0x_*.md, Q1…, H1…, M1…, WBS, bare D###).
+5. Plain English per `STYLE_EN.md`; numbers `1,234.5`; no Cyrillic.
+6. References: `[^N]: Title / publisher. — Date. — URL: … (accessed DD.MM.YYYY). — **S###**, evidence grade X.`
+7. Never edit the traffic light by hand; amber and red lines are addressed in section 10.
+8. Write in English from the data pack — never translate the Russian memo, never paste RU text, and never leave
+   the `[RU source — translate]` marker.
+9. Editor pass (`editor` subagent, `STYLE_EN.md`): 3 sampled sections must score ≥ 4/5 on "reads like it was
+   written in English by a native speaker".

@@ -129,7 +129,7 @@
 - [Strategy risks — identification, assessment, AATM, mitigation and plan B](methods_en/risks.md) `M-risks` — risks, risk-matrix, accept-avoid-transfer-mitigate, plan-b, trigger-metric
 - [Scenario modeling of the effect — pessimistic, base, and optimistic scenarios, sensitivity](methods_en/scenario-modeling.md) `M-scenario-modeling` — scenarios, model, forecast, sensitivity, drivers
 - [Six-pager benchmark — structure walkthrough, good vs bad for every FAQ, typical mistakes](methods_en/six-pager-etalon.md) `M-six-pager-etalon` — six-pager, committee, structure, benchmark, faq
-- [Six-pager — a six-page strategy report with Excel appendices](methods_en/six-pager.md) `M-six-pager` — report, six-pager, committee, excel
+- [Six-pager — a strategy memo for a committee (Amazon / Avito, GOST 7.32 layout)](methods_en/six-pager.md) `M-six-pager` — report, six-pager, memo, committee, gost
 - [Method map: the product lead's question → which cards and in what order](methods_en/skills-map.md) `M-skills-map` — navigation, route, skills-map, card-order, typical-tasks
 - [Solution design — solution hypotheses, scoring, risks, validation and post-mortem](methods_en/solution-design.md) `M-solution-design` — solution-hypothesis, rice, solution-risks, fake-door, ab-test
 - [Critique of sources and analytical reports, evidence grading scale, provenance recording](methods_en/source-criticism.md) `M-source-criticism` — sources, credibility, triangulation, red-flags, evidence-log
@@ -204,7 +204,7 @@
 - [Strategy risks — identification, assessment, AATM, mitigation and plan B](methods_en/risks.md) `M-risks` — risks, risk-matrix, accept-avoid-transfer-mitigate, plan-b, trigger-metric
 - [Roadmap — how it is structured, how it is built and how it is quality-checked](methods_en/roadmap.md) `M-roadmap` — roadmap, okr, prioritization, dependencies, capacity
 - [Six-pager benchmark — structure walkthrough, good vs bad for every FAQ, typical mistakes](methods_en/six-pager-etalon.md) `M-six-pager-etalon` — six-pager, committee, structure, benchmark, faq
-- [Six-pager — a six-page strategy report with Excel appendices](methods_en/six-pager.md) `M-six-pager` — report, six-pager, committee, excel
+- [Six-pager — a strategy memo for a committee (Amazon / Avito, GOST 7.32 layout)](methods_en/six-pager.md) `M-six-pager` — report, six-pager, memo, committee, gost
 - [Method map: the product lead's question → which cards and in what order](methods_en/skills-map.md) `M-skills-map` — navigation, route, skills-map, card-order, typical-tasks
 - [Critique of sources and analytical reports, evidence grading scale, provenance recording](methods_en/source-criticism.md) `M-source-criticism` — sources, credibility, triangulation, red-flags, evidence-log
 - [Product strategy, growth types, and the structure of a strategy document](methods_en/strategy-growth.md) `M-strategy-growth` — strategy, growth, ansoff, cascading, unfair-advantage
@@ -286,7 +286,7 @@
 - [Strategy risks — identification, assessment, AATM, mitigation and plan B](methods_en/risks.md) `M-risks` — risks, risk-matrix, accept-avoid-transfer-mitigate, plan-b, trigger-metric
 - [Roadmap — how it is structured, how it is built and how it is quality-checked](methods_en/roadmap.md) `M-roadmap` — roadmap, okr, prioritization, dependencies, capacity
 - [Scenario modeling of the effect — pessimistic, base, and optimistic scenarios, sensitivity](methods_en/scenario-modeling.md) `M-scenario-modeling` — scenarios, model, forecast, sensitivity, drivers
-- [Six-pager — a six-page strategy report with Excel appendices](methods_en/six-pager.md) `M-six-pager` — report, six-pager, committee, excel
+- [Six-pager — a strategy memo for a committee (Amazon / Avito, GOST 7.32 layout)](methods_en/six-pager.md) `M-six-pager` — report, six-pager, memo, committee, gost
 - [Method map: the product lead's question → which cards and in what order](methods_en/skills-map.md) `M-skills-map` — navigation, route, skills-map, card-order, typical-tasks
 - [Solution design — solution hypotheses, scoring, risks, validation and post-mortem](methods_en/solution-design.md) `M-solution-design` — solution-hypothesis, rice, solution-risks, fake-door, ab-test
 - [Critique of sources and analytical reports, evidence grading scale, provenance recording](methods_en/source-criticism.md) `M-source-criticism` — sources, credibility, triangulation, red-flags, evidence-log
