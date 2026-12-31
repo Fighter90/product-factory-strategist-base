@@ -38,5 +38,27 @@ You are taking a feature or a product to market; you are planning a quarter of l
 - Metrics assigned after the launch — success is indistinguishable from noise, there is nothing to compare against.
 - Everything is a T2: the audience disables notifications, nobody reads the changelog, the signal of big launches gets diluted.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+The launch goal is 500 payers in two months. At 2% conversion you need 25,000 visitors. The own list: 8,000 emails, 20% click, that is 1,600. Partners promise 6,000. The remaining 17,400 come from ads at 40 per click: 696,000 for 348 payers, or 2,000 per customer. If a customer brings 1,500, ads lose money and the goal is out of reach at this conversion. Better to learn that now than after the press release. Decision: first the list and partners, 152 payers, check conversion, and only then spend on ads.
+
+## When it does not fit
+- The product has not been checked on first customers: a loud launch speeds up disappointment.
+- A small improvement ships: an in-product message is enough.
+- Support is not ready for the flow.
+
+## Quality criteria
+- The goal is broken down by channel with numbers.
+- Customer cost is compared with customer income.
+- There are "go" and "postpone" conditions.
+- People are assigned for the first week after launch.
+
 ## Links
 Launch tiers are planned on the `M-roadmap` calendar, launch metrics are read through `M-product-metrics`, audiences and barriers come from `M-cjm`.
+
+## Sources
+- [The Amazon Working Backwards PR/FAQ Process - Working Backwards](https://workingbackwards.com/concepts/working-backwards-pr-faq-process/)
+- [Agile delivery - Service Manual - GOV.UK](https://www.gov.uk/service-manual/agile-delivery)
+
+Links opened and checked on 31.12.2026.

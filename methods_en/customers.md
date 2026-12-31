@@ -11,7 +11,7 @@ related: [M-strategy-growth, M-external-environment, M-competitors, M-goals-driv
 
 # Customers and segments — who the customer is, how to segment, and how to choose the target segment
 
-## When to use
+## When to apply
 When you need to answer: "exactly whom are we growing for, what are we willing to give up for them, and on what basis was this choice made." The map is needed before competitor analysis (competitors are defined through the choice of customer) and before goals and bets. The output — a segmentation, choice criteria with scores, and a recorded deliberate rejection of the remaining segments.
 
 ## Core idea
@@ -83,6 +83,22 @@ Do not sum mechanically: first cut by confidence and reachability (low confidenc
 - **Habit underestimated**: "convenience" is often subjective (residents of the capital consider one service more convenient, other regions another): switching hurts, and the new thing seems inconvenient.
 - **A loud story instead of scale**: a single large client or a vivid interview presented as a segment.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A school e-diary. Thirty teachers and 600 parents use it, the school pays 240,000 a year, the head decides, and a data protection officer can block the deal. For three months the team improved the teacher's screen and contracts did not grow. The last nine refusals: five "no data storage agreement", two price, two no answer. One document for the officer closes more refusals than any screen. So the customer card has four roles with different jobs, and the first line of the monthly plan is a document pack.
+
+## When it does not fit
+- The buyer, user and decision-maker are one person: a job description is enough.
+- There are no customers and no market chosen: start with segments.
+- You need revenue segmentation, not roles.
+
+## Quality criteria
+- Those who pay, use, decide and can veto are named.
+- Reasons for refusal come from real deals.
+- For each role it is written what they lose if nothing changes.
+- Hypotheses about people are separated from what they said.
+
 ## Questions that can change the decision
 - Who exactly will say "yes" or "no" to our product, and what guides them?
 - Is the focus segment large and resilient enough to hit goal B (check against the SOM from `M-external-environment`)?
@@ -91,5 +107,11 @@ Do not sum mechanically: first cut by confidence and reachability (low confidenc
 - How quickly can the choice be validated in a cheap way (interviews with 8–12 representatives, a fake door, a pilot) before major investment?
 - Which data about this segment does the company already have, and which needs to be bought/collected?
 
-## Related cards
+## Related maps
 [[M-strategy-growth]], [[M-external-environment]], [[M-competitors]], [[M-goals-drivers-bets]], [[M-jtbd]], [[M-cjm]], [[M-research-types]], [[M-in-depth-interviews]], [[M-quant-methods]], [[M-market-sizing]]
+
+## Sources
+- [Jobs to Be Done Theory — Christensen Institute](https://www.christenseninstitute.org/theory/jobs-to-be-done/)
+- [Value Proposition Canvas – Download the Official Template](https://www.strategyzer.com/library/the-value-proposition-canvas)
+
+Links opened and checked on 31.12.2026.

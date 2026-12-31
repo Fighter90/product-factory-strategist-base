@@ -76,6 +76,22 @@ Checklist: the job is described through context–motivation–outcome, not thro
 - Requiring registration/payment before the aha moment; assuming one aha moment for all segments.
 - Ignoring that the customer will not talk about fears without emotional contact.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+People buy a running app. Ten talks about the day of purchase: four bought after a doctor's visit, three before a race, two for company, one because of a discount. Nobody said "I want to run". The first group's job is "not to fear for my heart", and the competitors here are a heart-rate monitor and walking, not apps. They need a calm pace and a report for the doctor, while a friends' ranking gets in the way. For the second group it is the opposite. One feature, "challenge a friend", helps two of ten and scares four. So we choose one job for the first release, not the portrait "runner aged 25–40".
+
+## When it does not fit
+- The buyer follows a mandatory specification.
+- A small improvement inside a clear scenario.
+- Nobody has recently bought or quit: recalling the distant past is useless.
+
+## Quality criteria
+- The job is described by a situation and a result, without the product name.
+- It comes from stories of a real choice.
+- What the person uses now instead of you is named.
+- Forces against switching are there: habit and fear.
+
 ## Questions that can change the decision
 - Which jobs does the segment really hire now, and what is it dissatisfied with?
 - Are we competing for the same job, or is there an earlier/higher job?
@@ -85,3 +101,9 @@ Checklist: the job is described through context–motivation–outcome, not thro
 
 ## Related maps
 [[M-customers]], [[M-problem-design]], [[M-solution-design]], [[M-mvp-pilots]], [[M-in-depth-interviews]], [[M-interview-analysis]], [[M-usp]], [[M-cjm]], [[M-research-types]], [[M-competitors]], [[M-product-metrics]]
+
+## Sources
+- [Jobs to Be Done Theory — Christensen Institute](https://www.christenseninstitute.org/theory/jobs-to-be-done/)
+- [User Interviews 101 — NN/G](https://www.nngroup.com/articles/user-interviews/)
+
+Links opened and checked on 31.12.2026.

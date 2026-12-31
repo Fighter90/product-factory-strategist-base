@@ -115,6 +115,22 @@ Automated checks (reproducible):
 - A hardcoded Lifetime > 3 years or 1/churn with negligible churn.
 - Mixing Gross and Net margin: salaries, rent, development and marketing itself (it is in CAC) are not part of CM/Gross Margin.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A customer pays 1,000 a month, margin is 60%, 8% leave monthly: value is 600 / 0.08 = 7,500. Average acquisition costs 3,000, a ratio of 2.5, payback in 5 months. It seems you can add advertising. Split the average: 800 customers came by referral at 1,500, 200 from ads at 9,000. Ads lose money: 7,500 against 9,000. Every next unit of budget goes exactly there, so decide by the last channel, not the average. Do not raise the budget until acquisition from ads falls below 5,000.
+
+## When it does not fit
+- Fewer than thirty customers: there is nothing to compute churn from.
+- Income is one-off and project-based: count project profit.
+- You need the whole company's profit.
+
+## Quality criteria
+- Value is calculated from margin, not revenue.
+- Channels and segments are shown separately.
+- Payback time is compared with the cash available.
+- Churn comes from cohorts, not from a lucky month.
+
 ## Questions that can change the decision
 - What share of revenue comes from repeat purchases, and what from the first one?
 - Do ARPU/margin change with cohort age (then method 2 is needed)?
@@ -122,5 +138,11 @@ Automated checks (reproducible):
 - How sensitive is CAC to scale (a growing budget → a rising price of a customer)?
 - Does the new unit cannibalize existing revenue ([[M-cannibalization]])?
 
-## Related cards
+## Related maps
 [[M-traction-model]], [[M-monetization]], [[M-benchmarking]], [[M-cannibalization]], [[M-market-sizing]], [[M-product-metrics]], [[M-loyalty-metrics]], [[M-model-validation]], [[M-model-topdown-bottomup]]
+
+## Sources
+- [SaaS Metrics 2.0 - A Guide to Measuring and Improving what Matters - For Entrepreneurs](https://www.forentrepreneurs.com/saas-metrics-2/)
+- [16 Startup Metrics — Andreessen Horowitz](https://a16z.com/16-startup-metrics/)
+
+Links opened and checked on 31.12.2026.

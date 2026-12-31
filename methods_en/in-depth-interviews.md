@@ -127,6 +127,22 @@ A guide is good if: there is a logic; all the questions are open; every question
 - Interpreting "on the fly" and labelling before the analysis.
 - A conclusion about prevalence from a small series.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A bad question: "Would you use a meal planner?" Eleven of twelve say yes. A good one: "Tell me how you decided what to cook yesterday." Seven of twelve ordered delivery, two ate leftovers, three planned, and for all three the plan was a list on the fridge. New themes by interview: 6, 4, 3, 1, 1, 0, 0; after the fifth almost nothing new appears, so you may stop within this group. But all seven live without children: for families saturation must be found again, those are different conversations.
+
+## When it does not fit
+- You need a share or a frequency: interviews will not give it.
+- The behaviour is visible in data: look there first.
+- You want to hear confirmation, not a story.
+
+## Quality criteria
+- Questions are about a past case, not a future wish.
+- The selection group is described and those excluded are named.
+- There is a recording or verbatim notes and consent.
+- It is stated at which interview new themes stopped.
+
 ## Questions that can change the decision
 - Do we need the cause (quality) or the scale (quantity)? If scale — interviews only as a first stage.
 - How homogeneous is the audience: how many separate groups must be surveyed (10 per each)?
@@ -137,3 +153,9 @@ A guide is good if: there is a logic; all the questions are open; every question
 
 ## Related maps
 [[M-interview-analysis]], [[M-audience-research]], [[M-brief-hypotheses]], [[M-research-types]], [[M-jtbd]], [[M-customers]], [[M-quant-methods]], [[M-ai-in-research]], [[M-synthetic-respondents]], [[M-usability-testing]]
+
+## Sources
+- [User Interviews 101 — NN/G](https://www.nngroup.com/articles/user-interviews/)
+- [User research - Service Manual - GOV.UK](https://www.gov.uk/service-manual/user-research)
+
+Links opened and checked on 31.12.2026.

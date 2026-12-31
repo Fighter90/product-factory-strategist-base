@@ -11,7 +11,7 @@ related: [M-product-metrics, M-basic-statistics-pm, M-dashboards-visualization, 
 
 # Metric movement diagnosis: when a drop is not a problem
 
-## When to use
+## When to apply
 A metric dropped (or unexpectedly jumped) and you must decide whether to fix it or accept it as
 normal: a dashboard alert, leadership asking "why did conversion fall", a backlog ticket "fix the
 metric". The rule: diagnosis before treatment. The method answers two questions: (1) is there a
@@ -99,7 +99,7 @@ Verdict (noise/normal/problem) | Owner | Deadline`
 - The product-change timeline is matched against the metric timeline; cannibalization and external factors are checked.
 - The verdict is assigned to one category (noise / normal / problem); for a problem — hypothesis, cheapest check, owner and deadline; alert thresholds are updated.
 
-## Common mistakes
+## Typical mistakes
 | Mistake | Outcome | Right move |
 |---|---|---|
 | Fixing without decomposition | "Repairing" a healthy segment while the real one is not found | First decompose into factors and segments |
@@ -111,6 +111,16 @@ Verdict (noise/normal/problem) | Owner | Deadline`
 | A one-off analysis with no consequences | The same drop next month — a new fire | Record the analysis, update alert thresholds |
 | Hospital average instead of segments | The problem is smeared and invisible | A segment cut is mandatory ([[M-product-metrics]]) |
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Revenue fell from 4.00 to 3.68 million, by 8%. Break it down: visitors went from 100,000 to 104,000 (+4%); conversion from 4.0 to 3.5% (−12.5%); average order from 1,000 to 1,010 (+1%). Check: 104,000 × 0.035 × 1,010 = 3.68 million, the factors add up. The whole loss sits in conversion. Split it by device: desktop 6.0 and 6.0%, phones 3.0 and 2.3%. Phones by version: only the new one, released on the 14th, is falling. Four steps, and "revenue fell" becomes a place, a date and a team that can fix it today.
+
+## When it does not fit
+- The change is within the usual spread: watch it.
+- The metric was recalculated by a new rule: bring the series to one definition first.
+- The cause is known and confirmed: time to repair.
+
 ## Questions that can change the decision
 - What volatility is normal for this metric, and who recorded it?
 - What changed in the audience composition over the comparison window (mix)?
@@ -121,3 +131,9 @@ Verdict (noise/normal/problem) | Owner | Deadline`
 
 ## Related maps
 [[M-product-metrics]], [[M-basic-statistics-pm]], [[M-dashboards-visualization]], [[M-ab-testing]], [[M-cannibalization]], [[M-event-taxonomy]], [[M-success-metrics]], [[M-traction-model]], [[M-model-validation]], [[M-loyalty-metrics]], [[M-cjm]]
+
+## Sources
+- [Simpson's paradox — Wikipedia](https://en.wikipedia.org/wiki/Simpson%27s_paradox)
+- [NIST/SEMATECH e-Handbook of Statistical Methods](https://www.itl.nist.gov/div898/handbook/)
+
+Links opened and checked on 31.12.2026.

@@ -11,7 +11,7 @@ related: [M-research-types, M-audience-research, M-in-depth-interviews, M-quant-
 
 # Research brief and hypothesis formulation
 
-## When to use
+## When to apply
 The initial request is vague ("we need to research…"), or the research has already been started without an agreement on why it exists and what will happen to the result. The card turns a request into a brief (an agreement on meaning between product and researcher) and into testable hypotheses with a PASS/FAIL criterion.
 
 ## Core idea
@@ -102,7 +102,7 @@ The brief structure: "context → business goal → goals and objectives → hyp
 - The image of the result is agreed with the recipient (format, depth, deadline).
 - Baseline data fixed before launch.
 
-## Common mistakes
+## Typical mistakes
 - Mixing business and research goals: unmeasurable conclusions or a report "into the void."
 - No image of the result and next steps: conclusions settle into storage.
 - A slogan hypothesis ("the site is disliked") or a hypothesis that already contains the answer.
@@ -114,6 +114,22 @@ The brief structure: "context → business goal → goals and objectives → hyp
 - Dogfooding and colleagues' opinions accepted as hypothesis verification.
 - A causal wording ("because") in a hypothesis that will only be checked with descriptive methods: see [[M-quant-methods]].
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+The request says "build an app, sales are falling". Take it apart: the fact is that store sales fell 12% in a quarter; the assumption is that "people moved online"; the solution hidden in the request is an app. Three hypotheses instead of one: people went to a nearby competitor, buy less often, or the assortment changed. The cheapest check is an app-ordering ad shown to 1,000 customers. The threshold was set in advance: 5% will tap. Forty did, or 4%, with an interval of about 3–5.4%. The threshold is neither proven nor disproven, while receipts showed the drop only in stores near a new supermarket. The app is postponed.
+
+## When it does not fit
+- The task already has a goal, data and a criterion: do not rewrite it for form's sake.
+- An outage: repair first, hypothesise later.
+- The decision is made and you are only asked how to execute it.
+
+## Quality criteria
+- Facts, assumptions and ready-made solutions from the request sit in three separate lists.
+- Each hypothesis has a check, a threshold and a date.
+- At least one hypothesis makes the client's request unnecessary.
+- The request is stored word for word.
+
 ## Questions that can change the decision
 - Which one decision will change based on the result (and what happens if the answer is unexpected)?
 - Which business metric will move first and what is its baseline?
@@ -124,3 +140,9 @@ The brief structure: "context → business goal → goals and objectives → hyp
 
 ## Related maps
 [[M-research-types]], [[M-audience-research]], [[M-in-depth-interviews]], [[M-quant-methods]], [[M-goals-drivers-bets]], [[M-success-metrics]], [[M-problem-design]], [[M-mvp-pilots]], [[M-decision-daci]]
+
+## Sources
+- [The Four Big Risks — SVPG](https://www.svpg.com/four-big-risks/)
+- [Opportunity Solution Trees — Product Talk (Teresa Torres)](https://www.producttalk.org/opportunity-solution-trees/)
+
+Links opened and checked on 31.12.2026.

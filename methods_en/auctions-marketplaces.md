@@ -11,7 +11,7 @@ related: [M-monetization, M-unit-economics, M-business-models, M-traction-model,
 
 # Auctions and marketplaces (mechanics, metrics, marketplace health)
 
-## When to use
+## When to apply
 "Distributing a limited resource (search positions, ad slots, leads) among many buyers," "is an auction needed or will a fixed price do," "which auction type to choose," "how to tell that an auction is healthy and the revenue is not toxic," "how the economics of a marketplace work: liquidity, take rate, balancing the two sides."
 
 ## Core idea
@@ -76,7 +76,7 @@ Sealed-bid (the basis of digital):
 
 Exit artifact: justification of the auction's necessity → the chosen mechanism with argumentation → a metric map with thresholds → a calibration and antifraud plan → marketplace health monitoring.
 
-## Common mistakes
+## Typical mistakes
 - Introducing an auction without the three conditions (few participants — "let them just buy").
 - GFP for a professional recurring market: bid inflation eats the value.
 - SPA for a mass market with a support team: a stream of "why am I not paying my bid" questions.
@@ -85,6 +85,22 @@ Exit artifact: justification of the auction's necessity → the chosen mechanism
 - Bid ≠ payment: comparing the average bid with ASP without adjusting for the auction type.
 - Not checking participants in every local auction (category × geo), seeing only the average.
 - Ignoring the client's profit per click: bids above their threshold wash advertisers out.
+
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Three advertisers bid 120, 100 and 80. Under second price the first wins and pays 100. A reserve price of 110 raises the payment to 110, and a reserve of 130 leaves the slot unsold: that is its downside. Second case, ranking with quality: A bids 50 with a 2% click rate (50 × 0.02 = 1.0), B bids 30 with 4% (1.2). B ranks higher while bidding less and pays 1.0 / 0.04 = 25 per click. The platform gets a more useful ad, and the advertiser has a reason to improve it rather than only raise the bid.
+
+## When it does not fit
+- One or two buyers per slot: there is no competition, use a fixed price.
+- The item is identical and available to everyone: an auction adds friction and no value.
+- Participants can easily collude.
+
+## Quality criteria
+- For the chosen format it is written why an honest bid benefits the participant.
+- The reserve price is tested against the share of unsold slots.
+- Both platform revenue and advertiser result are calculated, not just one.
+- There is a rule for ties, failures and cancellations.
 
 ## Questions that can change the decision
 - What happens to result quality / buyer experience if the resource is fully monetized?
@@ -95,3 +111,10 @@ Exit artifact: justification of the auction's necessity → the chosen mechanism
 
 ## Related maps
 [[M-monetization]], [[M-unit-economics]], [[M-business-models]], [[M-traction-model]], [[M-benchmarking]], [[M-quant-methods]], [[M-model-validation]]
+
+## Sources
+- [The Prize in Economic Sciences 2020 - Popular science background - NobelPrize.org](https://www.nobelprize.org/prizes/economic-sciences/2020/popular-information/)
+- [Hal Varian. Position Auctions (PDF)](https://people.ischool.berkeley.edu/~hal/Papers/2006/position.pdf)
+- [13 Metrics for Marketplace Companies — Andreessen Horowitz](https://a16z.com/13-metrics-for-marketplace-companies/)
+
+Links opened and checked on 31.12.2026.

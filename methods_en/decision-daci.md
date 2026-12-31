@@ -11,7 +11,7 @@ related: [M-product-communication, M-roadmap, M-team, M-risks, M-solution-design
 
 # DACI and the decision log
 
-## When to use
+## When to apply
 You need to assign who on and around the team does what, and who makes the decision at each stage of the product; and to record a specific decision so that a quarter later it is possible to understand why it was made, who is accountable, and under what conditions it should be revisited.
 
 ## Core idea
@@ -71,6 +71,22 @@ Checklist: there is one Approver · the Driver does not coincide with the Approv
 - A post-mortem as a blame hunt, without action items and without updating assumptions.
 - The decision made verbally at a meeting and not recorded ("everyone remembers it anyway").
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+"Which payment provider" has been open for three weeks, nine people discuss it, everyone agrees and nobody has decided. A team of six is waiting; at a full cost of 400,000 a month per person a week of waiting costs 6 × 400 / 4.33 ≈ 554,000, three weeks about 1.7 million. The providers differ by 0.2% of commission, which on a turnover of 20 million is 40,000 a month. Waiting cost more than three years of the wrong choice. One approver, two advisers and a Thursday deadline were set, along with the conditions for reopening the decision.
+
+## When it does not fit
+- The decision is cheap and reversible: let the person doing the work decide.
+- The approver is already set by regulation.
+- There are no options yet: find something to choose from.
+
+## Quality criteria
+- Exactly one named person approves.
+- There is a decision date and a consequence of missing it.
+- Rejected options and reasons are recorded.
+- A signal that reopens the decision is stated.
+
 ## Questions that can change the decision
 - Who has authority over budget/priority and can actually be the Approver?
 - Which dependent teams must be Contributors, otherwise the decision will not be implemented?
@@ -78,5 +94,10 @@ Checklist: there is one Approver · the Driver does not coincide with the Approv
 - Which events (metrics, a missed deadline, a risk) should automatically send the decision back for revisit?
 - What would we need to know to change the decision — and who is responsible for that?
 
-## Related cards
+## Related maps
 [[M-product-communication]], [[M-roadmap]], [[M-team]], [[M-risks]], [[M-solution-design]], [[M-mvp-pilots]], [[M-pmf-scaling]], [[M-delivery]], [[M-goals-drivers-bets]]
+
+## Sources
+- [DACI: A Decision-Making Framework — Atlassian Team Playbook](https://www.atlassian.com/team-playbook/plays/daci)
+
+Links opened and checked on 31.12.2026.

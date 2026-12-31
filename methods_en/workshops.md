@@ -107,6 +107,22 @@ closed within 30 days — a guideline of 70%.
 | Too many participants (>8 active) | The pace drops | Split into groups, reduce the roster |
 | Online without a prepared board and engagement | Passivity | An activation every 10–15 minutes |
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Eight people for three hours is 24 hours of work, at 2,500 an hour 60,000. That money should produce a decision. The plan: 20 minutes of silent writing, 40 of grouping, 30 of arguing about the top three, 20 of voting, 30 of writing down who does what. Two pages of facts went out beforehand. The director's vote was shown last, otherwise six would have followed it as before. The result: one option chosen, two actions with dates, a list of what was not decided. The meeting ended ten minutes early.
+
+## When it does not fit
+- You need to inform, not decide: a letter is enough.
+- The decision is made and the meeting acts it out.
+- Those who can decide or execute are absent.
+
+## Quality criteria
+- The invitation says which decision will appear.
+- Everyone spoke before the discussion.
+- The decision, owners and dates are recorded.
+- A week later it was checked what is being done.
+
 ## Questions that can change the decision
 - Which exact decision must appear, and who is its owner? If it is "just to discuss" — the format is a different one (interviews with the experts).
 - Is there input data (the research, the metrics)? Without it the ideas will remain opinions.
@@ -115,5 +131,11 @@ closed within 30 days — a guideline of 70%.
 - What will happen to the output: will it get into the backlog, the roadmap, the budget?
 - The agent cannot chair a live group neutrally, but it can prepare the brief, the scenario, the templates and the minutes.
 
-## Related cards
+## Related maps
 [[M-cjm]], [[M-design-thinking]], [[M-decision-daci]], [[M-ux-backlog]], [[M-solution-design]], [[M-problem-design]], [[M-brief-hypotheses]], [[M-jtbd]]
+
+## Sources
+- [The Double Diamond - Design Council](https://www.designcouncil.org.uk/resources/the-double-diamond/)
+- [DACI: A Decision-Making Framework — Atlassian Team Playbook](https://www.atlassian.com/team-playbook/plays/daci)
+
+Links opened and checked on 31.12.2026.

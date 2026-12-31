@@ -150,7 +150,7 @@ Anti-patterns: a pie chart with > 5 sectors; 3D and "donuts"; two Y axes with di
 
 **Launch checklist:** hypotheses tied to the goal; questions tested for clarity and absence of leading; scales labeled; pilot run; n computed for the needed precision *per each subgroup*; data exclusion plan fixed; analysis method specified; consent and personal-data protection ensured.
 
-## Common mistakes
+## Typical mistakes
 - Causal conclusion from a correlation or from a single survey; trusting the "why?" question.
 - Non-operationalized concepts; double-barreled and leading questions; questions with negations; provoking the "right" answer.
 - The mean of an ordinal scale as an "exact number"; a mean without a distribution; comparing means without a test.
@@ -162,6 +162,22 @@ Anti-patterns: a pie chart with > 5 sectors; 3D and "donuts"; two Y axes with di
 - Statistical significance taken as practical importance; ignoring confidence intervals.
 - "Paired" data analyzed as independent (power is lost).
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A survey of 1,000 customers: 52% for the new look, 48% against. The margin is 1.96 × √(0.52 × 0.48 / 1,000) ≈ 3.1 pp, the interval 48.9–55.1%: no winner. Look at who answered: 80% are over 45, although they are half of all customers. Reweight: 58% of the older and 28% of the younger are in favour, so at equal shares it is 43%. The conclusion flipped because of who answered, not because of a formula. So check the respondents' make-up first, then the margin, and only then discuss the look.
+
+## When it does not fit
+- It is unknown which answers exist at all: talk first.
+- The group is a few dozen people: ask all of them.
+- Product logs hold the answer.
+
+## Quality criteria
+- Respondents are compared with the customer base.
+- Shares have a margin.
+- Questions do not hint at an answer and were tried on five people.
+- Before the start it is known which decision follows from each result.
+
 ## Questions that can change the decision
 - What do we want to prove: the existence of a link, a difference, or a causal influence (an experiment is needed)?
 - What precision does the decision need (±5 p.p. or is ±10 enough) and what does extra precision cost?
@@ -170,5 +186,12 @@ Anti-patterns: a pie chart with > 5 sectors; 3D and "donuts"; two Y axes with di
 - Can we run an A/B instead of a survey to measure behavior rather than declarations?
 - Are analytical skills sufficient in the team or is a statistician needed?
 
-## Related cards
+## Related maps
 [[M-research-types]], [[M-brief-hypotheses]], [[M-audience-research]], [[M-loyalty-metrics]], [[M-marketing-research]], [[M-in-depth-interviews]], [[M-interview-analysis]], [[M-market-sizing]], [[M-product-metrics]], [[M-source-criticism]], [[M-usp]]
+
+## Sources
+- [Writing Survey Questions — Pew Research Center](https://www.pewresearch.org/writing-survey-questions/)
+- [NIST/SEMATECH e-Handbook of Statistical Methods](https://www.itl.nist.gov/div898/handbook/)
+- [Evan Miller. Sample Size Calculator](https://www.evanmiller.org/ab-testing/sample-size.html)
+
+Links opened and checked on 31.12.2026.

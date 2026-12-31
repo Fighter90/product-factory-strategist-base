@@ -49,9 +49,32 @@ Choosing the tool for the phase and the question. The agent's rule: a framework 
 - Fitting the result: the prioritization criteria are changed after the estimates have been seen.
 - Collecting: 6 frameworks for one question — zero new knowledge after the third.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A team asks to "do JTBD, CJM, SWOT and a Canvas". We ask which decision is waiting: "whether to launch a family plan". It needs three answers: whether families share a job (8 talks about the purchase), how much money it is (movement from personal plans), how to test it (two weeks on new customers). One of the four methods was needed; the rest would have produced 20 pages without an answer. The rule: first the decision, then the unknown, then the cheapest method that closes it. If a method does not change the decision, skip it even if it is fashionable.
+
+## When it does not fit
+- The right method is chosen and work is under way.
+- The decision is obvious and reversible.
+- The team wants to learn methods: that is training, not a project.
+
+## Quality criteria
+- Every method has the question it will close.
+- No more than three methods per decision.
+- Rejected methods and reasons are recorded.
+- Each method ends in one phrase that affects the choice.
+
 ## Questions that could change the decision
 - Which single framework answers the current question at the lowest cost?
 - What would have to happen for us to switch the diamond phase right now?
 
 ## Related maps
 [[M-double-diamond]], [[M-lean-canvas]], [[M-goals-drivers-bets]], [[M-success-metrics]], [[M-ab-testing]]
+
+## Sources
+- [When to Use Which User-Experience Research Methods — NN/G](https://www.nngroup.com/articles/which-ux-research-methods/)
+- [RICE Prioritization Framework for Product Managers [+Examples]](https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers)
+- [Measuring the User Experience on a Large Scale: User-Centered Metrics for Web Applications](https://research.google/pubs/measuring-the-user-experience-on-a-large-scale-user-centered-metrics-for-web-applications/)
+
+Links opened and checked on 31.12.2026.

@@ -11,7 +11,7 @@ related: [M-unit-economics, M-business-models, M-monetization, M-traction-model,
 
 # Product finance for a PM — P&L, Cash Flow, EBITDA, and expense classification
 
-## When to use
+## When to apply
 You need to explain to management and finance how a product decision shows up in the company's money: defend a development budget, build the business case for a direction, plan team headcount, or evaluate an investment case (spending now against payoff later). Unit economics answers "does the model converge per client" ([[M-unit-economics]]); this card answers "what the product model looks like in the company's reporting".
 
 ## Core idea
@@ -84,6 +84,16 @@ You need to explain to management and finance how a product decision shows up in
 - Headcount grows with revenue without a workload check: fixed expenses eat the margin when growth lags.
 - The forgotten break-even point: unclear at what volume the direction starts paying off.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A product: revenue 10 million, variable costs 3.5 leave 6.5. Marketing 2.5 leaves 4.0. The team costs 3.2, plus 0.8 million. A share of company overhead of 1.5 gives minus 0.7. "Loss-making, close it". But rent and accounting stay after closure; only the 0.8 million of profit disappears and the company gets poorer. Closing makes sense if the team of six brings more than 0.8 million elsewhere. That is what should be compared: the best other use of the same people, not the zero in the bottom line.
+
+## When it does not fit
+- You need to decide on one customer: that is unit economics.
+- There is no revenue yet: calculate how long the money lasts.
+- Costs are not tracked by product and shares are invented on the go.
+
 ## Questions that can change the decision
 - Which model lines move EBITDA the most, and how accurate are the assumptions on them?
 - At what volume is the break-even point — and is it reachable within the model horizon?
@@ -94,3 +104,8 @@ You need to explain to management and finance how a product decision shows up in
 
 ## Related maps
 [[M-unit-economics]], [[M-business-models]], [[M-monetization]], [[M-traction-model]], [[M-model-validation]], [[M-cannibalization]], [[M-market-sizing]]
+
+## Sources
+- [SaaS Metrics 2.0 - A Guide to Measuring and Improving what Matters - For Entrepreneurs](https://www.forentrepreneurs.com/saas-metrics-2/)
+
+Links opened and checked on 31.12.2026.

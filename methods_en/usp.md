@@ -81,6 +81,22 @@ A **USP (unique selling proposition)** — a characteristic or feature of the pr
 - Not backing the promise with a real ability to deliver (logistics, partners): communication runs ahead of the product.
 - Treating the USP as eternal: the market and competitors move; return to verification.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+"Quality, speed, convenience" fits any dry cleaner in town. Replace it: "Picked up by 10 am, back by 8 pm the same day, or it is free". Honesty check: last month 412 of 430 orders were on time, 96%. Late ones would cost 18 × 700 = 12,600, so the promise is affordable. Difference check: of five neighbours two return the next day and three in two days. Importance check: seven of ten customers mentioned "needed by the evening". It passes all three; if it mattered only to us, it would remain a pretty line.
+
+## When it does not fit
+- The product differs in nothing yet: change it first.
+- The buyer follows a procurement checklist.
+- The promise cannot be kept even nine times in ten.
+
+## Quality criteria
+- A competitor cannot honestly say the same.
+- The promise is checked against past data.
+- Customers named it as important themselves.
+- The cost of breaking it is calculated.
+
 ## Questions that can change the decision
 - Which pain of the segment is genuinely frequent and severe (per data), and which one only per our assumptions?
 - What will competitors be able to repeat, and in what time? Do we have an inimitable resource (data, partners, logistics, brand)?
@@ -89,5 +105,11 @@ A **USP (unique selling proposition)** — a characteristic or feature of the pr
 - How to measure the success of the promise (an acquisition metric, conversion, retention, loyalty scores — [[M-loyalty-metrics]])?
 - Does the USP contradict the value core of the chosen segment (compare with the segment matrix)?
 
-## Related cards
+## Related maps
 [[M-jtbd]], [[M-customers]], [[M-competitors]], [[M-audience-research]], [[M-product-communication]], [[M-solution-design]], [[M-mvp-pilots]], [[M-research-types]], [[M-marketing-research]], [[M-quant-methods]], [[M-brief-hypotheses]]
+
+## Sources
+- [Value Proposition Canvas – Download the Official Template](https://www.strategyzer.com/library/the-value-proposition-canvas)
+- [A Quickstart Guide to Positioning - April Dunford](https://www.aprildunford.com/post/a-quickstart-guide-to-positioning)
+
+Links opened and checked on 31.12.2026.

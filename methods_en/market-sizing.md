@@ -125,6 +125,22 @@ The exit checklist: the passport; the visualization; the TAM tables (both method
 - A static "snapshot": today's volume without the market CAGR and the channel-share forecast — the entry decision depends on the future market, not only the current one.
 - Market share as an input parameter of the model (see [[M-traction-model]]): share is an outcome, not an input.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A service for coffee shops, notional numbers: 60,000 places, 30% need accounting, average spend 12,000 a year, so the available market is 216 million. A 5% share in three years is 900 customers and 10.8 million a year. Check from below: 900 in 36 months is 25 new ones a month, while two managers close 8 deals each, that is 16. Three years give 576 customers and 6.9 million, before churn. Top and bottom differ by half as much again, so the document takes the smaller number and a condition: a third manager or a channel without a salesperson.
+
+## When it does not fit
+- The decision is small and reversible.
+- There is no market yet: list the first hundred customers by name.
+- The figure is needed to decorate a presentation.
+
+## Quality criteria
+- There is a top-down and a bottom-up calculation and the gap is explained.
+- Every multiplier has a source or is marked as an assumption.
+- The obtainable share is checked against sales capacity.
+- Year and currency are stated.
+
 ## Questions that can change the decision
 - Which unit constrains the business: demand (the funnel) or capacity?
 - Does the product create a new category (no market statistics → only bottom-up and analogues)?
@@ -134,3 +150,9 @@ The exit checklist: the passport; the visualization; the TAM tables (both method
 
 ## Related maps
 [[M-traction-model]], [[M-unit-economics]], [[M-benchmarking]], [[M-source-criticism]], [[M-competitors]], [[M-external-environment]], [[M-business-models]]
+
+## Sources
+- [Porter's five forces analysis — Wikipedia](https://en.wikipedia.org/wiki/Porter%27s_five_forces_analysis)
+- [16 Startup Metrics — Andreessen Horowitz](https://a16z.com/16-startup-metrics/)
+
+Links opened and checked on 31.12.2026.

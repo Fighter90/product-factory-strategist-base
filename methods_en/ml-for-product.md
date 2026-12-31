@@ -110,6 +110,22 @@ Checklist: data exists and will exist at the moment of application · the task i
 - Explainability: wherever the model affects users directly (moderation, prices, scoring), a black box without explanations and selective decision audits is a trust risk and a regulatory risk.
 - ML for ML's sake where a rule/SQL is cheaper, clearer and more reliable.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A model predicts churn and hands 1,000 people to a call team. Precision is 30%: 300 would leave, a call retains one in five, so 60. Each brings 3,000, a total of 180,000; calls cost 150 × 1,000 = 150,000. The benefit is 30,000. Calling only the 500 most likely with 45% precision retains 45 people: 135 − 75 = 60,000, twice as good with a shorter list. A random list with 8% leaving would lose money. So the cut-off is a product decision, not a data scientist's setting.
+
+## When it does not fit
+- A simple rule is enough: "has not visited for 14 days".
+- There is no action on the prediction: knowing who leaves is not enough.
+- Correct answers were never collected in the past.
+
+## Quality criteria
+- The model is compared with a simple rule in money.
+- The threshold is chosen by benefit, not by accuracy.
+- Groups with more errors are checked.
+- There is a control group where nobody acts on the prediction.
+
 ## Questions that can change the decision
 - Is there data with history and labels — and will it be available at the moment the model is applied?
 - What is the simple alternative (rules, mean, naive forecast), and by how much must ML beat it on the business metric?
@@ -117,5 +133,11 @@ Checklist: data exists and will exist at the moment of application · the task i
 - How will the effect be validated online, and which guardrail metrics could suffer?
 - What happens to model quality in 3–6 months (data drift), and who is responsible for retraining?
 
-## Related cards
+## Related maps
 [[M-ab-testing]], [[M-product-metrics]], [[M-quant-methods]], [[M-forecasting-product]], [[M-genai-product-development]], [[M-solution-design]]
+
+## Sources
+- [Rules of Machine Learning:  —  Google for Developers](https://developers.google.com/machine-learning/guides/rules-of-ml)
+- [People + AI Guidebook — Google PAIR](https://pair.withgoogle.com/guidebook/)
+
+Links opened and checked on 31.12.2026.

@@ -11,7 +11,7 @@ related: [M-cjm, M-research-types, M-in-depth-interviews, M-interview-analysis, 
 
 # Ethnography, diary studies, and dogfooding
 
-## When to use
+## When to apply
 When you need to see what people **do**, not what they say: when creating a new experience, redesigning, hunting for hidden problems and growth
 points, studying competitors through real usage, or when the product cannot be reproduced in a laboratory. Dogfooding is a fast,
 cheap way to align the team and catch obvious problems before going out to users. None of these methods replaces research with real customers.
@@ -110,6 +110,22 @@ creates the tickets; how to close the feedback loop with the participants.
 | Treating the team as the target audience | Blind spots | Use it as a filter, not as a substitute for respondents |
 | Covert observation without legal vetting | Ethical and legal risk | Informed consent or legal sign-off |
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A messenger team uses its own build for a month: 40 employees, 62 remarks, 9 fixed before release. The best find is that notifications do not arrive if the phone spent the night in flight mode: that is how the sales director lives. But the inside check did not answer "is it clear to a newcomer": employees know where the button is. Of five outsiders three failed the first step. So the release decision rests on both checks: insiders found breakage, outsiders found confusion. The report does not call the 62 remarks "user feedback".
+
+## When it does not fit
+- Employees are nothing like customers: a surgeons' product cannot be tested in an office.
+- You need to learn demand or price.
+- A failure can harm those obliged to use it.
+
+## Quality criteria
+- Participation is voluntary, there is a channel for complaints and answers to them.
+- Employee remarks are separated from customer data.
+- People do real tasks, not demonstrations.
+- Someone outside the company saw the product before release.
+
 ## Questions that can change the decision
 - Is a new experience and context needed (ethnography), or a validation of a finished scenario (a UX test, dogfooding)?
 - Is there access to the real environment and the participants' consent? If not — diaries or a laboratory format with simulated context.
@@ -117,5 +133,10 @@ creates the tickets; how to close the feedback loop with the participants.
 - Are there resources for the analysis (coding time and owners)? Otherwise there will be more data than decisions.
 - What exactly will change if the insight is confirmed: the interface, the copy, the service, a process outside the product?
 
-## Related cards
+## Related maps
 [[M-cjm]], [[M-research-types]], [[M-in-depth-interviews]], [[M-interview-analysis]], [[M-usability-testing]], [[M-ux-backlog]], [[M-design-thinking]], [[M-workshops]], [[M-audience-research]]
+
+## Sources
+- [Eating your own dog food — Wikipedia](https://en.wikipedia.org/wiki/Eating_your_own_dog_food)
+
+Links opened and checked on 31.12.2026.

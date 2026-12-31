@@ -11,7 +11,7 @@ related: [M-ux-frameworks, M-jtbd, M-usability-testing, M-dogfooding, M-ux-backl
 
 # Customer Journey Map: as-is, to-be, finding barriers and opportunities
 
-## When to use
+## When to apply
 When you need to see at which stage of the journey the client loses the outcome and why: before choosing what to fix or build;
 to tie metrics (CSAT, drop-rate) to concrete steps; to give the team a shared language. Without a map the team sees the product
 in fragments, and ideas "smear" across the surface instead of hitting the bottlenecks.
@@ -109,7 +109,7 @@ within one window and segment.
 - Version, date, owner are stated; a review date is scheduled.
 - The map is built for one role and one scenario.
 
-## Common mistakes
+## Typical mistakes
 | Mistake | Outcome | Right move |
 |---|---|---|
 | The map is drawn inside the team from assumptions | Confirming one's own hypotheses | Rely on user stories and data, quotes |
@@ -122,6 +122,22 @@ within one window and segment.
 | To-be presented as fact | False confidence | All to-be cells are hypotheses until tested |
 | The map is stale (>6 months) | It reflects the past product | Regular review |
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A ticket purchase: 10,000 visited, 6,000 chose a flight, 2,400 filled in details, 2,040 paid. Step rates are 60, 40 and 85%. It seems you should "push the payment", yet raising the last step from 85 to 95% gives 2,280 purchases (+12%), while raising the second from 40 to 50% gives 6,000 × 0.5 × 0.85 = 2,550 (+25%). On that same step session recordings show people looking for a place to enter a middle name. We put "irritation" on the map only here because there are recordings, not because maps usually have emotions. Other cells are marked "unknown".
+
+## When it does not fit
+- The journey is a single action.
+- There is neither data nor customer talks: you will draw the team's guesses.
+- The map is drawn for the wall and the steps have no owner.
+
+## Quality criteria
+- Each step has a number or an "unknown" mark.
+- Emotions and barriers are backed by a quote or a recording.
+- It is calculated which step brings the larger gain.
+- The top three problems have an owner and a date.
+
 ## Questions that can change the decision
 - For which segment and scenario is the map built? Do novices and experienced users have different paths?
 - Which data is really available (logs, interviews, support)? If only the team's opinion — the map will be a hypothesis entirely.
@@ -131,3 +147,8 @@ within one window and segment.
 
 ## Related maps
 [[M-ux-frameworks]], [[M-jtbd]], [[M-usability-testing]], [[M-dogfooding]], [[M-ux-backlog]], [[M-workshops]], [[M-design-thinking]], [[M-interview-analysis]], [[M-product-metrics]], [[M-solution-design]], [[M-competitors]], [[M-mvp-pilots]]
+
+## Sources
+- [Journey Mapping 101 — NN/G](https://www.nngroup.com/articles/journey-mapping-101/)
+
+Links opened and checked on 31.12.2026.

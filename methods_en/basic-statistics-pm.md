@@ -11,7 +11,7 @@ related: [M-ab-testing, M-product-metrics, M-quant-methods, M-source-criticism, 
 
 # Basic statistics for product decisions
 
-## When to use
+## When to apply
 You need to assess whether a week of "success" is random, how much to trust the mean, which range of effect to promise the business, and what "scale / don't scale" decisions risk. This is the foundation under [[M-ab-testing]] and the reading of any metrics.
 
 ## Core idea
@@ -100,7 +100,7 @@ Alternative explanations: season ___ base structure ___ events ___
 ```
 Checklist: mean and median do not contradict · period and window stated · the CI is given, not a point · α/β declared in advance · correlation not called a cause without an experiment · statistical significance separated from business significance.
 
-## Common mistakes
+## Typical mistakes
 - Deciding on one point/week without dispersion and the corridor of norms.
 - Mean without median on an asymmetric metric; p90 ignored in an SLA question.
 - "Small p → large effect"; "large p → the effect definitely does not exist" (instead of "not proven").
@@ -109,6 +109,22 @@ Checklist: mean and median do not contradict · period and window stated · the 
 - A correlation in the report turns into "therefore we will do X" without a causality check.
 - Comparing proportions with different denominators/windows; confusing p.p. with %.
 - "Polishing" the sample after the result (choosing a luckier window/segment post-hoc) — the same p-hacking as extending a test.
+
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+An export has 10 orders: nine of 1,000 and one of 41,000. The mean is 5,000, the median is 1,000. "The average customer spends 5,000" describes nobody. Second case, a mix paradox: mobile conversion of 2% and desktop conversion of 6% did not change, but the mobile share grew from 50 to 80%. Overall conversion fell from 4.0% to 0.8 × 2 + 0.2 × 6 = 2.8%, although nothing happened in any segment. Fixing the payment form is useless; the question is where the mobile traffic came from.
+
+## When it does not fit
+- There are only a handful of observations: shares make no sense, describe the cases.
+- The data was collected with unknown selection: an exact formula will not repair a skewed sample.
+- You need causality: descriptive statistics do not provide it.
+
+## Quality criteria
+- The median and sample size stand next to the mean.
+- Every share has a denominator.
+- The comparison is checked within segments.
+- The difference from noise is backed by an interval or a history of fluctuations.
 
 ## Questions that can change the decision
 - What is the probability of seeing such a result if H₀ is true, and what power does the comparison have?
@@ -119,3 +135,9 @@ Checklist: mean and median do not contradict · period and window stated · the 
 
 ## Related maps
 [[M-ab-testing]], [[M-product-metrics]], [[M-quant-methods]], [[M-source-criticism]], [[M-traction-model]]
+
+## Sources
+- [NIST/SEMATECH e-Handbook of Statistical Methods](https://www.itl.nist.gov/div898/handbook/)
+- [Simpson's paradox — Wikipedia](https://en.wikipedia.org/wiki/Simpson%27s_paradox)
+
+Links opened and checked on 31.12.2026.

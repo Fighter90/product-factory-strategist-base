@@ -110,6 +110,22 @@ the recommendations on verification; no statements about metrics or about people
 | A substitution: "this is ugly" | Taste, not a principle | Tie it to a heuristic and a consequence |
 | Comparing someone else's screen with yours "by feel" | Not comparable | The same inventory and scenario for both |
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Three people checked a payment screen separately: they found 9, 12 and 7 problems, 19 different ones in total, and only 3 were seen by all. A single reviewer would have missed about half. The most severe: after an error the form wipes the card number, breaking "help users recover from errors", severity 4. The most debatable, "an unusual button", breaks no rule; it is taste and was removed. Then five people used the form: six of the 19 problems truly hindered them and a new one appeared, about the word "issuer". A rule check is a cheap filter before people, not a replacement.
+
+## When it does not fit
+- You need the reasons for real people's behaviour.
+- The screen is new in meaning and the rules say nothing about it.
+- The only reviewer is the author of the screen.
+
+## Quality criteria
+- At least three people reviewed independently.
+- Every finding names the broken rule and the place.
+- Severity follows consequences.
+- Main findings were confirmed with people.
+
 ## Questions that can change the decision
 - Which scenario and user are the target ones? Without them the assumptions about "excessive" and "understandable" are arbitrary.
 - Which screen states are not shown (error, empty, loading, the mobile/desktop version)?
@@ -117,5 +133,11 @@ the recommendations on verification; no statements about metrics or about people
 - Is there data (metrics, support) that confirms or refutes the found problem?
 - Is a competitor evaluation ([[M-competitors]]) needed in the same format?
 
-## Related cards
+## Related maps
 [[M-usability-testing]], [[M-cjm]], [[M-ux-backlog]], [[M-design-thinking]], [[M-solution-design]], [[M-competitors]], [[M-source-criticism]]
+
+## Sources
+- [10 Usability Heuristics for User Interface Design — NN/G](https://www.nngroup.com/articles/ten-usability-heuristics/)
+- [Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/WCAG22/)
+
+Links opened and checked on 31.12.2026.

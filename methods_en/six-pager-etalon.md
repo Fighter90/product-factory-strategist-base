@@ -63,11 +63,33 @@ mandatory tables, and a "Conclusion (inference)" line at the end of every substa
 4. After assembly: walk through the benchmark's "Self-check checklist" and the good/bad table above for every FAQ.
 5. `pfs check --strict` — 0 errors; the RU and EN versions are in sync (a full translation, identical numbers).
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Two answers to "what problem do we solve". Weak: "Users struggle with maintaining the habit, the market is growing, so it is important to act". Strong: "Of 10,000 who buy a subscription in a month half pay a second time (an assumption, no export yet). The most common reason is 'I do not use it', 37% in a Google Play survey. We do not know what changed in six months, and that is the first thing we check by 18 January". The second is denser: people, a number, a source, an honest gap and a date. Compare your text with this set, not with the sample's length.
+
+## When it does not fit
+- The document is of another kind: a report, a letter, a specification.
+- The committee has its own mandatory template.
+- Someone plans to reuse the sample by swapping the product name.
+
+## Quality criteria
+- Every answer has people, a number and a source, or an honest "we do not know".
+- The answer starts with the point, not the history.
+- There are no phrases that fit any product.
+- Sections do not repeat each other.
+
 ## Questions that could change the decision
 - Which FAQ is the weakest in the current draft — where will the committee ask a question that has no
   "therefore" line?
 - Which table is missing (competitors, segments, tactics matrix) and what would it change in the argument?
 - Which number without a provenance tag is the most vulnerable, and what is the cheapest way to back it up?
 
-## Related cards
+## Related maps
 [[M-six-pager]], [[M-committee-doc-style]], [[M-strategy-growth]], [[M-source-criticism]], [[M-decision-daci]]
+
+## Sources
+- [The Amazon Working Backwards PR/FAQ Process - Working Backwards](https://workingbackwards.com/concepts/working-backwards-pr-faq-process/)
+- [Tone of voice — GOV.UK content guidance](https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/tone-of-voice/)
+
+Links opened and checked on 31.12.2026.

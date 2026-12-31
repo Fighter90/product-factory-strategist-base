@@ -164,6 +164,22 @@ Cross-check against fact: ___ (source/value)
 - End-to-end conversion compared with step conversion; ARPU computed over everyone and ARPPU over actives.
 - A heavy query on the production database; no `LIMIT` during exploration; "a sharp spike and rollback" taken for user behavior without checking duplicates.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+The orders table has 1,000 rows worth 2 million. It was joined with payments to add the payment method and the total grew to 2.6 million. The cause: 300 orders were paid in two parts and got repeated. The check takes one line: the row count before and after. It was 1,000 and became 1,300, so stop. The fix is to collapse payments to one row per order first and then join. The second habit is to compare the total with a number known without the query, such as accounting revenue. A 0.4% gap was explained by refunds and noted next to the query.
+
+## When it does not fit
+- A ready report already answers the question.
+- There is no description of the tables: talk to an analyst first.
+- The data has personal details and you have no proper access.
+
+## Quality criteria
+- The row count is checked before and after every join.
+- The total is reconciled with an independent number.
+- Period, filters and exclusions are written next to the query.
+- Another person can repeat the query.
+
 ## Questions that can change the decision
 - Are all events logged from the needed date, and were events ever renamed?
 - What is the relationship between the tables (1:1/1:N), and does the join double the numerator or the denominator?
@@ -171,5 +187,10 @@ Cross-check against fact: ___ (source/value)
 - Is the "drop" concentrated entirely within one segment/platform/region?
 - Is the result reproducible: does a manual recount match the dashboard and the previous period?
 
-## Related cards
+## Related maps
 [[M-product-metrics]], [[M-ab-testing]], [[M-quant-methods]], [[M-dashboards-visualization]], [[M-traction-model]]
+
+## Sources
+- [SQL Tutorial — ThoughtSpot (Mode)](https://www.thoughtspot.com/sql-tutorial)
+
+Links opened and checked on 31.12.2026.

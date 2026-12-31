@@ -140,6 +140,22 @@ Final checklist: drivers are causally linked; technical errors (hardcode, roundi
 | Effects added without a discount | inflated total where overlaps exist |
 | A driver is a correlation, not a cause; or the team does not influence it | an unrealizable plan |
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Every month 200 new customers arrive and 5% leave. After a year there are 200 × (1 − 0.95¹²) / 0.05 ≈ 1,840, not the 2,400 of the "200 × 12" plan. The ceiling is 200 / 0.05 = 4,000: beyond that arrivals equal departures and growth stops by itself. Cutting churn to 4% gives a ceiling of 5,000, raising arrivals to 250 gives the same 5,000. The result is equal, the price is not: the first is team work, the second is 25% more advertising every month forever. The model puts the two levers side by side, and "marketing or product" becomes a comparison of two budgets.
+
+## When it does not fit
+- There have been no sales yet.
+- Income depends on one contract.
+- The model is required to "match the goal".
+
+## Quality criteria
+- Arrivals and departures are counted separately.
+- Every quantity is a fact or marked as an assumption.
+- The ceiling at current values is visible.
+- Actuals are compared with the model monthly.
+
 ## Questions that can change the decision
 - Is there data for the baseline, how stable and deep is it?
 - Which 2–3 assumptions determine >50% of the result, and what is their confidence class?
@@ -147,5 +163,11 @@ Final checklist: drivers are causally linked; technical errors (hardcode, roundi
 - Is the product launching onto an existing base (then cannibalization is mandatory)?
 - What is the model for: a decision, money, or tracking — the acceptable accuracy depends on it.
 
-## Related cards
+## Related maps
 [[M-market-sizing]], [[M-unit-economics]], [[M-monetization]], [[M-cannibalization]], [[M-benchmarking]], [[M-source-criticism]], [[M-risks]], [[M-trends-scenarios]], [[M-goals-drivers-bets]], [[M-pmf-scaling]], [[M-product-communication]]
+
+## Sources
+- [SaaS Metrics 2.0 - A Guide to Measuring and Improving what Matters - For Entrepreneurs](https://www.forentrepreneurs.com/saas-metrics-2/)
+- [Forecasting: Principles and Practice (Hyndman, Athanasopoulos)](https://otexts.com/fpp3/)
+
+Links opened and checked on 31.12.2026.

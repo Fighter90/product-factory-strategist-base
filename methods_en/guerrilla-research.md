@@ -11,7 +11,7 @@ related: [M-hypothesis-testing, M-evidence-design, M-quant-methods, M-in-depth-i
 
 # Guerrilla research — fast, cheap, without a full sample
 
-## When to use
+## When to apply
 A quick answer to a specific question is needed (today–tomorrow), and there is no budget or time for a full study: testing a problem statement, screening hypotheses before design, getting a first signal about demand, quickly testing a prototype. This card covers how to run such research to get a signal — and how not to present the signal as proof.
 
 ## Core idea
@@ -67,6 +67,16 @@ A quick answer to a specific question is needed (today–tomorrow), and there is
 - Using a convenience-sample signal as a rollout criterion.
 - One big survey instead of two small ones on different channels: the second bias is cheaper than the first.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Two hours in a coworking space, eight people, one task: "pay a colleague's invoice". Five looked for the button in payment history although it sits in the profile. "The button is not where people expect it" is a reliable conclusion: same place, same reason. "63% will not find it" is not: eight random coworking visitors do not resemble the pensioners who make up a third of customers. The fix was made that evening, five more people tried it the next day and all found it. The cost was coffee and a day of work. Older customers get a separate session at a branch.
+
+## When it does not fit
+- The topic is private: health, debt, conflict at work.
+- You need rare specialists who cannot be met on the street.
+- You need a number for a budget.
+
 ## Questions that can change the decision
 - Who in the target audience is physically absent near this collection channel?
 - Which answers are explained by the place and circumstances of the survey itself?
@@ -76,3 +86,9 @@ A quick answer to a specific question is needed (today–tomorrow), and there is
 
 ## Related maps
 [[M-hypothesis-testing]], [[M-evidence-design]], [[M-quant-methods]], [[M-in-depth-interviews]], [[M-usability-testing]], [[M-research-types]], [[M-audience-research]]
+
+## Sources
+- [Why You Only Need to Test with 5 Users — NN/G](https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/)
+- [User research - Service Manual - GOV.UK](https://www.gov.uk/service-manual/user-research)
+
+Links opened and checked on 31.12.2026.

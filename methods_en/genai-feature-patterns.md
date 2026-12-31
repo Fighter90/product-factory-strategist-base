@@ -56,3 +56,25 @@ GenAI in the feature is already justified (checked via [[M-genai-product-develop
 
 ## Connections
 Expediency and autonomy modes — [[M-genai-product-development]]; checking quality achievability — [[M-genai-prototyping]]; measuring quality and degradation — [[M-genai-evals]]; the agent's architecture as a system — [[M-genai-assistant-architecture]]; the online check — [[M-ab-testing]]; feature metrics — [[M-product-metrics]].
+
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A draft reply for an operator. In a week there were 1,000 drafts: 620 accepted as is, 230 edited, 150 rejected. The saving is 3 minutes on an accepted one and 1 on an edited one, the loss half a minute on a rejected one: 620 × 3 + 230 × 1 − 150 × 0.5 = 2,015 minutes, about 34 hours a week. Released as an auto-reply, the same model would have sent 150 wrong answers to customers. So the draft form is a calculation, not timidity: the cost of a mistake becomes half a minute of an employee. Auto-reply comes only for topics with under 1% rejections over 500 cases.
+
+## When it does not fit
+- The action cannot be undone and a person has no time to check it.
+- The rule is simple and exact: a model adds randomness.
+- The feature is added so that the name contains "AI".
+
+## Quality criteria
+- The chosen form matches the cost of a mistake.
+- A person sees what the answer rests on and can fix it.
+- The benefit is calculated net of checking time.
+- There is a condition for more autonomy and for stepping back.
+
+## Sources
+- [People + AI Guidebook — Google PAIR](https://pair.withgoogle.com/guidebook/)
+- [Building effective AI agents \ Anthropic](https://www.anthropic.com/research/building-effective-agents)
+
+Links opened and checked on 31.12.2026.

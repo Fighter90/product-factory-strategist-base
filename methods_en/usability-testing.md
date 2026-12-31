@@ -129,6 +129,22 @@ The feature and the test's goal → metrics fact vs target (state n) → top pro
 | Equating a UX test result with a conversion effect | False confidence | Confirm with an experiment |
 | A 30-slide report without an owner and a retest date | No decisions are made | A one-pager + owners + a retest |
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Five people file a return. If a problem affects 31% of people, the chance to see it at least once is 1 − 0.69⁵ ≈ 84%. If it affects one in ten, the chance is only 41%, and "five people noticed nothing" does not mean "no problems". In round one three did not find the button and two did not understand the word "reversal". Fixed; in round two with five others everyone found the button, but the refund date surfaced. Two rounds of five beat one of ten because the second runs on the fixed version. A success percentage from five people does not go into the report.
+
+## When it does not fit
+- The question is "will they buy": watching a task will not answer it.
+- You need to compare two versions in numbers: use a test or 40 people.
+- The prototype does not let people finish the task.
+
+## Quality criteria
+- The task contains no hint from the interface.
+- The moderator did not help and prompts are noted.
+- Findings are split by severity and frequency.
+- There was a second round after the fixes.
+
 ## Questions that can change the decision
 - The decision that depends on the test: go to development, redraw, or close the idea? Which result threshold changes it?
 - Is the scenario simple and linear (unmoderated suffices) or full of forks (moderated needed)?
@@ -137,5 +153,11 @@ The feature and the test's goal → metrics fact vs target (state n) → top pro
 - Is the target audience reachable for recruiting within the deadline? Otherwise the result is a hypothesis.
 - Is a quantitative estimate of the effect on a metric needed? Then after the test — [[M-mvp-pilots]] / an experiment.
 
-## Related cards
+## Related maps
 [[M-ux-heuristics]], [[M-cjm]], [[M-ux-backlog]], [[M-design-thinking]], [[M-mvp-pilots]], [[M-quant-methods]], [[M-product-metrics]], [[M-in-depth-interviews]], [[M-solution-design]], [[M-brief-hypotheses]]
+
+## Sources
+- [Why You Only Need to Test with 5 Users — NN/G](https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/)
+- [When to Use Which User-Experience Research Methods — NN/G](https://www.nngroup.com/articles/which-ux-research-methods/)
+
+Links opened and checked on 31.12.2026.

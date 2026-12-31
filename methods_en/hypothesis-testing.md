@@ -11,7 +11,7 @@ related: [M-brief-hypotheses, M-research-types, M-evidence-design, M-ab-testing,
 
 # Choosing a method for validating a product hypothesis
 
-## When to use
+## When to apply
 A product hypothesis has been formulated and the question "how do we validate it?" arises: which research method or experiment to choose, what it costs in time and money, and which risks the choice of method itself carries. This card is a selection procedure: from the type of hypothesis and the cost of a wrong decision to the minimally sufficient method.
 
 ## Core idea
@@ -78,6 +78,16 @@ A product hypothesis has been formulated and the question "how do we validate it
 - Research without a decision at the end: data collected, but it is unclear what to change.
 - Treating a single method as enough for an irreversible decision ([[M-evidence-design]] — triangulation).
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Five hypotheses were tested at once, each at 0.05. The chance of at least one false finding is 1 − 0.95⁵ ≈ 23%, almost every fourth such round. One hypothesis "worked" with p = 0.03. Corrected for five checks the threshold is 0.01 and the finding fails it. It is too early to declare victory and too early to discard it: repeat this one hypothesis on new data at 0.05. If it holds, that is evidence. The report lists all five checks, not just the lucky one, otherwise the reader cannot see how many times the coin was tossed.
+
+## When it does not fit
+- The question is open: it is unclear what to test.
+- The sample cannot grow and the expected effect is small.
+- The decision will be the same whatever the outcome.
+
 ## Questions that can change the decision
 - What data would make us say "we were wrong"? If none — the hypothesis is untestable.
 - How much does a month of moving in the wrong direction cost? Are we underspending on validation?
@@ -87,3 +97,9 @@ A product hypothesis has been formulated and the question "how do we validate it
 
 ## Related maps
 [[M-brief-hypotheses]], [[M-research-types]], [[M-evidence-design]], [[M-ab-testing]], [[M-in-depth-interviews]], [[M-quant-methods]], [[M-guerrilla-research]], [[M-b2b-validation]], [[M-usability-testing]]
+
+## Sources
+- [NIST/SEMATECH e-Handbook of Statistical Methods](https://www.itl.nist.gov/div898/handbook/)
+- [Evan Miller. How Not To Run an A/B Test](https://www.evanmiller.org/how-not-to-run-an-ab-test.html)
+
+Links opened and checked on 31.12.2026.

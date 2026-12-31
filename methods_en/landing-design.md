@@ -1,45 +1,90 @@
 ---
 id: M-landing-design
 lang: en
-title: Landing page design — typography with personality, bold colour systems, atmospheric backgrounds, animation patterns, anti-patterns
+title: Landing page design — clear, fast and with character
 area: ux
-sources: ["EN mirror of the RU methodology card M-landing-design (knowledge/methods/landing-design.md); original sources are listed in the RU card"]
+sources: ["EN mirror of the RU card M-landing-design; source links are at the end of the card"]
 stages: [strategy, delivery]
 tags: [design, landing-page, visuals]
-related: [M-double-diamond, M-product-communication, M-usp]
+related: [M-usp, M-message-house, M-product-communication, M-usability-testing, M-ab-testing, M-double-diamond]
 ---
 
-# Landing page design with character
+# Landing page design: clear, fast and with character
 
-**When applied:** creating or redesigning a product landing page; improving the aesthetics
-of existing pages; choosing a visual direction before development.
+## When to apply
+You need a page on which a person decides to leave a request or go away: a new product, a demand check, a redesign. The card answers what to show first, how to make the page recognisable and how to check it before advertising starts.
 
-**Core.**
+## Essence
+A page has three tasks in order: explain in a few seconds what it is and for whom; remove doubts; let the person take a step. Looks help with the first and second but do not replace them.
 
-1. **Typography with personality.** Not Inter and not Arial. A display font for headlines
-   (Space Grotesk, Clash Display, Outfit), a body font for text (DM Sans, Manrope).
-   One display + one body = a system.
+**Order of blocks.** Promise and button → the product at work → for whom and in what situation → proof → price or next step → answers to objections → the button again. A block without a question it answers is removed.
 
-2. **A palette with character.** One dominant brand colour + a contrasting accent for
-   the CTA + neutrals with character (warm, not grey). The palette is defined in CSS variables.
+**A look that is remembered.**
+- Type: one font with character for headings, one calm font for text. Sizes grow in steps, not by a couple of pixels.
+- Colour: one main, one contrasting only for action, neutrals either warm or cool but not random greys.
+- Grid: off-centre layout and large pauses are fine if the reading order survives.
+- Images: a real screen or object instead of stock smiles.
+- Motion: one or two meaningful ones, 200–500 ms, switched off by the `prefers-reduced-motion` setting.
 
-3. **Composition.** Intentional asymmetry (not everything centred); dramatic scale
-   (XXL headlines); generous whitespace; breakouts beyond the grid.
+**Technical limits.** The main block appears within 2.5 seconds, the page hardly jumps (shift up to 0.1), a tap responds within 200 ms. Contrast of normal text is at least 4.5 : 1, everything works from the keyboard and fields are labelled.
 
-4. **Animations.** Load — staggered reveals (fade + slide, delays of 50–150 ms).
-   Scroll — animation-timeline: view() for reveal-on-enter. Hover — translateY/scale,
-   transitions of 300–500 ms. Respect prefers-reduced-motion.
+## Procedure
+1. Write where the person comes from and what they already know: the ad phrase must continue in the heading.
+2. Formulate the promise: what the person will be able to do, how soon, and why it beats their current way.
+3. Collect proof: a number with a source, a review with a name, a screenshot. No proof means the claim goes.
+4. Draw the order of blocks as plain text and let two people read it.
+5. Choose one visual direction and keep to it: calm, editorial, bright or strict.
+6. Build for a phone 360–390 points wide first, then for a computer.
+7. Run a five-second test with five people: what is it, for whom, what to press.
+8. Measure speed on a mid-range phone, check the keyboard and contrast.
+9. Set up events: view, button press, form sent, and make sure they arrive.
 
-5. **Backgrounds.** Not flat: mesh gradients, noise (an SVG texture at 3% opacity), blobs,
-   structural lines.
+## Template / checklist
+`Source of visits | Promise | Proof | Main action | Main objection and answer | Success threshold`
 
-6. **Details.** Thin borders (50% opacity), coloured shadows (not black), selective
-   glassmorphism, a single icon set, a highlight line along the top edge of a card.
+- [ ] The first screen is clear on a phone without scrolling.
+- [ ] There is one main action, repeated at least twice.
+- [ ] No numbers or reviews without a source.
+- [ ] The form asks only for what is needed, and an error explains how to fix it.
+- [ ] There are "sent" and "failed" states.
+- [ ] Title, description and sharing image are filled in.
 
-**Anti-patterns:** generic template design; timid colours; everything centred;
-uniform spacing; monotonous typography; flat backgrounds; identical animations.
+## Worked example
+*Teaching example: the numbers are illustrative.*
 
-**Directions:** Minimalist · Brutalist · Luxury · Playful · Editorial · Dark editorial —
-pick one and hold it to the end.
+A course page: 5,000 visitors, 60 requests, 1.2%. The first screen said "Open new horizons". In a five-second test none of five people named the subject. It became "Learn to read a company's accounts in 4 weeks, 30 minutes a day", the picture became a page of an analysed report, and the form went from seven fields to two. On a phone the main block took 5.8 seconds because of a video and 1.9 without it. In a test with 5,000 visitors per version: 60 and 105 requests, a difference of 0.9 pp with an interval of 0.4 to 1.4. Four things changed at once, so it is impossible to say which one worked, and the conclusions say so.
 
-**Sources:** claudable-design (Claudeable project), generalized for the agent.
+## When it does not fit
+- The promise is not defined: design will hide emptiness, start with positioning.
+- The product is bought through a contract and a meeting: the page only has to be clear and precise.
+- You need a working interface, not a persuasion page.
+
+## Quality criteria
+- At least four of five people retell the page correctly after five seconds.
+- Speed and shift are measured on a phone and within the limits.
+- Every claim is supported.
+- The look is recognisable: with the logo covered the page is not confused with a neighbour's.
+
+## Typical mistakes
+| Mistake | What it leads to | The right way |
+|---|---|---|
+| A heading about the company | People do not find themselves | A heading about the person's result |
+| Animation on every block | Slow and tiring | One or two, with a way to switch off |
+| Everything centred, identical cards | A page like all others | Different scale and importance |
+| A "Learn more" button | Unclear what will happen | Name the action: "Book for 12 March" |
+| Invented reviews | Lost trust and legal risk | Only real ones, with permission |
+
+## Questions that can change the decision
+- What did the person see a minute before this page?
+- Which single thought should they take away if they press nothing?
+- How do we prove the main promise right on the first screen?
+
+## Related maps
+[[M-usp]], [[M-message-house]], [[M-product-communication]], [[M-usability-testing]], [[M-ab-testing]], [[M-double-diamond]]
+
+## Sources
+- [Web Vitals  —  Articles  —  web.dev](https://web.dev/articles/vitals)
+- [Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/WCAG22/)
+- [Why You Only Need to Test with 5 Users — NN/G](https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/)
+
+Links opened and checked on 31.12.2026.

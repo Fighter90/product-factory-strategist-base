@@ -110,7 +110,7 @@ A product lead arrives with a vague request ("understand users", "validate the i
 
 **Benchmark checklist:** the task is written down; the competitor pool is complete but manageable; criteria measured identically; data verified; the matrix and conclusions tied to the business goal; hypotheses fixed.
 
-## Common mistakes
+## Typical mistakes
 - Choosing a method "by habit" (always interviews or always a survey) without linking to the question type.
 - Trying to get "how many" from 8 interviews or "why" from a survey with closed options.
 - Desk research as the only source: an outdated report, transferring numbers from another country, a trend taken as a cause, ignoring internal data.
@@ -120,6 +120,22 @@ A product lead arrives with a vague request ("understand users", "validate the i
 - Full trust in what people *say* without behavioral verification (analytics, observation).
 - Ignoring DD non-linearity: returning to Define after tests is normal.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+The question is "why do people abandon the form", the budget two weeks. Options: logs tell in a day which field they leave at ("income", 41%); five observations in three days tell why (people do not know if it is before or after tax); a ten-day test tells whether a hint helped. A survey of 500 did not make the list: it would ask about reasons people do not remember and take all the time. The order "where, why, did it help" gave an answer in 14 days. Starting with a survey would have given a chart of opinions on day 14.
+
+## When it does not fit
+- A past study already has the answer: check the archive.
+- The decision will not change.
+- You have less than a day: ask support and watch five recordings.
+
+## Quality criteria
+- The method fits the question "where", "why", "how much" or "did it help".
+- What the method will not show is written down.
+- Methods go from cheap to expensive.
+- It is known who decides what on the results.
+
 ## Questions that can change the decision
 - Which decision will be made and by whom; what happens if the answer is "no"?
 - What do we already know from internal data (analytics, tickets, reviews, past studies)?
@@ -128,5 +144,11 @@ A product lead arrives with a vague request ("understand users", "validate the i
 - Is error tolerable: is the decision reversible (a quick pilot) or expensive (a launch, investment)?
 - Is there an analyst/statistician for sample size and power calculations?
 
-## Related cards
+## Related maps
 [[M-brief-hypotheses]], [[M-audience-research]], [[M-in-depth-interviews]], [[M-interview-analysis]], [[M-quant-methods]], [[M-marketing-research]], [[M-competitors]], [[M-market-sizing]], [[M-source-criticism]], [[M-usability-testing]], [[M-ai-in-research]], [[M-synthetic-respondents]]
+
+## Sources
+- [When to Use Which User-Experience Research Methods — NN/G](https://www.nngroup.com/articles/which-ux-research-methods/)
+- [User research - Service Manual - GOV.UK](https://www.gov.uk/service-manual/user-research)
+
+Links opened and checked on 31.12.2026.

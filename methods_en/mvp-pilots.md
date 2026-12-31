@@ -73,6 +73,22 @@ A pre-launch checklist: the goal and testable hypotheses · metrics and threshol
 - Scaling on unconvincing results; explaining failure by external causes without data.
 - Not involving critical participants (an analyst, lawyers), so the test gets "shut down" after the start.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A pilot of self-checkouts in 40 stores. The target was written in advance: the queue goes from 8 minutes to 6. After a month it was 6.4, almost a success. But in 40 similar stores without them the queue also shrank, from 8 to 7.4: the season ended. The real effect is (8 − 6.4) − (8 − 7.4) = 1.0 minute, not 1.6. The checkout pays back at 1.2. Decision: do not roll out to 400 stores but repeat in large ones, where the effect was 1.7. Without a comparison group the pilot would have "proven" something that is not there.
+
+## When it does not fit
+- The answer can be had more cheaply, by a talk or an ad.
+- The pilot cannot be stopped once started.
+- Participants are picked from the happiest customers.
+
+## Quality criteria
+- The goal and threshold are written before the start.
+- There is a comparison group or an honest note that there is none.
+- It is known who decides on the results and when.
+- It is described how the pilot differs from normal work.
+
 ## Questions that can change the decision
 - Which main uncertainty are we removing: value, usability, economics, technical feasibility?
 - Can the hypothesis be tested manually/without development (a pilot) before building an MVP?
@@ -80,5 +96,11 @@ A pre-launch checklist: the goal and testable hypotheses · metrics and threshol
 - Is emotion needed (an MLP), or is the base function enough to test value?
 - What exactly to close/revise if the thresholds are only partially met?
 
-## Related cards
+## Related maps
 [[M-solution-design]], [[M-pmf-scaling]], [[M-traction-model]], [[M-product-metrics]], [[M-usability-testing]], [[M-usp]], [[M-risks]], [[M-roadmap]], [[M-delivery]], [[M-decision-daci]]
+
+## Sources
+- [Lean startup — Wikipedia](https://en.wikipedia.org/wiki/Lean_startup)
+- [Difference in differences — Wikipedia](https://en.wikipedia.org/wiki/Difference_in_differences)
+
+Links opened and checked on 31.12.2026.

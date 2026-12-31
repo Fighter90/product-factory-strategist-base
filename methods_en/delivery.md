@@ -11,7 +11,7 @@ related: [M-roadmap, M-mvp-pilots, M-solution-design, M-product-metrics, M-decis
 
 # Delivery: what you need to know when committing to a plan
 
-## When to use
+## When to apply
 When a strategy or roadmap includes deadlines and effects: to assess realism, to understand which roles and stages sit between "the hypothesis is validated" and "the value metric changed in production," and not to promise more than the process can sustain. A short map: without the details of Scrum/DevOps.
 
 ## Core idea
@@ -70,6 +70,22 @@ Checklist: the scope is cut down to MVP/MLP · the estimate comes from the imple
 - An indicator in the yellow zone for two sprints — and "we will fix it someday"; process tasks never make it into the sprint backlog.
 - Each team separately ships "green" releases, but the aggregate effect hits latency and GMV — there is no shared calendar and dependency map.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A task takes 14 days from start to release, and people actually work on it for 2: flow efficiency is 14%. The rest is waiting for review and approval. Twelve tasks are in progress and six ship per week, so by Little's law each lives 12 / 6 = 2 weeks. Limit work to six at the same speed and the time becomes one week, with nobody working faster. The promise to the committee rests on history: over the last 20 weeks 85% of tasks of this size shipped within 16 days, so we name 16, not "two weeks if we are lucky".
+
+## When it does not fit
+- It is unclear what to build: flow will speed up shipping the wrong thing.
+- All the work sits with a contractor: manage the contract and acceptance.
+- A team of one.
+
+## Quality criteria
+- The date is based on history or size, not on a wish.
+- The number of tasks in progress is visible.
+- The promise has a scope, a date and what is dropped if late.
+- Readiness is checked on a working product.
+
 ## Questions that can change the decision
 - Who from engineering/analytics confirmed the time and scope? Which blockers and external dependencies remain?
 - Are there release windows, feature freezes, or regulatory gates that constrain the date?
@@ -77,5 +93,11 @@ Checklist: the scope is cut down to MVP/MLP · the estimate comes from the imple
 - What does the team roll back, and who makes that call at night?
 - What is the cost of delay compared to the cost of an error: is it worth shipping without an experiment (a critical bug) or mandatory with one (pricing)?
 
-## Related cards
+## Related maps
 [[M-roadmap]], [[M-mvp-pilots]], [[M-solution-design]], [[M-product-metrics]], [[M-decision-daci]], [[M-risks]], [[M-team]], [[M-product-communication]]
+
+## Sources
+- [DORA — DORA’s software delivery performance metrics](https://dora.dev/guides/dora-metrics/)
+- [Scrum Guide — Scrum Guides](https://scrumguides.org/scrum-guide.html)
+
+Links opened and checked on 31.12.2026.

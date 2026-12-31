@@ -92,6 +92,22 @@ Exit artifact: platform type → signals → the chosen option from the four wit
 - Building a broad architectural "spaceship": the system can do everything, but integration requires understanding the entire model.
 - Ignoring client readiness: "savings for the company" does not motivate the client team that bears the migration cost.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Three products call themselves a platform. A taxi service has two sides and value grows with drivers nearby: a transaction platform. A site builder with a template store gets 90% of revenue from subscriptions and 4% from outside authors: a product with an add-on. A corporate portal with single sign-on has no outside participants: an internal system. The check is simple: remove one side and see whether value remains. For the taxi everything disappears, for the builder almost nothing. The plan depends on the answer: the first needs density, the second a better editor, the third fewer support tickets.
+
+## When it does not fit
+- The argument is only about the name and does not affect the plan.
+- The product is an idea and the sides are not defined.
+- You need a market estimate, not a type.
+
+## Quality criteria
+- The type is chosen by the check "what remains without one side".
+- The network effect is named and shown to exist.
+- The type tells where to spend the first money.
+- It is written why it is not another type.
+
 ## Questions that could change the decision
 - How many teams will face the task next year by plan, not "someday"?
 - What is the real cost of core + integrations vs N local solutions over 3–5 years?
@@ -101,3 +117,8 @@ Exit artifact: platform type → signals → the chosen option from the four wit
 
 ## Related maps
 [[M-platform-ecosystem-audit]], [[M-platform-case-concept]], [[M-platform-economics]], [[M-platform-risks-rollout]], [[M-business-models]], [[M-unit-economics]]
+
+## Sources
+- [The Network Effects Manual: 16 Different Network Effects (and counting)](https://www.nfx.com/post/network-effects-manual)
+
+Links opened and checked on 31.12.2026.

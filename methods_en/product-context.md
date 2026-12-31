@@ -111,6 +111,22 @@ Checklist: the stage is justified by metrics, not by the product's name · the p
 - Applying a framework (Double Diamond, HADI) as a ritual without checking whether the conclusions fit the context.
 - Ignoring the "shut down / pivot" option: every product strategy must answer under what conditions this is discussed.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Day one on "office lunch delivery". In two hours a page is ready: 140 offices, 3,200 lunches a day, average order 420, revenue of about 28 million a month at 21 working days. Who pays: the company in 90 offices, people themselves in 50. What changed in six months: the kitchen and the minimum order. What we do not know: how many offices leave and why. The last line proved the most important: the client said "everyone likes it", while contracts show 11 terminations in a quarter. Without the context page this would have surfaced at the defence.
+
+## When it does not fit
+- The product is yours and you work in it daily: update only what changed.
+- You need an answer to one question.
+- The client asks to hide source numbers: agree on that before starting.
+
+## Quality criteria
+- Numbers have a date and a source.
+- What changed in six months is recorded separately.
+- There is a "do not know" list and who can answer.
+- The page fits one screen and the product owners have read it.
+
 ## Questions that could change the decision
 - On which metric and over which period is the stage confirmed? Is there seasonality or subsidies distorting it?
 - Who makes the decision, and which dependencies (teams, APIs) can block the plan?
@@ -120,3 +136,9 @@ Checklist: the stage is justified by metrics, not by the product's name · the p
 
 ## Related maps
 [[M-strategy-growth]], [[M-external-environment]], [[M-customers]], [[M-competitors]], [[M-goals-drivers-bets]], [[M-landscapes]], [[M-jtbd]], [[M-product-metrics]], [[M-market-sizing]], [[M-decision-daci]], [[M-problem-design]], [[M-pmf-scaling]]
+
+## Sources
+- [The Four Big Risks — SVPG](https://www.svpg.com/four-big-risks/)
+- [Business Model Canvas – Download the Official Template](https://www.strategyzer.com/library/the-business-model-canvas)
+
+Links opened and checked on 31.12.2026.

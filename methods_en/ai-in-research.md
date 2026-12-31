@@ -11,7 +11,7 @@ related: [M-synthetic-respondents, M-interview-analysis, M-in-depth-interviews, 
 
 # AI in research
 
-## When to use
+## When to apply
 When you need to speed up research routine (transcription, first-pass coding, drafts of guides and hypotheses, search across the interview base),
 but keep the quality of conclusions. The main takeaway: AI answers must be checked against your own data, otherwise it is just
 beautiful text. AI is best brought in after session design and data storage are settled: without a basic understanding of the
@@ -107,7 +107,7 @@ with a knowledge base (GPTs, Gems, Dify, NotebookLM, Spaces). An assistant = sys
 **Checklist "can this AI output be used":** links to sources exist; quotes verified; no prevalence estimates without data; discrepancies across
 re-runs explained; the "produced with AI" note preserved; no PII left the perimeter.
 
-## Common mistakes
+## Typical mistakes
 | Mistake | Consequence | Fix |
 |---|---|---|
 | Accepting an output without sources | Fiction in the report | Require quotes and verify them |
@@ -121,6 +121,22 @@ re-runs explained; the "produced with AI" note preserved; no PII left the perime
 | Internal data in an external service | Leak | Internal perimeter or anonymization |
 | Presenting a model's output as the result of the research | Loss of responsibility | A human signs the conclusion |
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+The model sorted 200 reviews into themes. A researcher blindly labelled 40 of them: 34 matched, or 85%; with such a small check the interval is wide, roughly 71–93%. That is enough for a list of themes. But on "payment" the person found 10 reviews and the model only 6: it misses 40% of the most expensive complaints. So "payment is 8% of reviews" cannot go into the report, while "reviews contain payment complaints, here are six quotes" can. Next, fix the instruction for this theme and check on 40 new reviews, not the same ones.
+
+## When it does not fit
+- You need real people's words about a new experience: the model does not know them and will invent something plausible.
+- The material contains personal data and there are no transfer rules.
+- Nobody is ready to check a sample by hand.
+
+## Quality criteria
+- The share of matches with manual labels and the size of the check are stated.
+- Quotes are compared with the original records word for word.
+- It is clear what the model did and what a person did.
+- Synthetic answers are never presented as customer opinion.
+
 ## Questions that can change the decision
 - What data (interviews, tickets, metrics) exists, and can it be passed to the model? If not — drafts and templates only.
 - What counts as evidence in the final document? If only respondent data — AI is limited to an auxiliary role.
@@ -130,3 +146,10 @@ re-runs explained; the "produced with AI" note preserved; no PII left the perime
 
 ## Related maps
 [[M-synthetic-respondents]], [[M-interview-analysis]], [[M-in-depth-interviews]], [[M-ux-backlog]], [[M-research-types]], [[M-source-criticism]], [[M-brief-hypotheses]], [[M-quant-methods]]
+
+## Sources
+- [Synthetic Users: If, When, and How to Use AI-Generated “Research” — NN/G](https://www.nngroup.com/articles/synthetic-users/)
+- [[2306.05685] Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685)
+- [AI Risk Management Framework — NIST](https://www.nist.gov/itl/ai-risk-management-framework)
+
+Links opened and checked on 31.12.2026.

@@ -114,6 +114,22 @@ Bets of different scale coexist in one plan: quick wins (a horizon of ~3 months,
 - A roadmap as a promise, not a tool of choice: no room for change; the "right to fail" is requested after the failure.
 - Nobody can see what was de-prioritized, and nobody explained why.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Before: "March — new account area, April — chat, May — reports". After: "Q1 — a new customer gets the first report within a day without help (today 3 days, 38% manage without a call; target 60%)". Three bets sit under this outcome, and chat dropped out: it would shorten the wait for a call, not the need for one. In February the first bet moved 38 to 47%, the second was cut down, the third cancelled. The old plan would call that a missed deadline, the new one a normal decision. Dates stay with two partner commitments, kept on a separate line.
+
+## When it does not fit
+- Date and scope are set by contract or law.
+- The team only fixes bugs.
+- The outcome cannot be measured even roughly.
+
+## Quality criteria
+- Every line has people, a change and a "from – to" number.
+- Dated commitments are separate from bets.
+- What was left out and why is recorded.
+- The plan is revised on data and the change is visible.
+
 ## Questions that can change the decision
 - Which minimal signal in 2–4 weeks will show whether to continue (which output proxy and threshold)?
 - Does a proven output → outcome link exist, or is it a hypothesis?
@@ -124,5 +140,12 @@ Bets of different scale coexist in one plan: quick wins (a horizon of ~3 months,
 - Which demand season does the outcome measurement fall into, and might the season force moving phases or validation?
 - What happens if we do nothing (the inertial scenario of the metric)?
 
-## Related cards
+## Related maps
 [[M-strategy-growth]], [[M-goals-drivers-bets]], [[M-risks]], [[M-success-metrics]], [[M-team]], [[M-mvp-pilots]], [[M-pmf-scaling]], [[M-traction-model]], [[M-decision-daci]]
+
+## Sources
+- [Product Roadmaps — SVPG](https://www.svpg.com/product-roadmaps/)
+- [Opportunity Solution Trees — Product Talk (Teresa Torres)](https://www.producttalk.org/opportunity-solution-trees/)
+- [Google re:Work - Guides: Set goals with OKRs](https://rework.withgoogle.com/intl/en/guides/set-goals-with-okrs)
+
+Links opened and checked on 31.12.2026.

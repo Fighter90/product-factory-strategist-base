@@ -59,9 +59,31 @@ Revenue: … [C###] · Costs: … [C###] · Metrics: … · Uncopyable advantage
 - "Social networks" as channels without a channel price; vanity metrics (downloads instead of repeat purchases).
 - "We do X better" as the advantage — that is not a moat; look for structure (data, network, contracts).
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A tool rental service. Nine blocks were filled in an hour, each with a note on what it rests on: "problem" on 6 interviews, "price" on a guess, "channels" on a guess, "unfair advantage" on a guess. The most dangerous block is not the emptiest one but the one whose error ruins everything: price. At 300 a day and three rentals a month a 6,000 drill pays back in 6–7 months, at one rental in 20. So the first check is rental frequency, not design. An ad and five drills from home give the answer in two weeks.
+
+## When it does not fit
+- The product works and earns: you need a model and numbers, not a canvas.
+- The document is for a bank or procurement.
+- The team plans to fill it once and forget it.
+
+## Quality criteria
+- Each block shows its ground: a fact, a talk or a guess.
+- One riskiest block and its check are chosen.
+- It is about a specific segment, not "everyone".
+- There is a date for the next version.
+
 ## Questions that can change the decision
 - Which box dies first if the main forecast fails?
 - What is the cheapest test of the riskiest box this week?
 
 ## Related maps
 [[M-business-models]], [[M-unit-economics]], [[M-product-frameworks]], [[M-goals-drivers-bets]]
+
+## Sources
+- [Lean Canvas — LEANSpark (Ash Maurya)](https://leanspark.ai/leancanvas)
+- [The Four Big Risks — SVPG](https://www.svpg.com/four-big-risks/)
+
+Links opened and checked on 31.12.2026.

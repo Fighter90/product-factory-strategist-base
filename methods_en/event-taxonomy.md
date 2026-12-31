@@ -39,3 +39,24 @@ You are rolling out product analytics from scratch; events have grown into a "zo
 
 ## Connections
 Events feed `M-product-metrics` (funnels, retention, the metric tree), cover the journey points from `M-cjm` and provide the data for checking hypotheses and validation from `M-roadmap`.
+
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Before the clean-up a purchase was logged by three events: "buy", "Purchase" and "order_success". An analyst added them up and got 5,400 purchases against 3,000 in the payment system: one event fired on page open, another was duplicated on refresh. Under the rule "object plus action in the past tense" one "order_paid" remained with amount, currency and order number. Repeats are cut by order number. A week's reconciliation with the payment system: 2,980 against 3,000, a 0.7% gap with a 2% tolerance. Only now can the event be used in a funnel.
+
+## When it does not fit
+- The product is still on paper: describe the 10 main events and stop.
+- You need one count that already sits in the orders database.
+- Nobody will maintain the dictionary: it will be outdated in two releases.
+
+## Quality criteria
+- Event names follow a single rule.
+- Every event has a question it answers.
+- Key events are reconciled with an independent source.
+- Fields contain no personal data.
+
+## Sources
+- [Naming conventions: why you need them for clean data — Twilio](https://www.twilio.com/en-us/resource-center/naming-conventions-for-clean-data)
+
+Links opened and checked on 31.12.2026.

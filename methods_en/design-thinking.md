@@ -11,7 +11,7 @@ related: [M-cjm, M-jtbd, M-usability-testing, M-workshops, M-dogfooding, M-in-de
 
 # Design Thinking and user experience design
 
-## When to use
+## When to apply
 When the solution is not obvious, the product is new or being rethought, success depends on understanding the user, uncertainty is high, and there is access
 to people and a willingness to experiment. It helps avoid "building the product for ourselves." It does not fit when the decision is already made, the task is routine, strict quantitative
 calculations or scientific research are needed, there is no access to users, the deadline was "yesterday," or the system is rigidly regulated by standards.
@@ -99,6 +99,22 @@ on the target audience; the result landed in the backlog/roadmap ([[M-ux-backlog
 | Applying the method when the decision is already made | Imitation | Honestly choose a different format |
 | Taking a test on three people for statistics | False confidence | It is a signal, not proof |
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A clinic asks to "make booking easier". In the empathise stage the team talked to eight patients and sat at the front desk: 5 of 8 came without a booking although they knew the site, because they did not know which doctor they needed. The task changed from "a convenient form" to "help people understand whom to see". Out of 30 ideas two were taken into a paper prototype with six questions. Six people tried it in a day: four chose the right doctor, two got stuck on the word "symptomatology". The word was replaced and the test repeated. Three days against three months of building a form that would not have solved the problem.
+
+## When it does not fit
+- The problem is measured and clear, you need execution.
+- The answer depends on technology or law rather than people.
+- You have no access to those you design for.
+
+## Quality criteria
+- The task wording changed or was confirmed after meeting people.
+- The prototype was shown to those who have the problem.
+- What failed and what was fixed is recorded.
+- It is known which decision follows the check.
+
 ## Questions that can change the decision
 - Is there access to users and time for empathy? If not — the results can only count as hypotheses.
 - Is the decision predetermined by the leadership? Then validation is needed, not generation.
@@ -106,5 +122,11 @@ on the target audience; the result landed in the backlog/roadmap ([[M-ux-backlog
 - Are internal systems and roles involved (is BPMN needed)?
 - What counts as success: an insight, a prototype, a validated hypothesis, a finished solution? The depth of the cycle depends on this.
 
-## Related cards
+## Related maps
 [[M-cjm]], [[M-jtbd]], [[M-usability-testing]], [[M-workshops]], [[M-dogfooding]], [[M-in-depth-interviews]], [[M-solution-design]], [[M-problem-design]], [[M-mvp-pilots]], [[M-ux-frameworks]], [[M-ux-backlog]]
+
+## Sources
+- [Design Thinking 101 — NN/G](https://www.nngroup.com/articles/design-thinking/)
+- [The Double Diamond - Design Council](https://www.designcouncil.org.uk/resources/the-double-diamond/)
+
+Links opened and checked on 31.12.2026.

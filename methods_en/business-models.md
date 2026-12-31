@@ -11,7 +11,7 @@ related: [M-growth-frameworks, M-monetization, M-unit-economics, M-market-sizing
 
 # Business model, PLG / MLG / SLG, and the three lenses of innovation
 
-## When to use
+## When to apply
 "Which business model and growth model to choose (PLG or SLG, subscription or commission)?", "is the innovation viable?", "how to connect product strategy and business strategy?", "how to defend the project before leadership?".
 
 ## Core idea
@@ -82,12 +82,28 @@ Three lenses:
 | Viability | | | | | |
 Exit artifact: growth model with justification → business model with calculation → three lenses → function map → defense document.
 
-## Common mistakes
+## Typical mistakes
 - Choosing PLG for a product with a high deal size and a decision-maker (or SLG for mass self-serve).
 - Describing Viability in words without unit economics and market size.
 - Counting a lens as passed by the team's opinion rather than user data.
 - Not aligning product and business strategy (different focal metrics without a common cascade).
 - An example of bad synergy from the skill (IE): large-scale growth without meeting standards led to losing the market.
+
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A marketplace for craftspeople: 1,000 sellers with average turnover of 60,000 a month. A subscription of 2,000 brings 2 million a month, a 5% commission brings 3 million. On paper commission wins. But the top 10% of sellers make 60% of turnover, or 1.8 million of commission, and they benefit most from moving to direct sales. If half of them leave, 2.1 million remains: almost the same as the subscription, but with risk. So we test a mixed model, a subscription plus a low commission with a cap for large sellers, on two groups of new sellers.
+
+## When it does not fit
+- Nobody needs the product yet: a revenue model will not cure missing demand.
+- You only need a price within a chosen model.
+- The payment method is set by law or by the client's contract.
+
+## Quality criteria
+- At least two models are compared on the same customer base.
+- It is checked who pays the most and what is in their interest.
+- Costs that grow with revenue are named.
+- There is a condition under which the model must change.
 
 ## Questions that can change the decision
 - Who makes the purchase decision: the user, a manager, or procurement?
@@ -98,3 +114,9 @@ Exit artifact: growth model with justification → business model with calculati
 
 ## Related maps
 [[M-growth-frameworks]], [[M-monetization]], [[M-unit-economics]], [[M-market-sizing]], [[M-strategy-growth]], [[M-product-context]], [[M-risks]], [[M-product-communication]], [[M-external-environment]]
+
+## Sources
+- [Business Model Canvas – Download the Official Template](https://www.strategyzer.com/library/the-business-model-canvas)
+- [13 Metrics for Marketplace Companies — Andreessen Horowitz](https://a16z.com/13-metrics-for-marketplace-companies/)
+
+Links opened and checked on 31.12.2026.

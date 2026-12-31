@@ -11,7 +11,7 @@ related: [M-basic-statistics-pm, M-product-metrics, M-goals-drivers-bets, M-quan
 
 # A/B testing: the full cycle and alternatives
 
-## When to use
+## When to apply
 You need to prove a causal link "change X → shift in metric Y" before rolling out to all users, estimate how much traffic and how many weeks this will take, and interpret the result honestly. Alternatives apply when random user assignment is impossible (network effects, offline, "already rolled out to everyone").
 
 ## Core idea
@@ -91,13 +91,29 @@ Risks and Plan B: rollback button, guardrail stop-conditions ___
 ```
 Pre-launch checklist: A/A passed (p>0.1) · group sizes as planned · exposure before the action · correction and decision rule documented · MDE justified by economics · a decision date and owner exist.
 
-## Common mistakes
+## Typical mistakes
 - MDE "taken off the top of the head" or fitted after the start; α/β changed "on the fly."
 - 10+ metrics without a correction; conclusions drawn from metrics outside the hypothesis.
 - Extending a gray test "for one more week"; stopping at the first flag.
 - No A/A or health dashboard — the "victory" turns out to be a cache bug or late-exposure.
 - Comparing non-equivalent subgroups (updaters vs everyone); ignoring traffic structure (Simpson).
 - Launching without a rollback plan; conflict with another team's parallel test.
+
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+In control 800 of 20,000 paid (4.0%), in the variant 900 of 20,000 (4.5%). The difference is +0.5 pp, its standard error is √(0.04 × 0.96 / 20,000 + 0.045 × 0.955 / 20,000) ≈ 0.20 pp, and the 95% confidence interval runs from +0.1 to +0.9 pp. The result is statistically significant (p ≈ 0.013). But the change pays back only at +0.7 pp, and the interval still allows +0.1. The honest conclusion: there is an effect, and it is not proven to be large enough. Either rerun on a new sample or ship a cheaper version.
+
+## When it does not fit
+- You need to know why, not how much: a test shows the difference, not the cause.
+- The decision is irreversible or concerns safety.
+- Traffic is enough only for an effect nobody believes in.
+
+## Quality criteria
+- The conclusion gives effect size and interval, not just p.
+- The interval is compared with the payback threshold.
+- No peeking: either a fixed duration or a sequential method.
+- Segments discovered after the test are marked as new hypotheses.
 
 ## Questions that can change the decision
 - Which minimum effect is economically justified, and which MDE is realistically achievable with our traffic?
@@ -119,3 +135,10 @@ Choice rule: can split in advance by user → classic; only by geo → regional;
 
 ## Related maps
 [[M-basic-statistics-pm]], [[M-product-metrics]], [[M-goals-drivers-bets]], [[M-quant-methods]], [[M-mvp-pilots]], [[M-traction-model]]
+
+## Sources
+- [Rules of Thumb – ExP Platform](https://exp-platform.com/rules-of-thumb/)
+- [Evan Miller. Sample Size Calculator](https://www.evanmiller.org/ab-testing/sample-size.html)
+- [CUPED: improving experiment sensitivity — ExP Platform](https://exp-platform.com/cuped/)
+
+Links opened and checked on 31.12.2026.

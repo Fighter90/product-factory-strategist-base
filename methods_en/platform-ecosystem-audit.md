@@ -90,6 +90,22 @@ Auto-checks:
 - Not flagging the gaps: "unknown" in the map must stay visible and go into the verification plan, not be erased when the document is reworked.
 - Not flagging the unknown: a map without a "hypothesis" flag turns assumptions into "facts" at the defense.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+An audit of an extension store: 180 developers, 420 extensions. Nice numbers, but only 95 extensions are active (updated within six months) and four authors give 70% of installs. Two of them already sell directly. Dependence is mutual: one leaves and 25% of installs sag. The platform is "wide but fragile". The recommendation is not "attract more authors" but to keep the four and help the next ten: they have demand but cannot take payments. In a quarter check the top-4 share: from 70 to 55% with installs not falling.
+
+## When it does not fit
+- There are no external participants or fewer than ten.
+- You need to choose a technology, not assess relationships.
+- There is no access to activity data: you will get a list of logos.
+
+## Quality criteria
+- Registered and active participants are separated.
+- The share of the largest is calculated.
+- Those who left were interviewed.
+- Conclusions come down to two or three actions with dates.
+
 ## Questions that can change the decision
 - Which share of the "differences" between implementations is genuinely meaningful scenario specifics, and not accumulated crutches?
 - What does it cost now to support all local solutions (FTE per quarter), and what does "doing nothing" for another year cost?
@@ -98,5 +114,10 @@ Auto-checks:
 - Which change in one scenario repeats the most in others (a shared CJM)?
 - Which of the 2–3 candidates will produce the first verifiable result fastest — start the assessment with it ([[M-platform-case-concept]])?
 
-## Related cards
+## Related maps
 [[M-platforms-types-criteria]], [[M-platform-case-concept]], [[M-platform-economics]], [[M-platform-risks-rollout]], [[M-source-criticism]], [[M-unit-economics]]
+
+## Sources
+- [The Network Effects Manual: 16 Different Network Effects (and counting)](https://www.nfx.com/post/network-effects-manual)
+
+Links opened and checked on 31.12.2026.

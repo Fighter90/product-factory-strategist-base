@@ -103,6 +103,22 @@ new pains/metrics, patch — edits; the change date in the name/properties.
 | CX and UX mixed | Tasks go to the wrong people | Typing of records |
 | Old insights are never retracted | Decisions on outdated data | Shelf life, the stale status, re-evaluation |
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A check left 37 remarks. Score each: how many people meet it, how much it hinders (1–4), how much work. "Cannot see the file uploaded": 60% of people, severity 3, one day, a score of 0.6 × 3 / 1 = 1.8. "Icon of the wrong shade": 100%, severity 1, one day, 1.0. "Cannot correct a passport number": 4%, severity 4, three days, 0.05, yet it is a dead end and the person cannot finish. Dead ends have their own rule: fix in the next release whatever the score. Take the first and third, the shade waits. 21 remarks were closed as duplicates.
+
+## When it does not fit
+- There are fewer than ten remarks: just fix them.
+- The product will soon be rebuilt entirely.
+- Nobody knows how many people meet the problem and nobody will find out.
+
+## Quality criteria
+- A remark describes behaviour, not taste.
+- Dead ends are fixed out of turn.
+- There is an owner and a release for the fix.
+- After the fix it was checked that things improved.
+
 ## Questions that can change the decision
 - Who will maintain the knowledge base (owner and ritual)? Without this, a simple table is better than a complex system.
 - Do all the people who need the knowledge have access to the tracker? Otherwise, an open table.
@@ -110,5 +126,11 @@ new pains/metrics, patch — edits; the change date in the name/properties.
 - How many studies per quarter: with single-digit counts a table is enough, with hundreds you need an Ops role and tags.
 - Which data must not go into external services (personal data, trade secrets)?
 
-## Related cards
+## Related maps
 [[M-cjm]], [[M-usability-testing]], [[M-ux-heuristics]], [[M-dogfooding]], [[M-workshops]], [[M-ai-in-research]], [[M-synthetic-respondents]], [[M-product-metrics]], [[M-interview-analysis]], [[M-source-criticism]], [[M-decision-daci]]
+
+## Sources
+- [10 Usability Heuristics for User Interface Design — NN/G](https://www.nngroup.com/articles/ten-usability-heuristics/)
+- [RICE Prioritization Framework for Product Managers [+Examples]](https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers)
+
+Links opened and checked on 31.12.2026.

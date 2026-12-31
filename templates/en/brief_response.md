@@ -1,49 +1,49 @@
 # Brief response: five-part document — <project>
 
-> Parts follow the brief's order; calculations next to the decisions they justify; numbers tagged [C###]/[S###].
+> Parts follow the brief's order; calculations sit next to the decisions they justify; numbers are tagged [C###]/[S###].
 
 ## Part 1 · First customers, problem, offer, expected outcome
-- Первые клиенты (сегмент, доступная база [C###]) · выбранная проблема (какая помощь, в какой момент) · предложение (название + что человек видит/делает) · ожидаемый результат планового периода с целями заказчика.
+- First customers (segment, available base [C###]) · the chosen problem (what help, at what moment) · the offer (a name plus what the person sees and does) · the expected result of the planning period next to the client's goals.
 
 ## Part 2 · Customer problem analysis
-- Восстановленный случай: последний момент норм → сигнал → кому обратился → что сделал → когда разрешилось → последствие → последний момент помощи. Истории нет — реконструкция с помеченными допущениями + «что спросим и какие записи восстановят ход».
-- Различение сигнала и причины (версии → разные действия).
-- Причины отставания заказчика (приток / действие / удержание) — предположение + проверка.
-- Сопоставление с серьёзной альтернативой: у скольких / как часто / тяжесть / доля случаев с вовремя возможной помощью; какой ущерб важнее.
-- Подбор сведений: рассказ клиента, учёт обращений, не обратившиеся; период; повторные ≠ новые.
-- Проверяемое предположение: действие → результат; наблюдение для смены приоритета; допущения; диапазон вместо прогноза.
+- A reconstructed case: the last normal moment → signal → whom they turned to → what they did → when it was resolved → consequence → the last moment when help was possible. No story available: a reconstruction with marked assumptions plus "what we will ask and which records will restore the course of events".
+- Signal separated from cause (versions → different actions).
+- Reasons why the client lags behind (arrivals / action / retention): an assumption and its check.
+- Comparison with a serious alternative: how many people, how often, how severe, share of cases where timely help was possible; which harm matters more.
+- Collecting evidence: the customer's story, the log of requests, those who did not contact support; the period; repeat cases are not new ones.
+- A testable assumption: action → result; the observation that would change the priority; assumptions; a range instead of a forecast.
 
 ## Part 3 · Offer and path to the customer
-- Услуга глазами пользователя: момент → что видит → действие → как узнает, что решено. Обещание + тарифы + чьё согласие.
-- Весь путь для КАЖДОЙ роли (приглашение без ответа / отказ / отзыв).
-- Одна операция до конца (условия → шаги → где виден итог; повторное нажатие ≠ второй список).
-- Почему выберет этот способ: сравнение с привычными; какой шаг исчезнет; насколько раньше вмешаться.
-- Состав первого запуска: есть / добавить / без чего обойтись; тариф vs отдельно.
-- Проверка удобства: одна задача двумя способами; порядок участников менять; подсказки/ошибки/время; платная — цена при бесплатной альтернативе.
-- Что пригодится второй группе / что проверять заново.
-- Привлечение: два рынка (весь/доступное/достижимое; доли от баз заказчика); кому подходит первый сценарий; способы → момент/охват/доля; допущения подписаны; шаги остановки.
-- Сведение чисел: начало + новые − выбывшие; один способ на подключение; вклад = факт − обычное; CAC канала. Не приписывать инициативе весь прирост.
-- Активность: из какого числа подключённых; доля действия; часть роста от групп, часть от доли; «срабатывает само» — польза даже при реже открывающих.
+- The service through the user's eyes: moment → what they see → action → how they learn it is resolved. The promise, the plans and whose consent is needed.
+- The whole path for EVERY role (an invitation without an answer / a refusal / a withdrawal).
+- One operation to the end (conditions → steps → where the result is visible; pressing twice must not create a second list).
+- Why people will choose this way: comparison with habitual ones; which step disappears; how much earlier one can step in.
+- Scope of the first launch: what exists / what to add / what to do without; part of a plan or sold separately.
+- Usability check: one task done in two ways; change the order between participants; hints, errors, time; for a paid service, the price next to a free alternative.
+- What will be useful to the second group and what must be checked again.
+- Acquisition: two markets (total / available / obtainable; shares of the client's bases); whom the first scenario suits; methods → moment / reach / share; assumptions are labelled; stopping steps.
+- Reconciling the numbers: opening balance + new − departed; one method per connection; contribution = actual − usual; CAC by channel. Do not credit the initiative with the whole increase.
+- Activity: out of how many connected; the share taking action; which part of growth comes from groups and which from the share; "works by itself" means benefit even for those who rarely open it.
 
 ## Part 4 · Customer benefit and operator profit
-- Один главный результат + признак наступления (открытие ≠ результат; нужна запись факта).
-- Таблица: польза / работа услуги / нежелательные последствия (+ уточнения).
-- Единица счёта; числитель/знаменатель; период; воспроизводимость; неизвестный итог отдельно.
-- Порог и способ расчёта до запуска; диапазон совместимый с пользой и нулём = данных недостаточно.
-- Сравнение с более простым способом (когда оправдан дорогой).
-- Пробный запуск: кого включать / с чем сравнивать / что считать / хватит ли времени / действия по результату.
-- Прибыль: база → + доп. оплаченные месяцы × ставка → − новые прямые расходы; скольким номерам и в каком месяце доступна услуга; разницы по месяцам планового года.
-- Удержание: почему влияет; проверка по платежам; наблюдение после выхода из группы.
-- Другие пути денег: экономия поддержки = действительно исчезающие затраты; высвободившееся время — отдельно.
-- Граница решения: формула; при слабом спросе/удержании/стоимости; неизвестная цена → формула + значение к узнаванию.
-- Окупаемость разработки отдельно; предельная сумма вложений; деньги после планового года → следующие годы.
-- Долгосрочный прогноз: группы одинакового размера; Σ(прибыль × вероятность остаться); условный расчёт при нехватке данных.
+- One main result and the sign that it happened (opening the app is not a result; a record of the fact is needed).
+- A table: benefit / work of the service / unwanted consequences (with clarifications).
+- Unit of counting; numerator and denominator; period; reproducibility; unknown outcomes kept separate.
+- The threshold and the calculation method before launch; a range compatible with both benefit and zero means there is not enough data.
+- Comparison with a simpler way (when the expensive one is justified).
+- Pilot: whom to include / what to compare with / what to count / is there enough time / actions by result.
+- Profit: base → + extra paid months × rate → − new direct costs; for how many numbers and in which month the service is available; differences by month of the planning year.
+- Retention: why it is affected; a check on payments; observation after leaving the group.
+- Other money paths: support savings are costs that really disappear; freed time is shown separately.
+- The boundary of the decision: a formula; what happens with weak demand, retention or cost; an unknown price → the formula plus the value to find out.
+- Payback of development is separate; the maximum investment; money after the planning year → later years.
+- Long-term forecast: groups of equal size; Σ(profit × probability of staying); a notional calculation when data is missing.
 
 ## Part 5 · Choice, quarterly plan, resources, risks, ask
-- Сравнение с двумя другими путями (одна ситуация, один горизонт): польза/клиенты/затраты/срок/последствия ошибки; что оправдает переход к дорогому; самая короткая проверка.
-- План по кварталам: что станет известно → какое решение.
-- Прогноз по всем строкам таблицы заказчика (основной/неблагоприятный); разрывы недостижимых целей: величина/цена/решение.
-- Ориентир на конец 3-го года: числитель/база/условие; возможность первого года; данные до расширения.
-- Ресурсы: кто/известно/решить; ответственный+срок старт-зависимых; одновременность/последовательность; недоступность системы → что выполнимо и как меняется прогноз.
-- Риски при отклонении: признак/последствия/ответственный/действие; подтверждение исправления.
-- Конкретная просьба: решение сейчас, люди/деньги, ответственный; что руководство увидит к следующей точке; минимальный объём финансирования.
+- Comparison with two other ways (one situation, one horizon): benefit / customers / costs / time / consequences of a mistake; what would justify moving to the expensive one; the shortest check.
+- A plan by quarter: what becomes known → which decision.
+- A forecast for every line of the client's table (base / adverse); gaps to unreachable goals: size / price / decision.
+- A guide for the end of year three: numerator / base / condition; what is possible in year one; data needed before expansion.
+- Resources: who / known / to be decided; an owner and a date for start-dependent ones; parallel or sequential; if a system is unavailable, what can still be done and how the forecast changes.
+- Risks of deviation: sign / consequences / owner / action; confirmation that it was fixed.
+- A specific request: the decision now, people and money, the owner; what management will see by the next checkpoint; the minimum funding.

@@ -76,6 +76,22 @@ The hypothesis checklist: describes the problem, not the solution · specific an
 - RICE scores "by eye" without sources; Effort estimated by the product manager; tuning the scores toward the desired conclusion.
 - Solving all the problems: resources are always fewer than tasks, and not every problem needs solving at all.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+"Low cart conversion" does not say what to do. Five questions sharpen it: who (new buyers on phones), where (delivery choice), how many (62% leave against 35% of regulars), since when (March), what it costs (1,900 orders a month at 1,400, about 2.7 million of turnover if the rate matched regulars). Then "why": in March the delivery date moved below the button. In one phrase: "New buyers on phones do not see the delivery date before payment and leave". Now the phrase has a two-day solution and a number to check it.
+
+## When it does not fit
+- The cause is known and confirmed.
+- The problem can be fixed faster than described.
+- The client expects a choice between ready options.
+
+## Quality criteria
+- People, place, size and start of the problem are named.
+- The wording contains no ready solution.
+- The cost of the problem is calculated.
+- There is a sign by which the problem counts as solved.
+
 ## Questions that could change the decision
 - Is the symptom confirmed by data (period, segment, baseline), or is it isolated complaints?
 - What share of the segment is really affected (Reach), and is that confirmed by a second source?
@@ -85,3 +101,9 @@ The hypothesis checklist: describes the problem, not the solution · specific an
 
 ## Related maps
 [[M-jtbd]], [[M-research-types]], [[M-brief-hypotheses]], [[M-in-depth-interviews]], [[M-interview-analysis]], [[M-quant-methods]], [[M-product-context]], [[M-solution-design]], [[M-roadmap]], [[M-product-metrics]]
+
+## Sources
+- [Issue tree — Wikipedia](https://en.wikipedia.org/wiki/Issue_tree)
+- [Opportunity Solution Trees — Product Talk (Teresa Torres)](https://www.producttalk.org/opportunity-solution-trees/)
+
+Links opened and checked on 31.12.2026.

@@ -93,6 +93,22 @@ Output artifact: the choice and its justification; a funnel or a loop with metri
 - Optimizing Referral while Activation/Retention is weak.
 - Relying on "virality" without calculating K and cycle time.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+The funnel: 10,000 visitors, 2,000 sign-ups (20%), 800 active (40%), 240 back after a month (30%), 60 paying (25%). Raising any step by a quarter gives the same 75 payers, because the rates multiply. So "which matters more, sign-up or payment" is settled not by the funnel but by two questions: where is there room before a sensible ceiling, and where is the lift cheaper. Sign-up at 20% has room, but the traffic is paid and expensive. Activation has a cause from interviews at hand: people do not understand the first step. We take it and test on half of the new users.
+
+## When it does not fit
+- The product does not retain people yet: growth fills a leaky bucket.
+- You sell to five large customers: sales work here, not funnels.
+- The method was chosen before the question.
+
+## Quality criteria
+- One stage is chosen and the reason is written.
+- Growth is counted together with retention.
+- The loop is described by steps with numbers, not arrows.
+- It is known what we stop doing.
+
 ## Questions that can change the decision
 - Where do >70% of new users come from today (channel) and does it scale ([[M-pmf-scaling]])?
 - Is there a natural result of usage visible to others (content, invitation)?
@@ -102,3 +118,9 @@ Output artifact: the choice and its justification; a funnel or a loop with metri
 
 ## Related maps
 [[M-product-metrics]], [[M-success-metrics]], [[M-goals-drivers-bets]], [[M-business-models]], [[M-traction-model]], [[M-pmf-scaling]], [[M-loyalty-metrics]], [[M-unit-economics]]
+
+## Sources
+- [The Network Effects Manual: 16 Different Network Effects (and counting)](https://www.nfx.com/post/network-effects-manual)
+- [16 Startup Metrics — Andreessen Horowitz](https://a16z.com/16-startup-metrics/)
+
+Links opened and checked on 31.12.2026.

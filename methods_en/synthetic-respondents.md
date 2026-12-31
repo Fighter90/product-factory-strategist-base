@@ -86,6 +86,22 @@ A **synthetic respondent** is a language model given the role of a person ("a ca
 | Using it to evaluate an interface | The model does not see and does not use it like a human | Heuristics + a real test ([[M-ux-heuristics]]) |
 | Using it for sensitive topics (health, finance) as a "voice" | Risk of harm and false conclusions | Only real respondents |
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A model was asked to play 20 pensioners and rate doctor booking. Seventeen would "gladly try it". Then five real people were interviewed: four do not install apps themselves, a grandchild does. The model never said so. It was still useful: it suggested 14 questions, three of which entered the script, and the trial "interview" exposed an ambiguous wording. Its answers went into the register as hypotheses marked "synthetic", and the report contains no percentage of "20 respondents".
+
+## When it does not fit
+- You need proof, a share or a customer quote.
+- The topic is new and the model could not know it.
+- It concerns health, money or vulnerable people and no real check will follow.
+
+## Quality criteria
+- Every model answer is marked synthetic.
+- Only questions and hypotheses grew out of them.
+- At least some were checked with real people.
+- Where the model was wrong is recorded.
+
 ## Questions that can change the decision
 - Is there access to real respondents within the required timeframe? If yes, synthetic output is needed only for the guide pilot.
 - What will be done with the result: does it go into hypotheses or will it influence money/launch? In the second case, synthetic output is inadmissible as a basis.
@@ -93,5 +109,11 @@ A **synthetic respondent** is a language model given the role of a person ("a ca
 - How well does the model know the segment (a mass consumer or a narrow B2B/professional role)? For narrow roles, trust is minimal.
 - Is confirmation by another method needed (analytics, an experiment)? Then restrict synthetic output to generating variants for A/B.
 
-## Related cards
+## Related maps
 [[M-ai-in-research]], [[M-brief-hypotheses]], [[M-audience-research]], [[M-in-depth-interviews]], [[M-interview-analysis]], [[M-usability-testing]], [[M-quant-methods]], [[M-ux-backlog]], [[M-source-criticism]], [[M-jtbd]], [[M-research-types]], [[M-ux-heuristics]]
+
+## Sources
+- [Synthetic Users: If, When, and How to Use AI-Generated “Research” — NN/G](https://www.nngroup.com/articles/synthetic-users/)
+- [[2209.06899] Out of One, Many: Using Language Models to Simulate Human Samples](https://arxiv.org/abs/2209.06899)
+
+Links opened and checked on 31.12.2026.

@@ -89,7 +89,7 @@ In the conclusion text: the link goes directly on the number (a hyperlink or rec
 A table of the report's key theses: thesis · status (confirmed/not) · confirmation · grade · note.
 Checklist: the source verified · the method understood · key numbers triangulated · no evident conflict of interest · limitations disclosed · definitions match ours.
 
-## Common mistakes
+## Typical mistakes
 - Taking a number from a report's headline and not looking at the methodology.
 - Comparing numbers from different reports with different market definitions.
 - Counting three retellings of one report as three sources.
@@ -98,6 +98,22 @@ Checklist: the source verified · the method understood · key numbers triangula
 - Entering an assumption into a model without flagging it as an assumption.
 - Leaving a conclusion at grade A while the inputs are grade C.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+The phrase "73% of companies already use AI" appears on five sites. Go to the origin: four cite the fifth, the fifth cites an AI vendor's report that surveyed 300 of its own subscribers, where "use" meant "at least one employee has tried it". Five confirmations turned out to be one, with an interested author and a stretched definition. What you can take: "among 300 subscribers of vendor N, in 73% of companies at least one employee tried AI". That does not support a market decision, so look for a statistics office. The register keeps both the finding and the reason for rejecting it.
+
+## When it does not fit
+- The source is your own data: check the collection, not the author.
+- The fact affects nothing.
+- You need a legal examination of a document.
+
+## Quality criteria
+- The original is found, not a retelling.
+- It is known who asked, when, how many people and how.
+- The author's interest is noted.
+- Reprints of one report are not counted as separate confirmations.
+
 ## Questions that can change the decision
 - Is the final conclusion sensitive to this number? If not — do not spend time digging deeper.
 - Who wins if this number is true (a sponsor, a vendor, the author)?
@@ -105,5 +121,11 @@ Checklist: the source verified · the method understood · key numbers triangula
 - Does the source's definition of the metric/market match ours?
 - How many independent confirmations are achievable within time and budget?
 
-## Related cards
+## Related maps
 [[M-benchmarking]], [[M-market-sizing]], [[M-trends-scenarios]], [[M-external-environment]], [[M-marketing-research]], [[M-ai-in-research]], [[M-traction-model]]
+
+## Sources
+- [SIFT (The Four Moves) – Hapgood](https://hapgood.us/2019/06/19/sift-the-four-moves/)
+- [GRADE — grading the strength of evidence](https://www.gradeworkinggroup.org/)
+
+Links opened and checked on 31.12.2026.

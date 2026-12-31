@@ -74,12 +74,34 @@ comparison of annual vs monthly cohort retention.
 - An annual discount as a promotion without math: cannibalization of the monthly plan eats the churn win.
 - Too many tiers: choice fatigue, an unmanageable ARPU mix; 3–4 rungs is the ceiling for self-serve.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Three plans: 490, 990 and 1,990. Of 1,000 customers 600, 320 and 80 choose them: 294 + 316.8 + 159.2 = 770 thousand, 770 on average. Raising the lowest by 100 is tempting: +60,000 if nobody leaves, but losing 12% of that step removes most of the gain (528 × 590 = 311.5 against 294). Another way is to move export to the middle plan: if 60 of 600 upgrade, that is +30,000 with no risk of leaving. Test the second way on new customers and watch both upgrades and drop-offs on the price page.
+
+## When it does not fit
+- There is one customer or the price is negotiated.
+- The product does one thing for one group: a single price is enough.
+- Steps differ in the number of ticks, not in need.
+
+## Quality criteria
+- Each step is made for its own customer group.
+- It is clear what makes people move up.
+- Average revenue before and after is calculated.
+- Terms are not worsened for existing customers without notice.
+
 ## Questions that could change the decision
 - What share of the base is ready to pay at all (the size of the "paying core")?
 - Will the annual plan eat the monthly one without a retention win?
 - Which value metric will survive two more years of product growth?
 
-## Related cards
+## Related maps
 [[M-monetization]] — choosing the monetization model; [[M-unit-economics]] — viability and payback checks;
 [[M-van-westendorp]] — price sensitivity research; [[M-traction-model]] — the growth model;
 [[M-cannibalization]] — flow between tiers and plans.
+
+## Sources
+- [Van Westendorp's Price Sensitivity Meter — Wikipedia](https://en.wikipedia.org/wiki/Van_Westendorp%27s_Price_Sensitivity_Meter)
+- [SaaS Metrics 2.0 - A Guide to Measuring and Improving what Matters - For Entrepreneurs](https://www.forentrepreneurs.com/saas-metrics-2/)
+
+Links opened and checked on 31.12.2026.

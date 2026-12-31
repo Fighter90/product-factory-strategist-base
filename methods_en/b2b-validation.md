@@ -11,7 +11,7 @@ related: [M-hypothesis-testing, M-evidence-design, M-in-depth-interviews, M-cust
 
 # Validating product hypotheses in B2B — specifics, risks, techniques
 
-## When to use
+## When to apply
 The product is sold to companies rather than individuals, and a problem, value, or monetization hypothesis needs validation. Standard B2C techniques (A/B on heavy traffic, mass surveys) often do not apply: the base is small, access to clients goes through people, purchases are decided by several roles. This card covers what changes in validation and how not to deceive yourself.
 
 ## Core idea
@@ -72,6 +72,16 @@ The product is sold to companies rather than individuals, and a problem, value, 
 - A pilot without a success criterion fixed in advance — it becomes free outsourcing.
 - Transferring B2C logic: waiting for statistical significance that a population of 200 companies cannot produce.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Twenty conversations with warehouse directors. Eight admitted the mis-picking problem, five agreed to look at a quote, two paid 150,000 for a pilot. "40% have the problem" sounds good, but money came from 2 of 20, or 10%, and with such a small number the true share lies somewhere between 3 and 30%. One of the two is a former colleague of the founder, so his result is reported separately. Decision: do not build the whole product; run two pilots with a criterion written in advance (mis-picks down by a third in a month) and hold ten more conversations outside the circle of acquaintances.
+
+## When it does not fit
+- The purchase goes through a tender with a fixed specification: problem talks will not change it.
+- One person buys with a personal card: that is a consumer-market test.
+- You have no access to the person who signs the contract.
+
 ## Questions that can change the decision
 - Who signs the contract, and what does every link in the chain need to sign?
 - How many companies in the segment have confirmed the pain with process facts (not words)?
@@ -81,3 +91,9 @@ The product is sold to companies rather than individuals, and a problem, value, 
 
 ## Related maps
 [[M-hypothesis-testing]], [[M-evidence-design]], [[M-in-depth-interviews]], [[M-customers]], [[M-jtbd]], [[M-ab-testing]], [[M-quant-methods]], [[M-guerrilla-research]], [[M-pmf-scaling]]
+
+## Sources
+- [The Four Big Risks — SVPG](https://www.svpg.com/four-big-risks/)
+- [User Interviews 101 — NN/G](https://www.nngroup.com/articles/user-interviews/)
+
+Links opened and checked on 31.12.2026.

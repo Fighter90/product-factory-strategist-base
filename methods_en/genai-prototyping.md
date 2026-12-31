@@ -89,6 +89,22 @@ The specification trap: describing form, not substance. "There is a recommendati
 | Polishing the prototype beyond the acceptance criterion "to perfection" | Prompt refinement does not carry into the product: it has a different architecture | Criterion met → develop; the remainder — known risks |
 | The conclusion "unsolvable" on a budget model | "The task is unsolvable" and "the model is weak" are mixed | A verdict of unachievability — only on the strongest model |
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+In two days a gift-finding assistant was assembled: a ready model, 60 products in a spreadsheet, a page without design. Five shoppers tried it. Three left with a chosen product, but all five distrusted "a perfect match" and asked why. Two asked for a product that was not there and the model invented it. Two days bought three conclusions: an explanation of the choice is mandatory, the product list must be closed strictly, and a 6-second answer bothered nobody. The prototype was then thrown away: it has no permissions or logs, and moving it into the product costs more than rewriting.
+
+## When it does not fit
+- The question is load, security or cost: a prototype will not answer it.
+- The prototype would be given to customers as a finished product.
+- You need to check demand, not usability: a page with a request form is faster.
+
+## Quality criteria
+- The question the prototype answers is written before building.
+- The check is done with people outside the team.
+- What is faked and what is missing is recorded.
+- After the check there is a decision: discard, rework or develop.
+
 ## Questions that can change the decision
 - Can the process be described in a specification (input/output/rules/criterion)? If not — building is premature; task design first.
 - What is the sample size, and are there hard cases in the data? Dozens of examples do not answer the achievability question.
@@ -98,3 +114,9 @@ The specification trap: describing form, not substance. "There is a recommendati
 
 ## Related maps
 [[M-genai-product-development]], [[M-genai-assistant-architecture]], [[M-mvp-pilots]], [[M-quant-methods]], [[M-usability-testing]], [[M-benchmarking]], [[M-unit-economics]], [[M-risks]], [[M-solution-design]]
+
+## Sources
+- [UX Prototypes: Low Fidelity vs. High Fidelity — NN/G](https://www.nngroup.com/articles/ux-prototype-hi-lo-fidelity/)
+- [People + AI Guidebook — Google PAIR](https://pair.withgoogle.com/guidebook/)
+
+Links opened and checked on 31.12.2026.

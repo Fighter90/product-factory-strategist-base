@@ -39,3 +39,33 @@ You are planning the price of a new product or a revision of the price of an exi
 
 ## Connections
 The price frame feeds `M-unit-economics` (price/margin/payback) and the business model in `M-lean-canvas`; the verification of the price — through the experiments from `M-solution-design` and the wording of the value proposition in `M-usp`.
+
+## Procedure in detail
+1. Describe the product in one sentence and try it on five people.
+2. Ask four questions: too cheap, cheap, expensive, too expensive.
+3. Remove answers where prices do not increase and note their share.
+4. Draw the curves and find crossings for each group separately.
+5. Ask about willingness to buy at two prices within the corridor.
+6. Test these prices with a real choice: a page, a pre-order, a pilot.
+
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+150 dog owners were asked about boarding. The "too cheap" and "too expensive" curves crossed at 900 per day, with limits from 700 to 1,300. This is not "the right price is 900" but a corridor where price does not scare. Check with money: a page at 900 and a page at 1,200 got 1,000 visits each, with 52 and 43 requests. Revenue per thousand: 46,800 and 51,600. Take 1,200 while the gap is confirmed on the next thousand: for now it is within chance. Without the second check the survey would have understated income by 10%.
+
+## When it does not fit
+- People have never bought anything similar and will invent a price.
+- A company pays while an employee answers.
+- There are fewer than a hundred answers per group.
+
+## Quality criteria
+- Those who pay for this or something similar were asked.
+- The product description is the same and clear.
+- A corridor is given, not one price.
+- The corridor was checked by a real choice.
+
+## Sources
+- [Van Westendorp's Price Sensitivity Meter — Wikipedia](https://en.wikipedia.org/wiki/Van_Westendorp%27s_Price_Sensitivity_Meter)
+- [MaxDiff — Wikipedia](https://en.wikipedia.org/wiki/MaxDiff)
+
+Links opened and checked on 31.12.2026.

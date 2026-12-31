@@ -95,3 +95,25 @@ Fill in the sections in order: Business → Metrics → Decision mechanism → I
 
 ## Connection to the pfs process
 The template is the core artifact of the `validation` step (pfs step 9): the "Business" section grows out of the hypotheses of the `options` step, the metrics — out of `M-success-metrics`, the sample-size calculation — out of `M-quant-methods`, and the "Conclusions" section is recorded in `pfs validation` and in the decision journal (`pfs decision add`). For non-classic cases (network effects, offline, "already shipped") — alternatives in `M-ab-testing`, the section "when the classic approach is impossible".
+
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Baseline payment conversion is 10%, and a rise to 11% (+1 pp) is worth having. Quick estimate per group: 16 × 0.10 × 0.90 / 0.01² = 14,400 people; an exact calculator gives about 14,750. The product receives 2,500 eligible people a day, 1,250 per group, so the sample is ready in 12 days. Round up to 14 to cover two full weeks. If you need to detect +0.5 pp, you need four times more people, about 58,000 per group and a month and a half: this is where you decide whether the test is worth its cost.
+
+## When it does not fit
+- Fewer than a few hundred eligible people a month: the template will show a duration in years, use interviews or a pilot.
+- The effect shows only after six months (annual contracts): you need a leading metric or a cohort comparison.
+- Users affect each other (marketplace, chat): split cities or teams, not people.
+
+## Quality criteria
+- The minimum effect is justified by money, not taken "as usual".
+- The sample is calculated per group and converted into calendar days.
+- The primary metric, two or three guardrails and the decision rule are written down.
+- Every outcome, including "no difference", says what the team does next.
+
+## Sources
+- [Evan Miller. Sample Size Calculator](https://www.evanmiller.org/ab-testing/sample-size.html)
+- [Evan Miller. How Not To Run an A/B Test](https://www.evanmiller.org/how-not-to-run-an-ab-test.html)
+
+Links opened and checked on 31.12.2026.

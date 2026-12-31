@@ -17,9 +17,9 @@ related: [M-double-diamond, M-lean-canvas, M-goals-drivers-bets, M-success-metri
 | Фаза (двойной роман) | Вопрос | Фреймворки (карты) |
 |---|---|---|
 | Discover | Что происходит? кто пользователь? | JTBD [[M-jtbd]], Аудитория [[M-audience-research]], PESTEL [[M-external-environment]], Тренды [[M-trends-scenarios]], Двойной алмаз [[M-double-diamond]] |
-| Define | Какую проблему решаем? что верно? | Проблем-дизайн [[M-problem-design]], Конкуренты [[M-competitors]], Situаtion-фреймворк, Lean Canvas [[M-lean-canvas]] |
+| Define | Какую проблему решаем? что верно? | Проблем-дизайн [[M-problem-design]], Конкуренты [[M-competitors]], Situation-фреймворк, Lean Canvas [[M-lean-canvas]] |
 | Develop | Как решаем? что приоритетнее? | Драйверы и ставки [[M-goals-drivers-bets]], RICE/ICE/WSJF (ниже), Кано [[M-marketing-research]], Каннибализация [[M-cannibalization]], Платформы [[M-platforms-types-criteria]] |
-| Deliver | Как проверим и зафиксируем? | A/B [[M-ab-testing]], NSM/OKR [[M-success-metrics]], Метрики продукта [[M-product-metrics]], Six-pager [[M-six-pager]], DAСI [[M-decision-daci]] |
+| Deliver | Как проверим и зафиксируем? | A/B [[M-ab-testing]], NSM/OKR [[M-success-metrics]], Метрики продукта [[M-product-metrics]], Six-pager [[M-six-pager]], DACI [[M-decision-daci]] |
 
 ## Приоритизация — быстрый выбор метода
 - **RICE** (Reach × Impact × Confidence / Effort) — когда есть численность охвата и оценки доверия; для
@@ -51,9 +51,32 @@ related: [M-double-diamond, M-lean-canvas, M-goals-drivers-bets, M-success-metri
 - Подгонка результата: критерии приоритизации меняются после того, как увидели оценки.
 - Коллекционирование: 6 фреймворков на один вопрос — ноль новых знаний после третьего.
 
+## Разбор на числах
+*Учебный пример, числа условные.*
+
+Команда просит «сделать JTBD, CJM, SWOT и Канву». Спрашиваем, какое решение ждёт: «запускать ли семейный тариф». Для него нужны три ответа: есть ли у семей общая задача (разговоры о покупке, 8 штук), сколько это денег (расчёт перетока из личных тарифов), как проверить (две недели на новых клиентах). Из четырёх методов понадобился один, остальные дали бы 20 страниц без ответа. Правило: сначала решение, потом неизвестное, потом самый дешёвый метод, который это неизвестное закрывает. Если метод не меняет решение, его не делают, даже если он в моде.
+
+## Когда не подходит
+- Метод уже выбран верно и идёт работа.
+- Решение очевидно и обратимо.
+- Нужно научить команду методам: это обучение, а не проект.
+
+## Критерии качества
+- Для каждого метода назван вопрос, который он закроет.
+- Методов не больше трёх на одно решение.
+- Записано, от каких отказались и почему.
+- Итог каждого метода — одна фраза, влияющая на выбор.
+
 ## Вопросы, которые могут изменить решение
 - Какой один фреймворк ответит на текущий вопрос дешевле всего?
 - Что должно случиться, чтобы мы сменили фазу романа прямо сейчас?
 
 ## Связанные карты
 [[M-double-diamond]], [[M-lean-canvas]], [[M-goals-drivers-bets]], [[M-success-metrics]], [[M-ab-testing]]
+
+## Источники
+- [When to Use Which User-Experience Research Methods — NN/G](https://www.nngroup.com/articles/which-ux-research-methods/)
+- [RICE Prioritization Framework for Product Managers [+Examples]](https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers)
+- [Measuring the User Experience on a Large Scale: User-Centered Metrics for Web Applications](https://research.google/pubs/measuring-the-user-experience-on-a-large-scale-user-centered-metrics-for-web-applications/)
+
+Ссылки открыты и проверены 31.12.2026.

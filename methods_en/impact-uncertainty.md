@@ -11,7 +11,7 @@ related: [M-trends-scenarios, M-external-environment, M-forecasting-product, M-s
 
 # Impact × uncertainty matrix: what to analyze, what to plan for, what to ignore
 
-## When to use
+## When to apply
 A trend map has been assembled while the budget for future analysis is limited: what to research
 deeper, what to put into strategy and the model right away, and what to ignore; defending the
 strategy against a "what if…" question for every factor; a regular review of the trend map. The
@@ -105,7 +105,7 @@ Quadrant | Action (model/scenario/background/registry) | Signals | Owner | Revie
 - Ignored factors have a written condition for returning to the analysis.
 - The next review is scheduled (date / trigger); the analysis budget actually went into the top-right quadrant.
 
-## Common mistakes
+## Typical mistakes
 | Mistake | Outcome | Right move |
 |---|---|---|
 | Gut-scored estimates without sources | The matrix is one person's opinion | Magnitudes, sources, "assumption" marks |
@@ -115,6 +115,16 @@ Quadrant | Action (model/scenario/background/registry) | Signals | Owner | Revie
 | Everything lands in "high impact, high uncertainty" | Too much analysis again | The hard criterion: does the plan change with the outcome |
 | No actions per quadrant | A pretty picture without decisions | Every row gets an action |
 | One horizon for all factors | Tactics and breakthroughs are mixed | Separate matrices per horizon |
+
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A bet costs 5 million and brings 10 million if it works; we put the probability at 0.3. Invest at once: 0.3 × 10 − 5 = minus 2 million on average. Check first for 200,000 and invest only on success: 0.3 × (10 − 5) − 0.2 = plus 1.3 million. The same idea becomes profitable because of the order of steps. So the "high impact, high uncertainty" quadrant holds checks, not projects. The "high impact, all clear" quadrant should hold no checks at all: there the team is only losing time.
+
+## When it does not fit
+- There is one urgent task.
+- Every item on the list is required by law.
+- One person sets the scores without explanation.
 
 ## Questions that can change the decision
 - What is the matrix horizon, and does it match the horizon of the decision it must support?
@@ -126,3 +136,9 @@ Quadrant | Action (model/scenario/background/registry) | Signals | Owner | Revie
 
 ## Related maps
 [[M-trends-scenarios]], [[M-external-environment]], [[M-forecasting-product]], [[M-scenario-modeling]], [[M-market-sizing]], [[M-source-criticism]], [[M-risks]], [[M-strategy-growth]], [[M-weighted-scoring]]
+
+## Sources
+- [The Four Big Risks — SVPG](https://www.svpg.com/four-big-risks/)
+- [Opportunity Solution Trees — Product Talk (Teresa Torres)](https://www.producttalk.org/opportunity-solution-trees/)
+
+Links opened and checked on 31.12.2026.

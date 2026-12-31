@@ -91,11 +91,33 @@ tag reconciliation RU↔EN in `pfs check`.
 - Different terms for one concept in the RU and EN versions — a reader of both languages thinks these are
   different things.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Before: "Within the initiative we plan a significant improvement of user experience and growth of key metrics". The committee has nothing to approve. After: "We ask for 7.2 million and six people for a quarter so that a newcomer gets a workout plan on day one. Renewal after the first month should grow from 50 to 53%. If growth is below 1 pp by 8 April, we stop." The second version is one line longer but contains the sum, the date, the number and the stop condition. A simple test: hand the paragraph to an outsider and ask what is being requested.
+
+## When it does not fit
+- The document is for the engineering team: it needs detail, not a decision.
+- The committee requires slides in its own template.
+- There is nothing to decide yet: write a progress note.
+
+## Quality criteria
+- The first page names the request, the sum, the date and the stop condition.
+- Every number has a baseline and a source.
+- No words can be removed without losing meaning.
+- An outsider retells the decision after two minutes.
+
 ## Questions that could change the decision
 - Which sentence of the document will the committee reread twice — and is it clear without context?
 - Which term in the document is ambiguous and can be read two ways during an argument?
 - Where does the EN version diverge from the RU one in numbers or terms — and which version becomes the
   "canon" in a divergence?
 
-## Related cards
+## Related maps
 [[M-six-pager-etalon]], [[M-six-pager]], [[M-product-communication]], [[M-source-criticism]], [[M-decision-daci]]
+
+## Sources
+- [Amazon, 2017 Letter to Shareholders](https://www.aboutamazon.com/news/company-news/2017-letter-to-shareholders)
+- [Tone of voice — GOV.UK content guidance](https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/tone-of-voice/)
+
+Links opened and checked on 31.12.2026.

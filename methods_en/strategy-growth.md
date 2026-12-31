@@ -112,6 +112,22 @@ In the example the numbers are replaced with "X" and supplied with footnotes: in
 - **Strategy as a one-off document**: no cycle of "hypothesis → test → result → confirmed / revised (recast)". Two random hits are taken for a correlation.
 - **Misplaced accountability**: the product manager picks metrics the team cannot statistically "move" (a small team cannot measure its impact on the whole company's revenue) — pick proxies whose link to outcome is proven.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Revenue is 100 million, and 150 is needed in two years. Work out what the current course gives: the market grows 5% a year, retention is stable, so 110, and known improvements add 8. The gap is 32 million. Options: a new product for existing customers (15, tested in a quarter), the existing product in a new region (20, a year and 9 million), new for new (perhaps 40, almost blind). Strategy is not the sum of all three. Take the first, prepare the second, which will give about 10 in this time, and refuse the third in writing. The remaining 7 million is said aloud: change the goal or add a bet.
+
+## When it does not fit
+- The product does not retain customers: fix that first.
+- You need a work plan for a quarter.
+- Everything is fixed: market, product and budget cannot change.
+
+## Quality criteria
+- What happens without change and the gap are calculated.
+- The strategy names what we give up.
+- There is a reason why the chosen move will work for you in particular.
+- There is a condition that changes the move.
+
 ## Questions that can change the decision
 - What growth model does the business have (sales/marketing/product-led), and does it match what the product wants to do?
 - What is the goal of the level above, and on which metric is it measured?
@@ -121,5 +137,12 @@ In the example the numbers are replaced with "X" and supplied with footnotes: in
 - What happens if we do nothing: what value of the B metric results under the inertial scenario?
 - Which assumptions of the strategy are testable within one quarter, and which only within a year?
 
-## Related cards
+## Related maps
 [[M-external-environment]], [[M-customers]], [[M-competitors]], [[M-goals-drivers-bets]], [[M-landscapes]], [[M-risks]], [[M-outcome-roadmap]], [[M-success-metrics]], [[M-team]], [[M-pmf-scaling]], [[M-unit-economics]]
+
+## Sources
+- [Porter's five forces analysis — Wikipedia](https://en.wikipedia.org/wiki/Porter%27s_five_forces_analysis)
+- [Ansoff matrix — Wikipedia](https://en.wikipedia.org/wiki/Ansoff_matrix)
+- [North Star Playbook - Amplitude — Amplitude](https://amplitude.com/books/north-star)
+
+Links opened and checked on 31.12.2026.

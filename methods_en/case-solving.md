@@ -11,7 +11,7 @@ related: [M-problem-design, M-solution-design, M-jtbd, M-cjm, M-prioritization-r
 
 # Product case solving: from a raw problem to a testable solution
 
-## When to use
+## When to apply
 When a product task needs a structured answer within limited time: hiring rounds and case
 championships, defending an initiative before a committee, a quick "what do we do with this
 product" request from leadership, starting work on an unfamiliar problem. The method also serves
@@ -105,7 +105,7 @@ not a solution; a solution without the root problem is a decoration of the sympt
 - The effect is expressed in metrics with a baseline and a target shift; counter-metrics and the order of magnitude of the economics are named.
 - The verdict fits one paragraph: problem → solution → effect → first validation; first steps have owners and deadlines.
 
-## Common mistakes
+## Typical mistakes
 | Mistake | Outcome | Right move |
 |---|---|---|
 | Jumping to the solution in the first minute | Solving the symptom; the jury sees no analysis | AS-IS and the root problem first |
@@ -116,6 +116,16 @@ not a solution; a solution without the root problem is a decoration of the sympt
 | The segment "all users" | For no one in particular | 1–3 segments with a selection criterion |
 | No verdict ("next we need to study…") | There is no decision — only a study plan | An explicit decision + what we verify first |
 | Invented numbers without a source | Trust drops for the whole solution | Case data, analogues, an "assumption" mark |
+
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+"Profit fell by 30 million, what do we do?" The tree: revenue down 10, costs up 20. Costs matter more, go there: logistics +14, staff +4, other +2. Within logistics the number of orders did not grow, but delivery of one order rose from 180 to 250 with 200,000 orders: 70 × 200,000 = 14 million, so the branch is fully explained. The cause is a carrier switch to an express tariff. Ten minutes out of thirty located almost half of the fall and an exact question to the data. Suggesting "increase customer loyalty" here would be elegant and beside the point.
+
+## When it does not fit
+- You have real data and a month: this is research, not a case.
+- The question is about values, not calculation.
+- The interviewer wants to discuss your past experience.
 
 ## Questions that can change the decision
 - What is actually asked: problem diagnosis, metric choice, or a ready solution? The same case
@@ -128,3 +138,8 @@ not a solution; a solution without the root problem is a decoration of the sympt
 
 ## Related maps
 [[M-problem-design]], [[M-solution-design]], [[M-jtbd]], [[M-cjm]], [[M-prioritization-ricews]], [[M-product-metrics]], [[M-hypothesis-testing]], [[M-evidence-design]], [[M-mvp-pilots]], [[M-competitors]], [[M-product-frameworks]]
+
+## Sources
+- [Issue tree — Wikipedia](https://en.wikipedia.org/wiki/Issue_tree)
+
+Links opened and checked on 31.12.2026.

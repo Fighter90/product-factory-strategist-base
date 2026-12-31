@@ -63,7 +63,7 @@ Risks (Value/Usability/Feasibility/Business/Legal) and plan B: ___
 ```
 **A filled example (sellers do not know their position in search):** hypothesis — show the listing's average position → the promotion decision becomes more conscious → conversion to subscribing to promotion +10%. Verify: it solves the need; it is understandable; it helps decide about promotion; it moves the target metric; users are satisfied; counter-metrics do not fall. Methods: a UX test of mockups; an A/B on the target metric, satisfaction and counter-metrics. Criteria: CES "it is easy for me to determine my position" > 80%; conversion to subscribing +10% in the test group; revenue of other promo tools does not fall.
 
-## Common mistakes
+## Typical mistakes
 - A hypothesis without a metric and effect size ("we will improve the experience"); several ideas inside one hypothesis.
 - RICE scores without sources; Impact "by eye" (+5 p.p. of NPS turned out to be +1.5).
 - Success criteria formulated after the test or "adjusted" along the way.
@@ -73,6 +73,22 @@ Risks (Value/Usability/Feasibility/Business/Legal) and plan B: ___
 - A post-mortem as blame-seeking or "the numbers are fine, let's move on" without updating assumptions.
 - Launching without approvals (legal, security) and without an analytics event: the effect becomes unmeasurable afterwards.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+The problem: new buyers do not see the delivery date before payment. Instead of one solution sketch three different ones: the date on the product card, the date above the button, a promise "by Friday" instead of a range. Compare work and risk: 5 days and a new service; 2 days and almost no risk; 4 days plus the cost of a missed promise. Take the second and keep the third for later. The check before building: an image shown to six people, five named the date correctly. Record what the solution does not promise: it does not speed delivery up, it only shows it.
+
+## When it does not fit
+- The problem is not described: the solution will miss.
+- There is one mandatory solution: law or contract.
+- It is a one-hour fix.
+
+## Quality criteria
+- There were at least three truly different options.
+- The choice is explained by value, work and risk.
+- The shakiest part was checked before building.
+- It is written what the solution does not do.
+
 ## Questions that can change the decision
 - Which uncertainty is the main one — value, usability, economics, or technical feasibility?
 - Is there enough traffic/segment for a statistically significant test within an acceptable time?
@@ -80,5 +96,12 @@ Risks (Value/Usability/Feasibility/Business/Legal) and plan B: ___
 - Which adjacent metrics and teams can the solution affect (cannibalization, support load)?
 - Are there legal/reputational constraints that make a pilot impossible?
 
-## Related cards
+## Related maps
 [[M-problem-design]], [[M-mvp-pilots]], [[M-roadmap]], [[M-risks]], [[M-usability-testing]], [[M-quant-methods]], [[M-product-metrics]], [[M-usp]], [[M-decision-daci]]
+
+## Sources
+- [Opportunity Solution Trees — Product Talk (Teresa Torres)](https://www.producttalk.org/opportunity-solution-trees/)
+- [The Four Big Risks — SVPG](https://www.svpg.com/four-big-risks/)
+- [UX Prototypes: Low Fidelity vs. High Fidelity — NN/G](https://www.nngroup.com/articles/ux-prototype-hi-lo-fidelity/)
+
+Links opened and checked on 31.12.2026.

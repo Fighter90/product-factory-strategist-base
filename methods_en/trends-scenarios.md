@@ -98,6 +98,22 @@ Discipline: forecast regularly in small portions (monthly), prioritize significa
 - Scenarios not tied to decisions ("pictures of the future").
 - No signals and no review dates.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+For a tutoring service two of twelve trends were taken, the most uncertain and important: whether schools allow AI assistants and how much families will pay. That gives four pictures. In two of them an ordinary exam-prep lesson loses its price, in two it holds. Look for decisions right in all four: lesson recordings and a parent report are needed everywhere, so build them now. Buying a centre with classrooms pays off in only one, so postpone. The signal for review: at least three of ten schools in the region allow assistants. A quarterly check takes an hour.
+
+## When it does not fit
+- The decision will be executed before the trend shows.
+- You need an exact forecast of a number.
+- The list of trends comes from someone's slides and was not checked.
+
+## Quality criteria
+- Trends are backed by several years of data.
+- Pictures differ in meaning, not in "worse and better".
+- Decisions right in every picture are found.
+- There are signals and a date for the next check.
+
 ## Questions that can change the decision
 - Which decision changes if scenario A rather than B unfolds? If none — no forecast is needed.
 - Which two factors determine the outcome most strongly, and how independent are they?
@@ -105,5 +121,12 @@ Discipline: forecast regularly in small portions (monthly), prioritize significa
 - Which signals can we realistically track, and who is accountable?
 - Which horizon is needed: Run, Change or Disrupt?
 
-## Related cards
+## Related maps
 [[M-external-environment]], [[M-source-criticism]], [[M-strategy-growth]], [[M-traction-model]], [[M-risks]], [[M-market-sizing]]
+
+## Sources
+- [Shell Scenarios — Shell Global](https://www.shell.com/news-and-insights/scenarios.html)
+- [Scenario Planning: A Tool for Strategic Thinking — MIT Sloan Management Review](https://sloanreview.mit.edu/article/scenario-planning-a-tool-for-strategic-thinking/)
+- [Bass diffusion model — Wikipedia](https://en.wikipedia.org/wiki/Bass_diffusion_model)
+
+Links opened and checked on 31.12.2026.

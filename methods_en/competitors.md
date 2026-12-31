@@ -11,7 +11,7 @@ related: [M-strategy-growth, M-customers, M-external-environment, M-goals-driver
 
 # Competitors â€” types, competitive landscape, five forces, Strategy Canvas, JTBD map
 
-## When to use
+## When to apply
 When the target segment is chosen (or being considered) and you must decide **where we compete and where we deliberately do not**. Competitor analysis is needed not to "know the market" for the sake of a checkbox in a document, but to make a strategic choice and find entry points, points of strengthening, and points of refusing to compete. The result â€” a map of the client's alternatives, an assessment of how hard winning will be, a list of choice factors, and a conclusion for the strategy.
 
 ## Core idea
@@ -100,7 +100,7 @@ An example of a five-forces assessment for a real-estate classifieds: rivalry â€
 - [ ] Habit/switching barrier accounted for
 - [ ] The conclusion turned into a decision, not a description
 
-## Common mistakes
+## Typical mistakes
 - **Analysis for the document's sake**: no conclusion on "where we compete and where we don't."
 - **A list of only direct competitors** â€” substitutes and self-made solutions missed.
 - **A framework filled head-on**: filling the template instead of answering the question.
@@ -109,6 +109,22 @@ An example of a five-forces assessment for a real-estate classifieds: rivalry â€
 - **A discount instead of differentiation**: without content and habit users "take the discount and leave."
 - **Underestimating habit**: the perception of "convenience" is subjective and habit-dependent (different cities rate different services as more convenient).
 - **Partner channels not considered** and the option of buying the missing competence (in the new-builds case the call-center competence was bought).
+
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Twelve interviews with studio owners, one question: "how did you solve this last time?" Seven keep a spreadsheet, three do nothing, two use a competing service. The list of eight apps the analysis started from describes 2 cases of 12. The main rival is the spreadsheet: free, familiar and forgiving. So comparing features with apps settles almost nothing, while importing a spreadsheet in five minutes does. We do not project the shares of twelve talks onto the market: this is an order of importance, not percentages.
+
+## When it does not fit
+- The industry is closed to you by law or contract.
+- The question is only about one player's price.
+- There is no market yet: study how people manage today.
+
+## Quality criteria
+- The list includes spreadsheets, paper and "do nothing" if people named them.
+- Every fact about a competitor has a source and a date.
+- The rival's strengths are written as honestly as its weaknesses.
+- The comparison leads to one action for the product.
 
 ## Questions that can change the decision
 - Which alternatives does the target segment actually choose, and in which situations?
@@ -120,3 +136,9 @@ An example of a five-forces assessment for a real-estate classifieds: rivalry â€
 
 ## Related maps
 [[M-strategy-growth]], [[M-customers]], [[M-external-environment]], [[M-goals-drivers-bets]], [[M-jtbd]], [[M-usp]], [[M-source-criticism]], [[M-risks]], [[M-market-sizing]]
+
+## Sources
+- [Porter's five forces analysis â€” Wikipedia](https://en.wikipedia.org/wiki/Porter%27s_five_forces_analysis)
+- [Jobs to Be Done Theory â€” Christensen Institute](https://www.christenseninstitute.org/theory/jobs-to-be-done/)
+
+Links opened and checked on 31.12.2026.

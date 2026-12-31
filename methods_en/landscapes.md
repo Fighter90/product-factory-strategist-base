@@ -95,6 +95,22 @@ Others: white label, licensing, franchising, "razor and blades", data monetizati
 - Planning on development estimates without buffer and without dependencies.
 - A pitch without alternatives and risks.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+The map shows 24 services for private doctors: clinic size across, depth (booking, patient record, money) down. The cell "one doctor, money" is empty. It is tempting to call it a free niche. History says three tried in five years and closed, because doctors hand accounting to a bookkeeper for 3,000 a month and do not look for software. The cell is not empty by oversight. The neighbouring one, "2–5 doctors, money", has a single player with poor support reviews. The map ended not with a picture but with a decision on which cell to test and which to leave.
+
+## When it does not fit
+- There are three players: a table is enough.
+- The market changes faster than the map is drawn.
+- You need to choose a price, not a place.
+
+## Quality criteria
+- The axes follow how customers choose.
+- For empty places it is established why they are empty.
+- Every player has a source and a date.
+- The map ends with a decision.
+
 ## Questions that can change the decision
 - If the bet changes the business model, do we lose a revenue source that feeds the current business?
 - Which lens is the weakest, and can it be strengthened with a cheap validation?
@@ -105,3 +121,9 @@ Others: white label, licensing, franchising, "razor and blades", data monetizati
 
 ## Related maps
 [[M-strategy-growth]], [[M-monetization]], [[M-unit-economics]], [[M-goals-drivers-bets]], [[M-risks]], [[M-team]], [[M-outcome-roadmap]], [[M-usp]], [[M-product-communication]]
+
+## Sources
+- [Porter's five forces analysis — Wikipedia](https://en.wikipedia.org/wiki/Porter%27s_five_forces_analysis)
+- [Home – Learn Wardley Mapping](https://learnwardleymapping.com/)
+
+Links opened and checked on 31.12.2026.

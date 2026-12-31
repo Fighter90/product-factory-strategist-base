@@ -110,6 +110,22 @@ Checklist: there is a baseline, not only "the feature's effect" · last year's s
 - No backtest; MAPE not computed; fact vs forecast never reconciled by anyone.
 - For a new product, extrapolation "by analogy" passed off as a forecast.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Actuals for three weeks: 100, 110 and 90 orders. The model promised 95, 120 and 100; errors are 5, 10 and 10, and the weighted error is 25 / 300 = 8.3%. Whether that is good is shown by the naive rule "same as last week" (the week before was 105): errors 5, 10 and 20, or 11.7%. The model beats the rule by 3.4 pp and is worth keeping. Had the gap been a fraction of a point, a complex model would not repay its upkeep. The plan gets a corridor from past errors, 87–103, rather than 95, plus an action if actuals leave it twice in a row.
+
+## When it does not fit
+- History is shorter than two seasonal cycles: give scenarios, not an exact series.
+- The decision does not depend on the number.
+- A break is coming (new price, new market) that history has never seen.
+
+## Quality criteria
+- There is a comparison with a naive rule.
+- A corridor is given, not a single figure.
+- The error is measured on data the model has not seen.
+- It is written who revises the forecast and when.
+
 ## Questions that can change the decision
 - Is there enough history, and are the rules of the game stable across the whole horizon?
 - What happens to the metric without our initiative (the baseline) and how accurate is that baseline (MAPE)?
@@ -119,3 +135,9 @@ Checklist: there is a baseline, not only "the feature's effect" · last year's s
 
 ## Related maps
 [[M-traction-model]], [[M-model-validation]], [[M-product-metrics]], [[M-ab-testing]], [[M-dashboards-visualization]]
+
+## Sources
+- [Forecasting: Principles and Practice (Hyndman, Athanasopoulos)](https://otexts.com/fpp3/)
+- [Forecasting: Principles and Practice — evaluating accuracy (Hyndman, Athanasopoulos)](https://otexts.com/fpp3/toolbox.html#sec-accuracy)
+
+Links opened and checked on 31.12.2026.

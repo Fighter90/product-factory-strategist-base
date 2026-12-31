@@ -119,6 +119,22 @@ Exit artifact: a value analysis → a model choice → a formula → key metrics
 - Confusing ARPU and ARPPU; taking a take rate "from the market" without a source.
 - Chasing auction revenue against market-health metrics.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A hundred customers of a document service. Today they pay per seat: on average 4 employees at 500, a total of 200,000 a month. The proposal is to pay per document: 8 at an average of 300 documents gives 240,000, 20% more. The average misleads: 15 customers have 3,000 documents each, their bill would go from 2,000 to 24,000 and they would leave first. Introduce a cap of 6,000 and the old price for a year for existing customers. "Document" stays as the measure: customers understand it and it grows with value. Test on new customers only for two months.
+
+## When it does not fit
+- People do not come back to the product yet: price will not fix it.
+- You need to adjust a number inside an existing plan.
+- The price is set by law or contract.
+
+## Quality criteria
+- The payment measure grows with customer value.
+- It is calculated whose bill changes most.
+- Existing customers are protected for a clear period.
+- The test runs on new customers with a rollback condition.
+
 ## Questions that can change the decision
 - Does the same party pay who receives the value, or a third party?
 - Is the value measurable at the moment of payment (a result or access)?
@@ -126,5 +142,12 @@ Exit artifact: a value analysis → a model choice → a formula → key metrics
 - Is the model compatible with the acquisition channel (viral freemium or direct sales)?
 - What share of the base will we lose when changing the model or the price?
 
-## Related cards
+## Related maps
 [[M-unit-economics]], [[M-traction-model]], [[M-business-models]], [[M-cannibalization]], [[M-benchmarking]], [[M-market-sizing]], [[M-quant-methods]], [[M-source-criticism]], [[M-auctions-marketplaces]], [[M-loyalty-metrics]]
+
+## Sources
+- [Business Model Canvas – Download the Official Template](https://www.strategyzer.com/library/the-business-model-canvas)
+- [SaaS Metrics 2.0 - A Guide to Measuring and Improving what Matters - For Entrepreneurs](https://www.forentrepreneurs.com/saas-metrics-2/)
+- [Van Westendorp's Price Sensitivity Meter — Wikipedia](https://en.wikipedia.org/wiki/Van_Westendorp%27s_Price_Sensitivity_Meter)
+
+Links opened and checked on 31.12.2026.

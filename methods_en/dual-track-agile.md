@@ -1,36 +1,83 @@
 ---
 id: M-dual-track-agile
 lang: en
-title: Dual-Track Agile — parallel discovery and delivery tracks
+title: Dual-track — checking ideas and shipping in one team
 area: product
-sources: ["EN mirror of the RU methodology card M-dual-track-agile (knowledge/methods/dual-track-agile.md); original sources are listed in the RU card"]
+sources: ["EN mirror of the RU card M-dual-track-agile; source links are at the end of the card"]
 stages: [research, options, delivery]
 tags: [discovery, delivery, sprint, parallel, readiness]
-related: [M-continuous-discovery, M-delivery, M-solution-design, M-ab-testing, M-roadmap]
+related: [M-continuous-discovery, M-delivery, M-ab-testing, M-impact-uncertainty, M-mvp-pilots]
 ---
 
-# Dual-Track Agile: discovery and delivery — two tracks of one team
+# Two tracks: checking ideas and shipping in one team
 
-## When to use
-The team works in sprints, but discovery happens "someday," the backlog is an "idea dump," and sprints are built out of unvalidated features.
+## When to apply
+The team ships on time but the numbers do not move. Ideas enter the sprint unchecked, customer talks happen "when there is time", and the backlog holds more than a hundred lines. The method separates two questions, "is it worth building" and "how do we build it", and makes the same team answer both every week.
 
-## Core idea
-- **Discovery Track**: answers "what to build" — interviews, prototypes, value/usability tests. **Delivery Track**: validated ideas turn into a working product. The tracks run in parallel, ONE team (not a "research department").
-- **Progress by readiness criteria**: an idea enters delivery only after value/usability/feasibility have been tested (a definition of ready — validated, not "invented").
-- **Cadence**: in every sprint, part of the capacity goes to discovery activities (interviews, tests, prototypes), part — to shipping validated work.
-- **Artifacts**: the opportunity tree, the assumption map, prototypes, experiments with criteria — all short-lived and continuously updated.
-- **Antipattern**: a "research sprint" once a quarter; "discovery is the analyst's job, delivery is engineering's" (it breaks the learning loop).
+## Essence
+Work runs in two streams at once.
 
-## How to do it
-1. Reserve a share of discovery capacity in every sprint (usually 20–30% for product teams).
-2. Run an idea pipeline: opportunity tree → assumptions → tests → "ready for delivery."
-3. Definition of ready = value, usability, feasibility, and business risk have been tested.
-4. Retrospectives on both tracks: not only "what we shipped" but also "what we learned."
+| | Discovery | Delivery |
+|---|---|---|
+| Question | Do people and the business need it? | How do we make it reliable? |
+| Unit of work | An idea with its shakiest assumption | A task that passed the check |
+| Pace | 5–15 ideas in two weeks, most are dropped | 3–8 tasks in two weeks, almost all arrive |
+| Result | A decision: take, change or drop | A working product with a measurement |
 
-## Pitfalls
-- Discovery without delivery = endless research; delivery without discovery = a conveyor belt of unvalidated features.
-- "Done" without validated assumptions — a backlog of fiction.
-- Different teams on the tracks — the "one team" principle is lost.
+This is one team, not a research department and an engineering department. Product, design and the lead engineer take part in both streams, otherwise knowledge is lost in the handover. Four risks are checked: will people buy or use it, will they understand it, can we build it, does it suit the business.
 
-## Links
-Discovery methods — `M-continuous-discovery`; delivery — `M-delivery`; validating solutions — `M-ab-testing`.
+## Procedure
+1. Look at the last 10 shipped tasks: how many were checked before development and how many were measured after release. This is the starting point.
+2. Agree on the share of time for discovery: to begin with, a fifth of the week for the three leads, not "whatever is left".
+3. For every idea write one assumption whose failure would make the rest worthless.
+4. Pick the cheapest check: five talks, a paper mock-up, an ad, a calculation on data.
+5. Introduce an entry rule for development: there is a problem with a quote or a number, a check result, a metric and a threshold.
+6. Once a week go through both boards in 30 minutes: what was learned, what was dropped, what is ready to build.
+7. After release return the measurement to the discovery board: it changes the scores of the next ideas.
+
+## Template / checklist
+`Idea | For whom | Metric it moves | Shakiest assumption | Check and deadline | What we learned | Decision`
+
+- [ ] Nothing is in development without a check result, except legal duties and incidents.
+- [ ] The share of dropped ideas is above zero: if everything passes, there is no check.
+- [ ] An engineer attended at least one customer talk in two weeks.
+- [ ] Last month's releases have measurements.
+
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+In a quarter a team of seven shipped 12 tasks of two weeks each. Five were measured and two moved the metric. At 400,000 a month per person and three people involved a task costs about 600,000, so ten tasks without benefit cost 6 million. Next quarter 20 ideas were checked at about 40,000 each (800,000), 13 were dropped, 7 shipped and four moved the metric. Fewer tasks, twice the benefit. Reporting the number of shipped tasks no longer works: it fell from 12 to 7 precisely because things got better.
+
+## When it does not fit
+- The scope is set by a contract: only the method can be checked.
+- There is an incident or a system migration: delivery first.
+- The team is two people: separate boards add paper, one entry rule is enough.
+
+## Quality criteria
+- The entry rule is written and has been used to refuse at least once.
+- Every checked idea ends in a decision, not in "we will see".
+- Measurements changed the order of the next ideas.
+- The team does the checking, not a separate researcher on its behalf.
+
+## Typical mistakes
+| Mistake | What it leads to | The right way |
+|---|---|---|
+| Checking only at the start of a quarter | Knowledge is stale by the middle | Several checks every week |
+| One department studies, another builds | Engineers do not believe the conclusions | Shared customer talks |
+| Checking the obvious | Time is gone, the risk remains | Start with the assumption you fear |
+| Endless checking | Nothing ships | A deadline and a threshold before starting |
+
+## Questions that can change the decision
+- What share of the last six months' releases moved the metric they were built for?
+- Who can say "we are not building this", and have they ever done so?
+- What will we ship this quarter even if the check says no?
+
+## Related maps
+[[M-continuous-discovery]], [[M-delivery]], [[M-ab-testing]], [[M-impact-uncertainty]], [[M-mvp-pilots]]
+
+## Sources
+- [Dual-Track Agile — SVPG](https://www.svpg.com/dual-track-agile/)
+- [The Four Big Risks — SVPG](https://www.svpg.com/four-big-risks/)
+- [Scrum Guide — Scrum Guides](https://scrumguides.org/scrum-guide.html)
+
+Links opened and checked on 31.12.2026.

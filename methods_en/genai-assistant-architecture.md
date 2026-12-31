@@ -98,6 +98,22 @@ The patterns do not exclude each other: different parts of one scenario can be b
 | Action tools without limits and confirmations | The system performs irreversible actions on its own | Limits, human confirmation, logs |
 | Letting knowledge go stale in the base | The model confidently answers per a dead policy | A knowledge owner, an update process |
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A support assistant, 10,000 dialogues a day, 3,000 input and 500 output tokens each. At a notional price of 0.5 and 1.5 dollars per million this is 15 + 7.5 = 22.5 dollars a day, so the model is cheap. Something else is expensive: of 200 checked answers 24 are wrong, 17 of them because search returned an old version of the rules. Changing the model will not fix those 17. So the knowledge layer comes first: document date, removal of outdated files, a source link in the answer. After that, repeat the same 200 questions and only then discuss the model.
+
+## When it does not fit
+- The answer is always the same: a help page is enough.
+- A mistake is unacceptable and nobody can check it.
+- There is no source of truth: the assistant will multiply contradictions.
+
+## Quality criteria
+- The answer links to the document it came from.
+- It is described what the assistant does when it does not know.
+- Permissions are limited and risky actions are confirmed by a person.
+- Errors are split by layer: search, model, tools.
+
 ## Questions that can change the decision
 - What is the cost of one error, and which system actions are irreversible? This sets the boundaries of autonomy and the mandatory controls.
 - Are the policy/knowledge base the assistant is built on correct and current, and is there an owner?
@@ -107,3 +123,10 @@ The patterns do not exclude each other: different parts of one scenario can be b
 
 ## Related maps
 [[M-genai-product-development]], [[M-genai-prototyping]], [[M-ai-in-research]], [[M-risks]], [[M-solution-design]], [[M-delivery]], [[M-decision-daci]], [[M-team]]
+
+## Sources
+- [[2005.11401] Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401)
+- [Building effective AI agents \ Anthropic](https://www.anthropic.com/research/building-effective-agents)
+- [LLMRisks Archive - OWASP Gen AI Security Project](https://genai.owasp.org/llm-top-10/)
+
+Links opened and checked on 31.12.2026.

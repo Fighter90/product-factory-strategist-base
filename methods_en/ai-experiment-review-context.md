@@ -62,3 +62,25 @@ Collect a set of examples from your own product, including cases with no errors.
 
 ## Escalation and connection to the pfs process
 **Escalation contact:** question owner / responsible expert / deadline — filled in when deploying the assistant. In the pfs process the assistant helps at the `validation` step (pfs step 9): it reviews the design and the conclusions, but the final decision is recorded by a human in `pfs validation` and `pfs decision add`. The verification checklist — `M-ab-test-checklist`; the design document — `M-ab-test-design-template`.
+
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+The assistant gets a report: "conversion grew by 12%, we ship". It recalculates: 5.0% became 5.6%, which is +0.6 pp or +12% relative, and the report must state both. Groups are 9,800 and 10,200 people: chi-square is 2 × 200² / 10,000 = 8, p ≈ 0.005, above the 0.001 threshold, so this is not a stop but a note "check the assignment log". With such groups 5.0% versus 5.6% gives p ≈ 0.06, so "we ship" is not supported. The answer: one blocking remark (significance), one warning (split), one wording fix (pp instead of "percent").
+
+## When it does not fit
+- The assistant, not a person, makes the decision on the experiment.
+- The metric dictionary and company rules are missing from the context: you will get generic advice.
+- Test data may not be sent to an external model.
+
+## Quality criteria
+- Every remark points to a line of the report and a rule.
+- Blocking remarks are separated from style remarks.
+- Arithmetic is checked by code, not by the model's reasoning.
+- On a control set of old reports the assistant finds the known errors.
+
+## Sources
+- [Rules of Thumb – ExP Platform](https://exp-platform.com/rules-of-thumb/)
+- [[2306.05685] Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685)
+
+Links opened and checked on 31.12.2026.

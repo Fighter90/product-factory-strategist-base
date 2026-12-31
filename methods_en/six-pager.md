@@ -11,7 +11,7 @@ related: [M-market-sizing, M-traction-model, M-unit-economics, M-outcome-roadmap
 
 # Six-pager
 
-## When to use
+## When to apply
 When a recommendation is defended before a committee: a self-sufficient document of ≈6 body pages, read silently
 at the start of the meeting, with unlimited appendices. Numbers are computed in Excel appendices. In the agent:
 `pfs export --six-pager` → `six-pager-writer` subagent → `pfs check --six-pager` to 0 errors → `pfs finish`
@@ -79,6 +79,22 @@ See `knowledge/templates/en/six_pager.md` and `SIX_PAGER_PROMPT.md`. Checklist:
 - Detail in the body instead of appendices: the document grows beyond six pages.
 - Metrics without a baseline and a date.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Check a finished document with five reader questions. What do they ask for? "7.2 million and six people" is on page one. What if we refuse? The line is missing, add it: January customers will leave in February. Where does 3 pp come from? From break-even, not a forecast; reword it so it does not look like a promise. What have you disproved? The section is there. When will you stop? The date fell on a Sunday, move it. Nine pages of appendices are optional: every number in the text leads there. The main part takes 20 minutes, which is what the meeting gives at the start.
+
+## When it does not fit
+- The decision fits one page: write a page.
+- There is no research yet: the document will hide emptiness behind form.
+- The committee neither reads in advance nor gives time in the meeting.
+
+## Quality criteria
+- The request, sum, date and stop condition are on page one.
+- One number is the same in every section.
+- Authors name weak points before the committee does.
+- The main part reads in 20 minutes.
+
 ## Questions that could change the decision
 - What does each initiative contribute to the target metric and on what basis?
 - What would make us drop an initiative (stop criterion)?
@@ -86,3 +102,9 @@ See `knowledge/templates/en/six_pager.md` and `SIX_PAGER_PROMPT.md`. Checklist:
 
 ## Related maps
 [[M-market-sizing]], [[M-traction-model]], [[M-unit-economics]], [[M-outcome-roadmap]], [[M-success-metrics]]
+
+## Sources
+- [Amazon, 2017 Letter to Shareholders](https://www.aboutamazon.com/news/company-news/2017-letter-to-shareholders)
+- [The Amazon Working Backwards PR/FAQ Process - Working Backwards](https://workingbackwards.com/concepts/working-backwards-pr-faq-process/)
+
+Links opened and checked on 31.12.2026.

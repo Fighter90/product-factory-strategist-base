@@ -69,13 +69,35 @@ with the best score and an unanswered killer objection is not chosen.
 - Filler criteria: "innovativeness" without a definition and anchors wobbles the total.
 - One scorer: correlated errors and blind spots; a minimum of two views on doubtful cells.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Weights: effect 40%, cost 30%, risk 30%. Option A scores 5, 3 and 4: 2.0 + 0.9 + 1.2 = 4.1. Option B scores 4, 4 and 4: 4.0. A wins by a tenth. Change the weights to 30/40/30: A gets 1.5 + 1.2 + 1.2 = 3.9, B again 4.0. A shift of 10 points changed the winner, so the table did not settle the question. An honest record: "the options are equal, the choice depends on whether effect or money matters more; the leader chose money, hence B". Adjusting weights after counting is the worst thing you can do with this table.
+
+## When it does not fit
+- One option breaks the law or the budget: remove it before scoring.
+- There are two options with one difference.
+- Scores are set by someone who gains from one option.
+
+## Quality criteria
+- Weights were written before the scores.
+- Knock-out conditions are checked separately.
+- It is shown at which weights the winner changes.
+- The result is explained in words, not only by a number.
+
 ## Questions that could change the decision
 - Which criterion is actually decisive — and is it diluted among five equal weights?
 - If the winner is not robust to weights, what are the parties really arguing about (about the weights =
   about strategy)?
 - Did all options pass the filters honestly, or was a strong option "rescued" from a threshold?
 
-## Related cards
+## Related maps
 [[M-prioritization-ricews]] — scoring tasks within a backlog; [[M-goals-drivers-bets]] — bets and portfolio;
 [[M-solution-design]] — solution hypotheses and validation; [[M-decision-daci]] — recording the decision;
 [[M-scenario-modeling]] — option economics across scenarios; [[M-problem-design]] — problem prioritization.
+
+## Sources
+- [Multiple-criteria decision analysis — Wikipedia](https://en.wikipedia.org/wiki/Multiple-criteria_decision_analysis)
+- [DACI: A Decision-Making Framework — Atlassian Team Playbook](https://www.atlassian.com/team-playbook/plays/daci)
+
+Links opened and checked on 31.12.2026.

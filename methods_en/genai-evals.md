@@ -43,3 +43,26 @@ The LLM feature is designed ([[M-genai-feature-patterns]]) and possibly checked 
 
 ## Connections
 The methods are born in the prototype — [[M-genai-prototyping]]; what to measure and the cost of error — [[M-genai-feature-patterns]]; the "Quality evaluation" stage of the lifecycle — [[M-genai-product-development]]; the online check — [[M-ab-testing]]; product metrics and counter-metrics — [[M-product-metrics]].
+
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A set of 100 questions. The old version answered 88 correctly, the new one 91. Pairwise: five answers were fixed, two broke, the rest matched. With seven changed answers such a difference is easily random (p ≈ 0.45), so "it got better" is not proven. More important: both broken answers concern refunds. The rule for that group is strict, zero errors, so the release stops although the total rose. The model judge was checked against a person on 50 answers: 46 matched. It can filter, but a person looks at the "money" group.
+
+## When it does not fit
+- An exact rule checks the answer: an ordinary test is enough.
+- There are no examples with correct answers: collect at least 50 first.
+- The evaluation would be given to the same model that is being checked.
+
+## Quality criteria
+- The set comes from real requests and is split by risk group.
+- Risky groups have a stricter threshold than the average.
+- Versions are compared pairwise on the same questions.
+- The judge's agreement with a person is measured.
+
+## Sources
+- [[2306.05685] Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685)
+- [Building effective AI agents \ Anthropic](https://www.anthropic.com/research/building-effective-agents)
+- [AI Risk Management Framework — NIST](https://www.nist.gov/itl/ai-risk-management-framework)
+
+Links opened and checked on 31.12.2026.

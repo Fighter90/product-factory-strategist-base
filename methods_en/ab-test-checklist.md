@@ -58,3 +58,25 @@ Walk through the first part (blocks 1–4) before launching the test, and the se
 
 ## Connection to the pfs process
 The checklist completes the `validation` step (pfs step 9) together with the design template `M-ab-test-design-template`: blocks 1–4 are checked when filling the template and before launch (their results are the "Business", "Metrics", "Implementation", and "Hypothesis testing" sections), blocks 5–7 — when filling the "Results" and "Conclusions" sections before `pfs validation` and recording the decision in `pfs decision add`. The statistical base — `M-ab-testing`; metric selection — `M-success-metrics` and `M-product-metrics`.
+
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+The plan is a 50/50 split. After a week 100,000 people are in the test: 50,600 in control and 49,400 in the variant. It looks "almost equal", yet chi-square gives 2 × 600² / 50,000 = 14.4, so p ≈ 0.00015. The threshold for a sample ratio check is 0.001, so the split is broken: some of the variant is being lost, for example in a redirect. You cannot read the conversion lift in such a test even if it is "significant". The right move is to find where the 1,200 people go missing, fix it and restart.
+
+## When it does not fit
+- There is no control group: the checklist will not help, you need a quasi-experiment.
+- The test was stopped early "because the winner is obvious": duration items cannot be closed in hindsight, only repeated.
+- You are changing something half of the people cannot see separately (a public price list, a legal rule).
+
+## Quality criteria
+- The sample ratio check is a computed number, not an impression.
+- Duration and sample size were written down before launch and did not change.
+- Every item says yes, no or not applicable with a reason.
+- The final decision follows the rule recorded before the start.
+
+## Sources
+- [Rules of Thumb – ExP Platform](https://exp-platform.com/rules-of-thumb/)
+- [Evan Miller. How Not To Run an A/B Test](https://www.evanmiller.org/how-not-to-run-an-ab-test.html)
+
+Links opened and checked on 31.12.2026.

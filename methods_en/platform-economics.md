@@ -89,6 +89,22 @@ Auto-checks:
 - ROI instead of IRR as the only argument; a forgotten TV with a sustainable stream (or the reverse — a TV on an unsustainable one).
 - A static model: not recomputed after the pilot, although the economics must be refined together with the roadmap.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A month has 10,000 deals at 2,500: turnover of 25 million. A 12% commission is 3 million. Less payment processing at 2% (0.5 million), support 0.6 and top-ups to repairers 1.1 leaves 0.8 million, or 80 per deal. Top-ups eat more than a third of the commission. If they go, judging by last month every fifth repairer leaves and deals fall by 15%: 8,500 × 2,500 × 10% − 0.6 = 1.5 million. That looks better, but waiting time will grow. Test in two districts and watch the share of requests closed within an hour, not the commission.
+
+## When it does not fit
+- You sell your own goods: ordinary unit economics is enough.
+- There is no platform yet: check one deal by hand.
+- Deals bypass you and turnover is unknown.
+
+## Quality criteria
+- Turnover, commission and what remains are separated.
+- Top-ups to the sides count as a cost.
+- Economics are calculated separately for new and regular participants.
+- There is an indicator that the sides find each other.
+
 ## Questions that can change the decision
 - How many launches are realistic in the approved 3–4 year plan (does the conservative scenario pay back)?
 - Which parameter in the model is the most sensitive, and who owns its verification?
@@ -97,5 +113,11 @@ Auto-checks:
 - Will the cross-product effect (a unified loop, end-to-end loyalty, anti-fraud) appear only above a threshold share — and is it in the model?
 - For a market platform: which take rate by side can competition and multi-homing sustain?
 
-## Related cards
+## Related maps
 [[M-platforms-types-criteria]], [[M-platform-case-concept]], [[M-platform-risks-rollout]], [[M-unit-economics]], [[M-market-sizing]], [[M-success-metrics]], [[M-source-criticism]]
+
+## Sources
+- [13 Metrics for Marketplace Companies — Andreessen Horowitz](https://a16z.com/13-metrics-for-marketplace-companies/)
+- [The Network Effects Manual: 16 Different Network Effects (and counting)](https://www.nfx.com/post/network-effects-manual)
+
+Links opened and checked on 31.12.2026.

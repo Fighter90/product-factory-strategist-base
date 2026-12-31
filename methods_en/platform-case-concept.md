@@ -101,6 +101,22 @@ Exit artifact: a concept in 7 blocks + the boundary layout + the integration rul
 - The cost of onboarding computed in our own estimates, not in days of client work.
 - "We need leadership support" as the ask instead of specifics: people, money, time.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+The task: invent a platform for appliance repair. Start with the transaction, not with "sides": the owner wants a repairer today, the repairer wants a job in their own district. Check density: 40,000 flats in the district, about 3% breakdowns a month, that is 1,200; 5% come to us, or 60 jobs, two a day. That is too few for six repairers and enough for two. So start with one district and two repairers, not a city and a hundred. The defence question is exactly this: why will the first repairers not leave within a week. The answer is a top-up to a guaranteed two jobs a day in the first month.
+
+## When it does not fit
+- One side already works for you under contract: this is a service, not a platform.
+- The transaction happens once in ten years.
+- You need a finished business plan, not a concept.
+
+## Quality criteria
+- One valuable transaction and both its sides are described.
+- Density is calculated for the first launch place.
+- It is clear why the sides will not bypass you.
+- A first step doable within a month is named.
+
 ## Questions that can change the decision
 - What in the client's current solution is expensive, slow or risky — and which part is the platform ready to take?
 - What does the client want to keep under their own control?
@@ -109,5 +125,10 @@ Exit artifact: a concept in 7 blocks + the boundary layout + the integration rul
 - If the platform fails, does the client degrade or stop entirely — and will they accept such a dependency at all?
 - For which change does the client pay, and for which the platform (the pattern)?
 
-## Related cards
+## Related maps
 [[M-platforms-types-criteria]], [[M-platform-ecosystem-audit]], [[M-platform-economics]], [[M-platform-risks-rollout]], [[M-mvp-pilots]], [[M-product-communication]], [[M-risks]], [[M-success-metrics]]
+
+## Sources
+- [19 Tactics to Solve the Chicken-or-Egg Problem and Grow Your Marketplace](https://www.nfx.com/post/19-marketplace-tactics-for-overcoming-the-chicken-or-egg-problem)
+
+Links opened and checked on 31.12.2026.

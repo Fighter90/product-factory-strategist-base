@@ -11,7 +11,7 @@ lang: en
 
 # Platform risks, concept evaluation, pilot, scaling and defense
 
-## When to use
+## When to apply
 "What could revise the platform decision, and how do we prepare for it?", "how do we write up and defend the final document?", "how do we pick the pilot project and decide based on its results?", "how do we scale the platform and raise customer adoption?", "how do we assemble the investment case for the committee?". The closing loop of the platform track, after the concept ([[M-platform-case-concept]]) and the economics ([[M-platform-economics]]).
 
 ## Core
@@ -98,6 +98,22 @@ Exit artifacts: risk register → defense document per the skeleton → pilot pr
 - A pilot without a defined failure criterion → any result will be declared a success.
 - "We need management support" instead of specifics; investment-case figures from a guess instead of plans and facts.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A new payment system for 5,000 sellers. Steps: 1% (50 sellers) for a week, 10% for two, 50%, everyone. Stop conditions are written: failed payments above 2% or more than three complaints about missing money. Step one gives 1.4% and no complaints, go on. At 10% it is 3.1%: refusals among sellers with foreign cards, absent from step one. Rolling back took 20 minutes because it had been rehearsed. Launching for everyone at once would have meant about 9,000 failed payments a day instead of 900.
+
+## When it does not fit
+- The change cannot be switched on partially: you need another kind of protection.
+- There are ten participants: agree with each.
+- Rollback is impossible in principle, the decision is legal.
+
+## Quality criteria
+- Every step has a size, a duration and a condition to move on.
+- The stop condition is a number, not a feeling.
+- Rollback has been rehearsed and its time is known.
+- The first step contains difficult participants, not only convenient ones.
+
 ## Questions that can change the decision
 - Which P0 risk can stop the initiative, and when will we learn about it the earliest?
 - Which transition of the adoption funnel is the narrowest, and is removing its barrier cheaper than building new features?
@@ -106,5 +122,12 @@ Exit artifacts: risk register → defense document per the skeleton → pilot pr
 - What will the next commitment before the committee be, and is it doable without extra people?
 - Could the first customer's failure turn into a vertical's long-term rejection of the platform?
 
-## Related cards
+## Related maps
 [[M-platforms-types-criteria]], [[M-platform-case-concept]], [[M-platform-economics]], [[M-risks]], [[M-mvp-pilots]], [[M-pmf-scaling]], [[M-product-metrics]], [[M-traction-model]]
+
+## Sources
+- [How to Run Pre-Mortem Exercises [Templates Included] — Atlassian](https://www.atlassian.com/team-playbook/plays/pre-mortem)
+- [Service Level Objectives — Google SRE Book](https://sre.google/sre-book/service-level-objectives/)
+- [Difference in differences — Wikipedia](https://en.wikipedia.org/wiki/Difference_in_differences)
+
+Links opened and checked on 31.12.2026.

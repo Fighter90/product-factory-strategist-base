@@ -110,6 +110,22 @@ the words of real users (verbatim quotes), not invented personas.
 | Those who rejected the product are ignored | A blind spot on weak spots | Include them in the recruit |
 | A brief with an empty ray, but the research is launched | Expensive useless research | Stop before filling it in |
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Metrics for an insurance account are chosen with HEART. The temptation is to fill all five rows. But the quarter has one goal: people file a claim by themselves. Take two rows: task success (filed without a call, 44% now) and adoption (filed for the first time within a day). Happiness and engagement are skipped: nobody wants more insured events. The signal is a submitted form, the metric is the share without a call in 24 hours, the target 60%. A half-filled scheme gave a decision in an hour; a full one would have given five charts and no action.
+
+## When it does not fit
+- The question is narrow and five session recordings answer it.
+- The scheme is chosen because the facilitator knows it.
+- You need price or demand, not usability.
+
+## Quality criteria
+- The scheme fits the goal and extra rows are skipped on purpose.
+- Every goal is taken to a signal and a metric.
+- Metrics can be collected right now.
+- A decision follows, not only a filled table.
+
 ## Questions that can change the decision
 - Which decision will the client make depending on the result? If none — the research is not needed.
 - Is there already data (logs, support, past interviews) so that we do not collect it anew?
@@ -121,5 +137,12 @@ the words of real users (verbatim quotes), not invented personas.
 A note on boundaries: this card does not separately cover HEART, Kano surveys and other UX-metrics frameworks (Kano is only mentioned
 as a way to prioritize ethnography findings). If such frameworks are needed, use the dedicated cards.
 
-## Related cards
+## Related maps
 [[M-cjm]], [[M-jtbd]], [[M-brief-hypotheses]], [[M-in-depth-interviews]], [[M-interview-analysis]], [[M-design-thinking]], [[M-ux-backlog]], [[M-product-metrics]], [[M-research-types]]
+
+## Sources
+- [Measuring the User Experience on a Large Scale: User-Centered Metrics for Web Applications](https://research.google/pubs/measuring-the-user-experience-on-a-large-scale-user-centered-metrics-for-web-applications/)
+- [Design Thinking 101 — NN/G](https://www.nngroup.com/articles/design-thinking/)
+- [When to Use Which User-Experience Research Methods — NN/G](https://www.nngroup.com/articles/which-ux-research-methods/)
+
+Links opened and checked on 31.12.2026.

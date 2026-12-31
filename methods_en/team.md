@@ -111,6 +111,22 @@ Traffic inside a super-app (placement on the main screen) — a separate resourc
 - At scale: inflating headcount without a link to metrics (financial control will ask "why" — every role is justified by contribution), keeping a "startup" process without documentation (duplication, conflicts), not investing in data/BI before scaling (decisions in the blind).
 - On a platform: starting a launch without checking for duplication with existing functionality — the governance gate will send the project back to the start.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A team grew from six people to twelve and started shipping less. Six people have 15 links between them, twelve have 66. A week's count: everyone spends 11 hours in meetings instead of 5, that is 72 hours for the team, almost two people lost to alignment. Split into two teams of six with separate outcomes: "first order" and "repeat order". Links are 15 + 15 plus one weekly agreement between teams. In a month check not "does everyone like it" but how many tasks needed another team: it was 60%, the target is 20%.
+
+## When it does not fit
+- The goal is unclear: moving people will not clarify it.
+- The team is under three months old: let it settle.
+- The question is dismissal: that is another talk.
+
+## Quality criteria
+- The team can ship an outcome without waiting in others' queues.
+- Roles cover value, usability, feasibility and money.
+- Load is matched to the number of directions.
+- There is an agreement on how disputes are settled.
+
 ## Questions that can change the decision
 - Is there a budget and an approved headcount, or will everything have to be fought for in the nearest window?
 - Which roles can be closed with AI tools or outsourcing without losing quality and accountability?
@@ -119,5 +135,12 @@ Traffic inside a super-app (placement on the main screen) — a separate resourc
 - What happens to the bet if a key person does not start on time (scope reduction, phase shift)?
 - Which neighboring teams are overloaded and may fail to prepare in time?
 
-## Related cards
+## Related maps
 [[M-strategy-growth]], [[M-outcome-roadmap]], [[M-risks]], [[M-landscapes]], [[M-traction-model]], [[M-decision-daci]], [[M-pmf-scaling]], [[M-mvp-pilots]]
+
+## Sources
+- [Psychological safety — Wikipedia](https://en.wikipedia.org/wiki/Psychological_safety)
+- [Key concepts and practices for applying a Team Topologies approach to team-of-teams org design — Team Topologi](https://teamtopologies.com/key-concepts)
+- [Scrum Guide — Scrum Guides](https://scrumguides.org/scrum-guide.html)
+
+Links opened and checked on 31.12.2026.

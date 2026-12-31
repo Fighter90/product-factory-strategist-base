@@ -11,7 +11,7 @@ related: [M-competitors, M-market-sizing, M-external-environment, M-dogfooding, 
 
 # Competitor teardown — a deep dive into product, mechanics, and economics
 
-## When to use
+## When to apply
 The market map is already collected ([[M-competitors]]): you know who is on the market. Now you need a deep analysis of one or two key competitors: how their product is built, why users choose them, how they make money and what drives their growth — to answer "how will we be different" and "what can we adopt". This card is about depth on one player, not breadth across all.
 
 ## Core idea
@@ -74,6 +74,16 @@ The market map is already collected ([[M-competitors]]): you know who is on the 
 - Ignoring the competitor's user reviews — a ready list of pains for differentiation.
 - One teardown forever: the market changed, the map is a year stale.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+We take apart an accounting service for coffee shops. Its site says 990 a month, ours says 1,900, and sales asks for a discount. Walk the buyer's path: connecting the till costs 15,000 once. In the first year the customer pays 990 × 12 + 15,000 = 26,880 against our 22,800. They are more expensive only in year one and cheaper in year two: 11,880 against 22,800. So no discount is needed for those choosing now, but at renewal we will be compared differently. Record both conclusions, the date and a snapshot of the price page.
+
+## When it does not fit
+- The competitor was chosen because it is famous, while customers do not consider it.
+- The teardown needs deception: a false identity or access to private data.
+- You need the whole market, not one player.
+
 ## Questions that can change the decision
 - What exactly drives their growth: product, channel, economics, or brand?
 - Which of their features is the market standard (without it we are not shortlisted), and which is a trap for someone else's model?
@@ -83,3 +93,9 @@ The market map is already collected ([[M-competitors]]): you know who is on the 
 
 ## Related maps
 [[M-competitors]], [[M-market-sizing]], [[M-external-environment]], [[M-dogfooding]], [[M-benchmarking]], [[M-cjm]], [[M-monetization]], [[M-usp]], [[M-landscapes]]
+
+## Sources
+- [Porter's five forces analysis — Wikipedia](https://en.wikipedia.org/wiki/Porter%27s_five_forces_analysis)
+- [Value Proposition Canvas – Download the Official Template](https://www.strategyzer.com/library/the-value-proposition-canvas)
+
+Links opened and checked on 31.12.2026.

@@ -65,12 +65,34 @@ their own messages — they unfold the pillars.
 - Ignoring the barrier: the message answers something other than what the audience does not believe.
 - Bureaucratese and anglicisms instead of the audience's speech — see [[M-committee-doc-style]].
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A family document storage service. The roof: "The document you need is found in a minute, even if someone else is looking". Three pillars: a photo instead of a scanner (proof: 40 seconds per document in a test with seven people), access for a spouse, offline work. The earlier version began with "a secure cloud platform", and five of six people retold it as "yet another cloud". After the change four of six said "so that my husband finds the policy himself". The security pillar was not dropped but moved to objection answers: people ask about it but do not come because of it.
+
+## When it does not fit
+- The product has not decided whom it is for: do positioning first.
+- One short ad: a house is not needed.
+- There is no proof for the pillars and someone plans to invent it.
+
+## Quality criteria
+- People retell the main idea correctly in their own words.
+- Every pillar has verifiable proof.
+- Objections come from talks and are not invented.
+- Channel texts do not contradict the roof.
+
 ## Questions that could change the decision
 - Which barrier is stronger: lack of understanding ("what is this") or lack of trust ("will it work for us")?
 - Do we have proof at the level of "a case of a similar company", or do we need to gather it first?
 - Does the message contradict how the product actually works?
 
-## Related cards
+## Related maps
 [[M-usp]] — unique value; [[M-positioning-dunford]] — positioning; [[M-product-communication]] —
 communication in the agent's process; [[M-jtbd]] — the customer's voice for wording; [[M-source-criticism]] —
 proof strength; [[M-committee-doc-style]] — document language.
+
+## Sources
+- [A Quickstart Guide to Positioning - April Dunford](https://www.aprildunford.com/post/a-quickstart-guide-to-positioning)
+- [Tone of voice — GOV.UK content guidance](https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/tone-of-voice/)
+
+Links opened and checked on 31.12.2026.

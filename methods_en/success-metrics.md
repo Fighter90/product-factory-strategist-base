@@ -109,6 +109,22 @@ Example: Objective — "increase the number of buyers who prefer delivery, so th
 - KRs without "from-to", on a lagging metric, unmanageable (MAU instead of campaign launches), too ambitious ("double revenue in a quarter"), not tied to the tree ("improve the design"), insensitive to the period (LTV).
 - OKR formats differ between teams — no one can read other teams' goals.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A housing listings service. The first candidate for the main metric is page views: they grow from needless pages. The second is deals: visible in two months and dependent on a bank. The third is "searches after which a person arranged a viewing": value to the person, visible within a week, influenced by the team. Check the link on history: when it grew by 10%, deals grew by 6–8% two months later. A guardrail stands next to it: complaints about fake listings no higher than 1.5%. The target is from 18 to 23% of searches in a quarter, with one owner. Page views stay on an internal board.
+
+## When it does not fit
+- The product is testing its first idea: "needed or not" is enough.
+- The metric is being chosen to fit a result already obtained.
+- The team cannot influence the indicator.
+
+## Quality criteria
+- The metric reflects value to a person.
+- Its link to money is checked on the past.
+- There is a guardrail with a threshold.
+- Baseline, target, date and owner are stated.
+
 ## Questions that can change the decision
 - Which user action means the user received value, and how often does it repeat?
 - Do the interests of different market sides (buyers and sellers) align in one NSM, or is a balance of metrics needed?
@@ -117,5 +133,12 @@ Example: Objective — "increase the number of buyers who prefer delivery, so th
 - Will the goal shift if the company's strategy changes (the NSM may change)?
 - Does the chosen metric reward behavior that harms long-term value?
 
-## Related cards
+## Related maps
 [[M-strategy-growth]], [[M-goals-drivers-bets]], [[M-outcome-roadmap]], [[M-loyalty-metrics]], [[M-unit-economics]], [[M-traction-model]], [[M-quant-methods]], [[M-pmf-scaling]], [[M-ab-testing]], [[M-product-metrics]]
+
+## Sources
+- [North Star Playbook - Amplitude — Amplitude](https://amplitude.com/books/north-star)
+- [Measuring the User Experience on a Large Scale: User-Centered Metrics for Web Applications](https://research.google/pubs/measuring-the-user-experience-on-a-large-scale-user-centered-metrics-for-web-applications/)
+- [Google re:Work - Guides: Set goals with OKRs](https://rework.withgoogle.com/intl/en/guides/set-goals-with-okrs)
+
+Links opened and checked on 31.12.2026.

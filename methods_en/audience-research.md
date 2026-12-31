@@ -11,7 +11,7 @@ related: [M-customers, M-jtbd, M-research-types, M-brief-hypotheses, M-in-depth-
 
 # Target audience research, segmentation, personas, and recruiting
 
-## When to use
+## When to apply
 You need to answer: "for whom are we building the product, which segment do we target first, how do we describe these people so that design, USP, and communication hit a concrete person, and how do we find respondents for the research." This map is the foundation before formulating the USP ([[M-usp]]) and before launching any field research.
 
 ## Core idea
@@ -78,7 +78,7 @@ Recruiting quality is the main factor of reliability (in practice: "about 70% of
 
 **Example segments  (renovation, needs):** undemanding "do-it-yourselfers"; delegating specialists (do not understand the craft, willing to overpay for support); seekers of simple solutions (minimum money, inexpensive materials); perfectionist controllers (experienced, pay for a perfect result and control of the process). The takeaway: demographics do not distinguish these groups, needs do.
 
-## Common mistakes
+## Typical mistakes
 - "The TA is everyone" or one broad profile; dividing only by age and gender.
 - Segments overlap, there are too many of them (ten or more), or the choice of key ones lacks a business rationale.
 - Jumping to the quantitative stage without the qualitative one: measuring segments that do not exist.
@@ -88,6 +88,22 @@ Recruiting quality is the main factor of reliability (in practice: "about 70% of
 - No testing after segmentation (a pilot campaign) and no revision: segments drift.
 - Ignoring the indirect TA (who pays/influences but does not use).
 - AI "personas" and synthetic respondents ([[M-synthetic-respondents]]) passed off as segment data: they only work as a source of hypotheses for verification and never estimate segment size or demand.
+
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A survey of 400 customers: 18% are cooking at home for the first time in years. The margin is 1.96 × √(0.18 × 0.82 / 400) ≈ 3.8 pp, so the segment is between 14 and 22%. On a base of 2 million that is roughly 285,000–435,000 people, not "exactly 360,000". The survey ran inside the app and misses those who already deleted it: the conclusion covers current customers only. Eight interviews within the segment showed that people fear wasting food, not recipes. The survey gave the number, the talks gave the reason; either alone would have led to a needless "easy recipes" section.
+
+## When it does not fit
+- The decision will not change whatever the audience turns out to be.
+- People from the group cannot be found within the project timeline: naming the gap is more honest.
+- Product data already answers the behavioural question.
+
+## Quality criteria
+- It is written down whom the survey did not see.
+- Shares come with a margin and a sample size.
+- Segments differ in behaviour, not only in age and gender.
+- Every segment has a way to reach it and an action for the product.
 
 ## Questions that can change the decision
 - Who makes the purchase decision, who pays, who uses it: one person or different people?
@@ -99,3 +115,10 @@ Recruiting quality is the main factor of reliability (in practice: "about 70% of
 
 ## Related maps
 [[M-customers]], [[M-jtbd]], [[M-research-types]], [[M-brief-hypotheses]], [[M-in-depth-interviews]], [[M-interview-analysis]], [[M-quant-methods]], [[M-usp]], [[M-market-sizing]], [[M-product-communication]]
+
+## Sources
+- [When to Use Which User-Experience Research Methods — NN/G](https://www.nngroup.com/articles/which-ux-research-methods/)
+- [Writing Survey Questions — Pew Research Center](https://www.pewresearch.org/writing-survey-questions/)
+- [User research - Service Manual - GOV.UK](https://www.gov.uk/service-manual/user-research)
+
+Links opened and checked on 31.12.2026.

@@ -101,6 +101,22 @@ Exit artifact: a summary sheet with three top-down estimates → a bottom-up mod
 - A "flat" baseline instead of a decaying one: without investment share does not stand still — it declines.
 - Linear growth, a "hockey stick" without explanation ([[M-model-validation]]).
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Top-down: a market of 300 million, take 2%, that is 6 million. Bottom-up: four managers, five deals a month each, an average contract of 15,000, twelve months, that is 3.6 million. The gap is 40%. It is usually closed by giving managers seven deals, and the model "adds up". It is more honest to ask what must change: an average contract of 25,000 or 2.4 million of online sales, and check whether that is realistic. The document shows both numbers, the reason for the gap and one action. The committee discusses the action, not whose model is prettier.
+
+## When it does not fit
+- There have been no sales: there is nothing to count from below, run a pilot.
+- The horizon exceeds five years: precision is illusory.
+- You need a yes or no on a small task.
+
+## Quality criteria
+- Both models are built independently before reconciliation.
+- The gap is a number with an explanation.
+- No assumption was bent to make them match.
+- The two or three variables that decide everything are visible.
+
 ## Questions that can change the decision
 - What is the Supply limit in this business, and what is its utilization now?
 - Does the annual market size multiplied over the horizon match public data?
@@ -108,5 +124,11 @@ Exit artifact: a summary sheet with three top-down estimates → a bottom-up mod
 - Did we compute the "no investment" baseline — and is it not just a quiet loss of share?
 - Do the bottom-up hypotheses close the gap to top-down, or is the gap a signal to revise both models?
 
-## Related cards
+## Related maps
 [[M-traction-model]], [[M-market-sizing]], [[M-model-validation]], [[M-unit-economics]], [[M-monetization]], [[M-source-criticism]], [[M-benchmarking]], [[M-trends-scenarios]]
+
+## Sources
+- [Forecasting: Principles and Practice (Hyndman, Athanasopoulos)](https://otexts.com/fpp3/)
+- [16 Startup Metrics — Andreessen Horowitz](https://a16z.com/16-startup-metrics/)
+
+Links opened and checked on 31.12.2026.

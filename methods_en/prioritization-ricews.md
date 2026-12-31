@@ -36,5 +36,36 @@ The backlog exceeds team capacity, and arguments about order come from tastes ra
 - Typical estimation errors: inflated Reach, underestimated Effort; pad the Effort and check it against the team's historical velocity.
 - Kano: categories drift over time — yesterday's delighters become must-be; refresh the survey rather than inheriting the conclusions.
 
+## Procedure in detail
+1. Agree on the period and the unit of reach: a person per quarter, not "all users".
+2. Take reach from data and impact from a 0.25–3 scale with examples.
+3. Set confidence by ground: data 0.8–1, interviews 0.5, opinion 0.3.
+4. Estimate the whole team's work, not only engineering.
+5. Compute the score and shift the shakiest estimate both ways.
+6. Separate mandatory work and urgency: the cost of a month of waiting.
+7. Record the decision and the date the order is reviewed.
+
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Three ideas. A: 8,000 people, impact 1, confidence 0.5, two months: 8,000 × 1 × 0.5 / 2 = 2,000. B: 2,000 × 3 × 0.8 / 3 = 1,600. C: 10,000 × 0.5 × 0.8 / 1 = 4,000. C comes first. The argument is about second place: raise confidence in A from 0.5 to 0.8 and it scores 3,200, lower it to 0.3 and it scores 1,200, below B. So the order rests on a guess. The right move is a week of checking idea A, not another hour of debating scores. A legal requirement with a deadline stands outside the table and is not ranked.
+
+## When it does not fit
+- There are three ideas and the order is clear without scores.
+- The work is mandatory: law, security, contract.
+- Ideas differ in scale: strategy and a button fix are not compared.
+
+## Quality criteria
+- Reach comes from data for the same period.
+- Confidence below 50% means "check first".
+- It is shown how the order changes with other estimates.
+- The decision may differ from the scores and the reason is recorded.
+
 ## Links
 The scores feed option selection in `M-solution-design`; the Cost of Delay in WSJF is the forgone cash flow from `M-unit-economics`; an initiative's place in the business model is checked on `M-lean-canvas`.
+
+## Sources
+- [RICE Prioritization Framework for Product Managers [+Examples]](https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers)
+- [Extended Guidance - WSJF - Scaled Agile Framework](https://framework.scaledagile.com/wsjf/)
+
+Links opened and checked on 31.12.2026.

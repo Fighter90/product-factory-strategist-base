@@ -11,7 +11,7 @@ related: [M-mvp-pilots, M-genai-prototyping, M-genai-assistant-architecture, M-g
 
 # Fast MVP in Data Science — assembling on APIs, automation, and low-code
 
-## When to use
+## When to apply
 The hypothesis is formulated ([[M-mvp-pilots]]) and the first testable version of the product must be assembled in days, not months: by one PM/analyst or a tiny team, without full-scale development. Typical cases: a service on top of an LLM via API, automating a routine process, "smart" processing of documents/texts. This card is about the assembly pipeline and stack choice, not about choosing the MVP type.
 
 ## Core idea
@@ -78,6 +78,16 @@ Stacks combine: a typical MVP = a low-code interface (or a chatbot) + a workflow
 - Assembling the MVP on low-code and not recording the rewrite assumption: the platform ceiling is discovered under real traffic.
 - Judging quality by "it works on my machine": without user ratings there is no quality signal.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A tenant's account, 14 screens. A walk through the design system shows that 11 can be assembled from existing parts and three need new ones: a calendar, a signature, a floor plan. Drawing from scratch takes 15 days, assembly 6: four for the ready parts and two for the new. The signature was dropped, a checkbox and an email are enough for the test. Existing parts came with checked accessibility, while the new calendar needed repair: a screen reader could not read the days. It went on the list for the system, and the next team saves two days.
+
+## When it does not fit
+- You are testing a completely new way of interaction.
+- There is no design system: creating one costs more than one project.
+- The question is demand: a page and a request form are enough.
+
 ## Questions that can change the decision
 - Which one task can be cut from the pipeline without losing testability of the hypothesis?
 - Is low-code/workflow enough for this hypothesis — or does the logic already require code?
@@ -88,3 +98,9 @@ Stacks combine: a typical MVP = a low-code interface (or a chatbot) + a workflow
 
 ## Related maps
 [[M-mvp-pilots]], [[M-genai-prototyping]], [[M-genai-assistant-architecture]], [[M-genai-evals]], [[M-usability-testing]], [[M-success-metrics]], [[M-hypothesis-testing]]
+
+## Sources
+- [UX Prototypes: Low Fidelity vs. High Fidelity — NN/G](https://www.nngroup.com/articles/ux-prototype-hi-lo-fidelity/)
+- [Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/WCAG22/)
+
+Links opened and checked on 31.12.2026.

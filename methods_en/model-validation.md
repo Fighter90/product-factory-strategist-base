@@ -114,6 +114,22 @@ A scenario table: `Parameter (retention, CAC, conversion, ARPU) | Bear (−20%) 
 
 When there is no data at all (a new business/market): proxy metrics (`target = proxy_1 × proxy_2 × an adjustment`, an expected error of 30–60%), expert estimates, a cheap MVP test, an analogy from an adjacent market — and scenario planning instead of a "precise" forecast.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+The revenue model was run on the past: take data up to June and predict six months. Forecast versus actual errors: +22, +15, +19, +12, +21 and +19%, on average +18% and all in one direction. This is systematic overestimation, not spread. The cause: the model assumed 4% churn while the data says 6.5%. After the fix errors run from −7 to +8%. A correction factor of 0.82 would give a similar number but break at the first price change. The passport records a ±8% spread and the date of the next check, a quarter from now.
+
+## When it does not fit
+- The model is single-use and the decision is done.
+- There is no past: check logic and sensitivity instead of accuracy.
+- The author is the only possible reviewer.
+
+## Quality criteria
+- The check used data the model had not seen.
+- Both the size and the direction of the error were examined.
+- The cause was fixed, no factor was added.
+- The limits where the model fails are stated.
+
 ## Questions that can change the decision
 - Which single assumption, if wrong by 30%, kills the model — and how fast will we learn this from reality?
 - Where is the project's threshold, and what do we do when it is breached?
@@ -121,5 +137,11 @@ When there is no data at all (a new business/market): proxy metrics (`target = p
 - Can the riskiest assumption be tested cheaply and fast (an MVP, the first marketing campaign yields a real CAC within 1–2 weeks)?
 - What appeared in the model "for beauty" and will not survive the question "where is this number from?"
 
-## Related cards
+## Related maps
 [[M-traction-model]], [[M-model-topdown-bottomup]], [[M-benchmarking]], [[M-source-criticism]], [[M-unit-economics]], [[M-cannibalization]], [[M-trends-scenarios]], [[M-risks]]
+
+## Sources
+- [Forecasting: Principles and Practice — evaluating accuracy (Hyndman, Athanasopoulos)](https://otexts.com/fpp3/toolbox.html#sec-accuracy)
+- [NIST/SEMATECH e-Handbook of Statistical Methods](https://www.itl.nist.gov/div898/handbook/)
+
+Links opened and checked on 31.12.2026.

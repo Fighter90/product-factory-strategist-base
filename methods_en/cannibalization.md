@@ -11,7 +11,7 @@ related: [M-traction-model, M-unit-economics, M-monetization, M-cjm, M-jtbd, M-q
 
 # Cannibalization of products, features, pricing tiers, and channels
 
-## When to use
+## When to apply
 A new product, feature, pricing tier, or channel is being launched on an existing base; prices or free-version limits are changing; you need to say how much of the "growth" is pure increment and how much is substitution-flow from the neighboring product.
 
 ## Core idea
@@ -85,13 +85,29 @@ Goal — how much value to put into each tier to minimize churn and downward flo
 Verification questions: what would happen without the launch? where did users/revenue come from? how did the total result change?
 Exit: diagnostics → scale estimation → increment calculation → a block in the model → mitigation → monitoring.
 
-## Common mistakes
+## Typical mistakes
 - "We'll see later, when we scale" — inflated expectations.
 - Showing the total launch effect instead of the increment.
 - Estimating cannibalization only at the top level of metrics.
 - Forgetting that downward flow cuts margin even when clients grow.
 - Reading an A/B result without a spillover check.
 - Adding the new product's effect to the effects of other hypotheses on the same base without a discount ([[M-traction-model]]).
+
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A 490 plan was launched and 5,000 people chose it: 2.45 million a month. Of them 1,500 moved from the 990 plan and took 1.485 million with them. The net gain is 0.965 million, and the cannibalisation rate is 1.485 / 2.45 ≈ 61%. The new plan's team will report 2.45 million and be formally right. Now the threshold: with a share x of movers the gain is 5,000 × 490 − 5,000 × x × 990 and reaches zero at x ≈ 49%. Today it is 30%, so there is room, but putting the cheap plan first on the page can easily eat it.
+
+## When it does not fit
+- The new product sells to people who could not buy the old one.
+- The old product is being closed anyway: count migration, not losses.
+- You do not know where buyers came from: fix tracking first.
+
+## Quality criteria
+- Net gain is calculated, not the new product's revenue.
+- Each buyer's origin is established by data or a survey.
+- The threshold where the launch becomes loss-making is stated.
+- Some of the movers would have cancelled the old plan anyway, and this is accounted for.
 
 ## Questions that can change the decision
 - Does the new product solve the same JTBD as the existing one?
@@ -102,3 +118,9 @@ Exit: diagnostics → scale estimation → increment calculation → a block in 
 
 ## Related maps
 [[M-traction-model]], [[M-unit-economics]], [[M-monetization]], [[M-cjm]], [[M-jtbd]], [[M-quant-methods]], [[M-product-metrics]]
+
+## Sources
+- [Product life-cycle management (marketing) — Wikipedia](https://en.wikipedia.org/wiki/Product_life-cycle_management_(marketing))
+- [Ansoff matrix — Wikipedia](https://en.wikipedia.org/wiki/Ansoff_matrix)
+
+Links opened and checked on 31.12.2026.

@@ -11,7 +11,7 @@ lang: en
 
 # Loyalty research and customer metrics (NPS, CSAT, CES, SUS, UMUX, SUPR-Q)
 
-## When to use
+## When to apply
 
 You need to measure how customers perceive the product: how satisfied they are with a specific step, how easy it is to complete a task, how willing they are to recommend, how convenient the interface is. This card picks the metric to fit the question, and shows formulas, collection methods, benchmarks, and interpretation pitfalls.
 
@@ -135,6 +135,22 @@ Additionally for CSAT, track the share of "detractors" (ratings 1–2): a growin
 - **A single NPS value without a benchmark:** "is +30 good?" depends on the industry and the segment; look at the dynamics and the competitors.
 - **Transferring Western norms (SUS 68, NPS 50) to the local market without adjustments.**
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+200 customers answered: 90 promoters (45%), 60 passives, 50 detractors (25%). The score is 45 − 25 = 20. Last quarter it was 12, and the slides already say "loyalty grew". The margin: √((0.45 + 0.25 − 0.20²) / 200) ≈ 5.7, so ±11 points. A rise of 8 is within noise. Something else is more useful: 31 of 50 detractors write about support response time, and they cancel twice as often as average. The metric for a decision is response time, while the score stays a thermometer taken once a quarter in the same way.
+
+## When it does not fit
+- Fewer than a hundred answers: read the texts, not the score.
+- Bonuses depend on the score: people will start begging for it.
+- The customer does not choose the supplier: a recommendation means nothing.
+
+## Quality criteria
+- The number of answers, response rate and margin are stated.
+- The score is linked to behaviour: renewal, repeat purchase.
+- Reasons for low scores are analysed and have an owner.
+- The method and moment of the survey do not change between quarters.
+
 ## Questions that can change the decision
 
 - Which business KPI should the metric explain, and is there data to link it with behavior?
@@ -144,6 +160,12 @@ Additionally for CSAT, track the share of "detractors" (ratings 1–2): a growin
 - Are there competitors/market data for comparison (brand health tracking, industry reports)? See [[M-marketing-research]].
 - Has the composition of the audience or the channel changed between waves (otherwise the dynamics cannot be read)?
 
-## Related cards
+## Related maps
 
 [[M-product-metrics]], [[M-success-metrics]], [[M-quant-methods]], [[M-marketing-research]], [[M-research-types]], [[M-usability-testing]], [[M-cjm]], [[M-ux-heuristics]], [[M-pmf-scaling]]
+
+## Sources
+- [Net Promoter Score: What a Customer-Relations Metric Can Tell You About Your User Experience — NN/G](https://www.nngroup.com/articles/nps-ux/)
+- [Measuring the User Experience on a Large Scale: User-Centered Metrics for Web Applications](https://research.google/pubs/measuring-the-user-experience-on-a-large-scale-user-centered-metrics-for-web-applications/)
+
+Links opened and checked on 31.12.2026.

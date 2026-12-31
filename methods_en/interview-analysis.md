@@ -96,6 +96,22 @@ Example: "Buyers who take a car on credit hedge when handing over the money (cas
 - The report not socialized and not stored: two weeks later it is forgotten.
 - Analysis for analysis's sake: wasted time (the balance of detail and the task's context — time to market).
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+The theme "I do not trust automatic charges" came up in 9 of 12 talks. You cannot write "75% of customers do not trust": for nine of twelve the true share may lie between 47 and 91%, and people were not selected at random. You can write "the theme came up with nine of twelve, more often with those already charged without notice". The last part matters more than the number: three of the nine had one such case, and it explains distrust better than character. The insight is recorded as who, in what situation, does what, why, plus a quote. The next step is to count in the database how many people were charged without notice.
+
+## When it does not fit
+- There are no records, only participants' memory: repeat some of the sessions.
+- The author of the idea held all the talks and analyses them too.
+- You need a market estimate.
+
+## Quality criteria
+- Every conclusion has quotes from different people.
+- Contradicting cases are described, not removed.
+- Numbers are given as "nine of twelve", without market percentages.
+- A second person checked the analysis on at least three records.
+
 ## Questions that can change the decision
 - Which decision does the result influence and what strength of evidence does it need (L1 suffices for a hypothesis, L3 — for an investment)?
 - Is the sample homogeneous; how many interviews per segment; has saturation been reached?
@@ -106,3 +122,8 @@ Example: "Buyers who take a car on credit hedge when handing over the money (cas
 
 ## Related maps
 [[M-in-depth-interviews]], [[M-audience-research]], [[M-brief-hypotheses]], [[M-quant-methods]], [[M-jtbd]], [[M-cjm]], [[M-problem-design]], [[M-ai-in-research]], [[M-synthetic-respondents]], [[M-source-criticism]]
+
+## Sources
+- [Analyze Qualitative Data: Thematic Analysis — NN/G](https://www.nngroup.com/articles/thematic-analysis/)
+
+Links opened and checked on 31.12.2026.

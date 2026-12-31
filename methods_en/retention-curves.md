@@ -40,3 +40,34 @@ You are assessing whether the product "retains" (a PMF check), preparing data fo
 
 ## Connections
 Builds on `M-product-metrics` (funnels, cohorts, metric tree) and `M-basic-statistics-pm` (noise, intervals, period completeness); the behavioral causes of a curve's shape are sought through `M-cjm`.
+
+## Procedure in detail
+1. Define the action that means value and its natural repeat period.
+2. Group people by the date of the first valuable action.
+3. Compute the share that returned in each period from the initial cohort size.
+4. Draw the curves on one chart and mark the size of each.
+5. Find where the fall stops and how many people remain there.
+6. Split by source, plan and first action.
+7. State where the problem is: the first days, the middle or the make-up of newcomers.
+
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Of 1,000 people who came in January 500 remained after one month, 380 after two, 330 after three, 290 after six and 280 after nine. Between months six and nine only 10 left: the curve flattened at about 28%, so the product has a core. The March cohort: 420, 260, 170 and still falling. An average "retention of 38%" would hide that new customers are worse than old ones. A prize draw ran in March: 60% were participants with 6% in month three, the rest 34%, as in January. The product did not break; the people who came changed.
+
+## When it does not fit
+- The purchase is one-off: look at the repeat order in its natural period.
+- Cohorts are under a hundred people: the curve will jump.
+- Less than two natural usage cycles have passed.
+
+## Quality criteria
+- The cohort period fits the habit: day, week, month.
+- "Returned" means value, not a login.
+- Cohorts are compared with each other, not only with the average.
+- It is stated whether the curve has flattened or still falls.
+
+## Sources
+- [What is good retention - by Lenny Rachitsky](https://www.lennysnewsletter.com/p/what-is-good-retention-issue-29)
+- [16 Startup Metrics — Andreessen Horowitz](https://a16z.com/16-startup-metrics/)
+
+Links opened and checked on 31.12.2026.

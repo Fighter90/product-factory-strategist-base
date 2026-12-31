@@ -11,7 +11,7 @@ related: [M-source-criticism, M-unit-economics, M-traction-model, M-product-metr
 
 # Benchmarking: reference values for metrics and verifying their applicability
 
-## When to use
+## When to apply
 "Which retention/conversion/churn/CAC counts as normal?", "are our metrics worse or better than the market?", "where do I get an assumption for a model when there is no data?", "can I trust this figure from an article?", "which best practices should I take?". The card contains no ready-made numeric benchmarks — it describes how to find and verify them; the numbers come from sources labeled with an evidence class ([[M-source-criticism]]).
 
 ## Core idea
@@ -63,7 +63,7 @@ Checklist:
 - [ ] Survivorship bias accounted for
 - [ ] Top-3 practices chosen; KPIs set based on the range
 
-## Common mistakes
+## Typical mistakes
 - Taking one "average" number from one article.
 - Comparing a B2C app with B2B SaaS, SMB with Enterprise, one country with another without a correction.
 - Taking retention for one day and comparing it with 30-day retention.
@@ -71,6 +71,22 @@ Checklist:
 - Using a three-year-old benchmark for fast-moving metrics.
 - Setting a goal at P95 without a plan for how to reach it.
 - Copying a best practice without checking the segment and channel.
+
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+We compared sign-up in our service and four others using one scenario on one phone. Ours takes 9 screens and 4 minutes 10 seconds, the best takes 5 screens and 1 minute 40 seconds. The 150-second gap breaks down as follows: 70 is email confirmation before the first action, 50 is a company questionnaire, 30 is the rest. The competitor asks the questionnaire after the first value. "Make five screens like theirs" is the wrong conclusion: we need email verification for legal receipts. We test moving the questionnaire; the expected 50-second gain is measured in a test, not taken as proven.
+
+## When it does not fit
+- You are looking for a new idea: comparison shows where to catch up, not where to differ.
+- The markets differ too much in law, price and habits.
+- Competitor numbers come from advertising with no method.
+
+## Quality criteria
+- Every participant went through the same scenario on the same date.
+- The gap is broken down into causes, not merely named.
+- Every finding says take, skip or test.
+- Other companies' numbers have a source and a method.
 
 ## Questions that can change the decision
 - Whose metric is being compared: payers or everyone, new or returning?
@@ -81,3 +97,9 @@ Checklist:
 
 ## Related maps
 [[M-source-criticism]], [[M-unit-economics]], [[M-traction-model]], [[M-product-metrics]], [[M-market-sizing]], [[M-competitors]]
+
+## Sources
+- [Cart Abandonment Rate: 50 Statistics (2026) – Baymard](https://baymard.com/blog/cart-abandonment-rate)
+- [10 Usability Heuristics for User Interface Design — NN/G](https://www.nngroup.com/articles/ten-usability-heuristics/)
+
+Links opened and checked on 31.12.2026.

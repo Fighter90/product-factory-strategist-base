@@ -126,12 +126,28 @@ A route for answering the lead:
 |---|---|---|---|---|---|
 Pre-delivery checklist: the goal and horizon are fixed · the route explained to the user in 2–3 sentences · every external number with a source and grade · assumptions listed explicitly · at least one independent verification step (benchmark, triangulation, model validation, risks) · open questions that could change the conclusion are stated.
 
-## Common mistakes
+## Typical mistakes
 - Starting with modeling without the market and sources; or endlessly collecting market data without a decision.
 - Taking all the cards in a row instead of the minimal route for the question.
 - Not returning to an early card when the conclusion refutes the initial assumptions (the route is iterative).
 - Mixing the growth model and the metrics framework: see [[M-growth-frameworks]] and [[M-product-metrics]].
 - Computing UE and the model before choosing the business model and monetization ([[M-business-models]], [[M-monetization]]).
+
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A product manager rates five skills from 1 to 5: research 4, numbers 2, strategy 3, delivery 4, influence 3. Memory flatters, so each score has an example from the last six months. "Numbers" has none: an analyst did every calculation. The new project's role needs a 4, a gap of two. The quarter's plan is one line: calculate a plan's economics alone and defend it before finance. Other gaps wait. In a quarter the check is the same: not "took a course" but "the calculation was accepted with two remarks". Nobody changes five skills at once.
+
+## When it does not fit
+- The score is for dismissal or a bonus: people will embellish.
+- The role is undefined: there is nothing to compare with.
+- The problem is workload, not skill.
+
+## Quality criteria
+- Every score has a case from work.
+- Comparison is with the role's requirements, not with a colleague.
+- One or two skills are chosen for a quarter.
+- The check is work done, not a course taken.
 
 ## Questions that can change the decision
 - Which decision will the lead make at the end, and by what deadline?
@@ -140,5 +156,11 @@ Pre-delivery checklist: the goal and horizon are fixed · the route explained to
 - Which assumptions are expensive to test, and is launching a pilot instead worthwhile ([[M-mvp-pilots]])?
 - Is a defense before investors or an internal committee needed (then add [[M-source-criticism]] and model validation)?
 
-## Related cards
+## Related maps
 [[M-product-context]], [[M-strategy-growth]], [[M-market-sizing]], [[M-traction-model]], [[M-unit-economics]], [[M-monetization]], [[M-business-models]], [[M-growth-frameworks]], [[M-benchmarking]], [[M-source-criticism]], [[M-trends-scenarios]], [[M-cannibalization]], [[M-risks]]
+
+## Sources
+- [The Four Big Risks — SVPG](https://www.svpg.com/four-big-risks/)
+- [Psychological safety — Wikipedia](https://en.wikipedia.org/wiki/Psychological_safety)
+
+Links opened and checked on 31.12.2026.

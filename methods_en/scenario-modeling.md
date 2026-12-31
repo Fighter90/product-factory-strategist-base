@@ -68,12 +68,34 @@ Assembly rules:
 - A point forecast as a promise: "we will grow 2.3×" without a range — a commitment that cannot be met.
 - A driver outside bounds: conversion higher than ever seen in the retro or in analogs.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Profit of a new plan depends on three quantities. Change each within plausible limits with others fixed, base 12 million. Churn from 4 to 8%: 19 and 6 million. Acquisition cost ±20%: 13.5 and 10.5. Share of the expensive plan ±5 pp: 12.8 and 11.2. Almost all the risk sits in churn. Find the point where the decision flips: at 9.5% profit is zero. So instead of three neat columns "bad, medium, good" the committee gets one phrase: "the decision holds while churn is below 9.5%; it is 6% now and we check monthly".
+
+## When it does not fit
+- The decision is the same under all sensible conditions.
+- The main unknown is a yes-or-no event, not a quantity.
+- There are not even rough limits: collect data first.
+
+## Quality criteria
+- Limits are backed by data or the past.
+- It is shown which quantity matters most.
+- The value that flips the decision is found.
+- An action is written for the bad case.
+
 ## Questions that could change the decision
 - At what value of the deciding driver does the initiative stop paying back (the break-even scenario)?
 - What is cheaper: narrowing the range with validation or accepting the risk with a stop criterion?
 - Does driver correlation change the picture (CAC grows together with scale, not independently)?
 
-## Related cards
+## Related maps
 [[M-traction-model]] — the growth model and hypothesis layers; [[M-model-validation]] — the model auto-check;
 [[M-forecasting-product]] — forecasting; [[M-risks]] — the scenario risk register;
 [[M-cannibalization]] — increment with flows; [[M-ab-testing]] — narrowing the driver range.
+
+## Sources
+- [Scenario Planning: A Tool for Strategic Thinking — MIT Sloan Management Review](https://sloanreview.mit.edu/article/scenario-planning-a-tool-for-strategic-thinking/)
+- [Forecasting: Principles and Practice (Hyndman, Athanasopoulos)](https://otexts.com/fpp3/)
+
+Links opened and checked on 31.12.2026.

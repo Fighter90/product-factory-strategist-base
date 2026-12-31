@@ -109,6 +109,22 @@ Kano answers "what type of influence" (necessary / performance / bonus / unneces
 - Relying on marketing tracking for interface decisions: product methods are needed for that ([[M-usability-testing]]).
 - No action plan: a brand health report without owners.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Before the campaign 32% of 500 respondents recognised the brand, after it 36% of 500. Plus 4 points, but the margin of the difference is 1.96 × √(0.32 × 0.68 / 500 + 0.36 × 0.64 / 500) ≈ 5.9 points. Growth is not proven, and "the campaign worked" cannot be written. To see 4 points you need about 2,200 answers per wave. That costs more than a campaign in two cities, so the question changes: compare brand searches in cities with and without ads. Awareness stays a yearly metric, not a way to report for a month.
+
+## When it does not fit
+- Only a handful know the brand: measure the flow of requests.
+- There is a single wave and nothing to compare with.
+- Questions are written so that the answer pleases.
+
+## Quality criteria
+- Sample size is chosen for the expected shift.
+- Questions and their order are the same in every wave.
+- It is known whom the survey missed.
+- Awareness is linked to at least one behaviour metric.
+
 ## Questions that can change the decision
 - Which decision will be made on the results: the communication budget, positioning, the feature set, entry into a category?
 - Is comparison with competitors and dynamics needed (hence tracking), or a one-off choice?
@@ -119,3 +135,10 @@ Kano answers "what type of influence" (necessary / performance / bonus / unneces
 
 ## Related maps
 [[M-research-types]], [[M-quant-methods]], [[M-loyalty-metrics]], [[M-audience-research]], [[M-usp]], [[M-competitors]], [[M-product-communication]], [[M-product-metrics]], [[M-pmf-scaling]], [[M-market-sizing]]
+
+## Sources
+- [Brand awareness — Wikipedia](https://en.wikipedia.org/wiki/Brand_awareness)
+- [MaxDiff — Wikipedia](https://en.wikipedia.org/wiki/MaxDiff)
+- [Writing Survey Questions — Pew Research Center](https://www.pewresearch.org/writing-survey-questions/)
+
+Links opened and checked on 31.12.2026.

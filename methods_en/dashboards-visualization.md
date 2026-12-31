@@ -11,7 +11,7 @@ related: [M-product-metrics, M-sql-for-pm, M-ab-testing, M-traction-model, M-qua
 
 # Visualization and dashboards for a PM
 
-## When to use
+## When to apply
 You need to speed up decisions and the search for hypotheses on metrics, assemble a dashboard from which the team understands within a minute "are we OK or not," or check an existing dashboard/chart for typical mistakes. Visualization is not decoration but a way to think faster: a table of a thousand rows hides an anomaly, a chart shows it in seconds.
 
 ## Core idea
@@ -111,6 +111,22 @@ Checklist: the Intro is filled in · Hero answers "are we OK?" in 5 seconds · o
 - No annotations — the team ties the drop to a feature when it was an incident or a campaign.
 - The dashboard is not refreshed (the freshness date is not visible), and decisions are made on stale data.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Daily sign-ups average 1,200 with a usual deviation of 60. The alert is set at three deviations: 1,200 − 180 = 1,020. Today it is 1,110, or minus 1.5 deviations, which happens every other week, so no alert. The old threshold of "minus 5%" (1,140) would have fired several times a month and people stopped reading it long ago. Weekends average 700 and get their own line, otherwise every Saturday is an "incident". The first screen keeps one main metric, its four drivers and the update time; the other 23 charts moved to a second page and were asked about twice in a month.
+
+## When it does not fit
+- A one-off question: a query answers it faster.
+- The data has not been checked: a neat chart will cement the error.
+- Nobody acts on the reading.
+
+## Quality criteria
+- Every chart makes clear what action follows from a deviation.
+- The alert threshold is computed from history.
+- The metric definition and update time are shown.
+- Axes are not cropped to make growth look larger.
+
 ## Questions that can change the decision
 - Which decision should this dashboard speed up, and who is its consumer?
 - Is "are we OK or not" readable in 5 seconds from the top block, without explanations?
@@ -118,5 +134,11 @@ Checklist: the Intro is filled in · Hero answers "are we OK?" in 5 seconds · o
 - Do the axes, sorting, and palette distort the perception of the size of the changes?
 - Is the data fresh at the moment of the decision, and is the last-updated date visible?
 
-## Related cards
+## Related maps
 [[M-product-metrics]], [[M-sql-for-pm]], [[M-ab-testing]], [[M-traction-model]], [[M-quant-methods]]
+
+## Sources
+- [NIST/SEMATECH e-Handbook of Statistical Methods](https://www.itl.nist.gov/div898/handbook/)
+- [Service Level Objectives — Google SRE Book](https://sre.google/sre-book/service-level-objectives/)
+
+Links opened and checked on 31.12.2026.

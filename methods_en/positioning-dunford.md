@@ -36,5 +36,35 @@ You are launching a product or entering a new segment; the product is "good, but
 - A new category requires budget and time to educate the market; without a strong distribution resource, the hybrid frame is usually the better bet.
 - Fitting into a hyped category without your own unique attributes is a guaranteed failure: the category is derived from strengths, not the other way around.
 
+## Procedure in detail
+1. Gather 8–10 happy customers and ask what they would do if the product disappeared.
+2. List differences from those alternatives and keep only the provable ones.
+3. For each ask "so what" until you reach money, time or peace of mind.
+4. Describe who values this result most: size, situation, trigger.
+5. Choose a category where the difference is visible without explanation.
+6. Test the phrase on five people: let them retell what it is, for whom and why not a spreadsheet.
+
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A time-tracking program. Start with the alternative: what do customers do without us? Seven of ten keep a spreadsheet. How we beat it: hours come from the calendar by themselves. What it gives: a client invoice in 10 minutes instead of two hours at month end. Who cares most: studios of 5–15 people billing by the hour. The category is not "time tracking" (twenty competitors and a price of 200) but "hourly invoices for studios". A price of 1,200 looks fitting at once, because it stands next to two hours of a manager, not someone's 200 tool.
+
+## When it does not fit
+- There are no happy customers yet: nothing to rest on.
+- You need ad copy and the market place is clear.
+- The product is about to change its purpose.
+
+## Quality criteria
+- The alternative is named in customers' words.
+- The difference is proven, not claimed.
+- The customer who values it most is described.
+- The category helps to understand price and purpose.
+
 ## Links
 Feeds `M-usp` (value proposition and messaging wording) and the market/channels in `M-lean-canvas`; testing the wording — through `M-solution-design` (experiments on the segment and the message).
+
+## Sources
+- [A Quickstart Guide to Positioning - April Dunford](https://www.aprildunford.com/post/a-quickstart-guide-to-positioning)
+- [Value Proposition Canvas – Download the Official Template](https://www.strategyzer.com/library/the-value-proposition-canvas)
+
+Links opened and checked on 31.12.2026.

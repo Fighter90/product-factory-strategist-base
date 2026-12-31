@@ -72,6 +72,22 @@ Writing rules: write short and simple; one idea per sentence; do not write about
 - Approvals "at the last moment"; never clarified in advance who is against.
 - A post-mortem without causes and actions, or with a search for the guilty.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+The price goes from 500 to 650 for 12,000 subscribers. The first letter: "We are happy to announce an improved pricing policy". Seven people read it: six did not understand the price would rise, one did and got angry at "happy". The second: "From 1 March the subscription will cost 650. Until 1 June you keep 500. Music licences got more expensive, here is the list. You can cancel here". Sent to 1,000 people, 3.1% cancelled, against 2.4% in a group without the letter. The 0.7 pp difference is the price of honesty; it went into the model and the rest were sent the letter.
+
+## When it does not fit
+- There is nothing to say: the product has not changed.
+- A message is meant to cover a breakage that needs repair.
+- The decision is not made but the letter is being written.
+
+## Quality criteria
+- The first sentence says what changes and for whom.
+- What to do and by when is stated.
+- The text was checked by retelling.
+- The result is compared with a group that got no message.
+
 ## Questions that could change the decision
 - Which exact decision is needed and who makes it? Are we asking for something outside the audience's authority?
 - Which 1–2 numbers will the board see and remember, and are they confirmed?
@@ -81,3 +97,9 @@ Writing rules: write short and simple; one idea per sentence; do not write about
 
 ## Related maps
 [[M-roadmap]], [[M-decision-daci]], [[M-pmf-scaling]], [[M-mvp-pilots]], [[M-traction-model]], [[M-risks]], [[M-team]], [[M-goals-drivers-bets]], [[M-success-metrics]], [[M-product-metrics]]
+
+## Sources
+- [Tone of voice — GOV.UK content guidance](https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/tone-of-voice/)
+- [A Quickstart Guide to Positioning - April Dunford](https://www.aprildunford.com/post/a-quickstart-guide-to-positioning)
+
+Links opened and checked on 31.12.2026.

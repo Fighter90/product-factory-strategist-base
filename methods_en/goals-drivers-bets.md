@@ -118,6 +118,22 @@ The pain pyramid: blocking > significant > irritation > wish list. Work with the
 - A "pretty focus" by fashion; a bet without confirmed pain ("it seems it will help"); "the user is always right" (they request a solution instead of describing the problem); socially desirable answers instead of behavior.
 - A static portfolio without review; scoring Impact without data; every initiative "high impact, low effort" (poor scoring).
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+The goal is plus 12 million of revenue in a year. Three bets bring 5, 4 and 6 million if they work, with team-estimated probabilities of 0.6, 0.5 and 0.3. The plain sum of 15 million looks comfortable, while the expected value is 3 + 2 + 1.8 = 6.8 million, a little over half the goal. So either the goal is honestly lowered, bets are added, or probability is raised by a cheap check. Checking the first bet for 300,000 in two weeks raised confidence to 0.8 and added 1 million. The 4 million gap stays visible in the document instead of hiding behind the word "ambitious".
+
+## When it does not fit
+- The horizon is under a quarter and there is one task: a plan is enough.
+- The goal came with a fixed list of work.
+- The baseline is unknown: measure first.
+
+## Quality criteria
+- The sum of expected effects is compared with the goal.
+- Every bet has an exit condition.
+- The driver is measurable and linked to the goal by a calculation.
+- The team can name what it gave up.
+
 ## Questions that can change the decision
 - Which funnel bottleneck is the biggest and in which segment does it show?
 - What happens without intervention: what will the metric equal after the period under inertia?
@@ -129,3 +145,9 @@ The pain pyramid: blocking > significant > irritation > wish list. Work with the
 
 ## Related maps
 [[M-strategy-growth]], [[M-customers]], [[M-competitors]], [[M-success-metrics]], [[M-outcome-roadmap]], [[M-risks]], [[M-jtbd]], [[M-problem-design]], [[M-solution-design]], [[M-mvp-pilots]], [[M-brief-hypotheses]], [[M-quant-methods]]
+
+## Sources
+- [Google re:Work - Guides: Set goals with OKRs](https://rework.withgoogle.com/intl/en/guides/set-goals-with-okrs)
+- [North Star Playbook - Amplitude — Amplitude](https://amplitude.com/books/north-star)
+
+Links opened and checked on 31.12.2026.

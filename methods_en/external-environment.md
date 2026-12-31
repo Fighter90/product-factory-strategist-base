@@ -108,6 +108,22 @@ Another example: apparel — 170,000 downloads/month × 12 × 1% × 1 order × 5
 - **A factor without a decision and without a source**: the trend is described in words, but the register has neither a link nor a concrete action — it does not affect the strategy.
 - **No "research conclusions"**: factors are listed, but nothing says whether there are more opportunities or threats, which are the main ones, and what that means for the product.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A medicine delivery service. Of twenty external factors we keep those that change the decision within a year. The law on remote sale of prescription medicines: by our estimate medium probability, high impact, since without it about 40% of the range is available. Interest rates: low impact, there is no debt, crossed out. Courier shortage: pay grew 25%, delivery went from 200 to 230, and at 50,000 orders that is 1.5 million a month. The result is not a six-letter table but two lines: what we check monthly and which event changes the plan.
+
+## When it does not fit
+- The decision covers two weeks: the environment will not change in time.
+- The list is needed "to make the report complete".
+- The team cannot influence it and will not change the plan.
+
+## Quality criteria
+- Every factor is tied to a decision or crossed out.
+- Facts are dated and have a primary source.
+- Probability estimates are marked as estimates.
+- The main factors have a signal and an action decided in advance.
+
 ## Questions that can change the decision
 - Will the market sustain goal B (in money and people): is SOM ≥ the target with headroom?
 - Which priority trend is regulatory, with a hard date? It can change the timeline and budget.
@@ -118,3 +134,9 @@ Another example: apparel — 170,000 downloads/month × 12 × 1% × 1 order × 5
 
 ## Related maps
 [[M-strategy-growth]], [[M-customers]], [[M-competitors]], [[M-market-sizing]], [[M-risks]], [[M-source-criticism]], [[M-research-types]], [[M-traction-model]]
+
+## Sources
+- [PESTLE analysis — CIPD](https://www.cipd.org/uk/knowledge/factsheets/pestle-analysis-factsheet/)
+- [Shell Scenarios — Shell Global](https://www.shell.com/news-and-insights/scenarios.html)
+
+Links opened and checked on 31.12.2026.

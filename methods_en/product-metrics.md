@@ -123,7 +123,7 @@ Link to goal (tree): ___   Counter-metrics and thresholds: ___   Data status: fa
 ```
 Conclusion checklist: p.p. and % not mixed · identical periods and cohorts · numerator and denominator from one system · segment specified · seasonality accounted for · the effect is not a consequence of a promo/subsidy · significance/sample size stated · counter-metrics did not deteriorate.
 
-## Common mistakes
+## Typical mistakes
 - A metric "for a pretty chart" not tied to the business goal; dozens of metrics without hierarchy.
 - No passport: teams compute differently; events were renamed — the funnel "reset to zero".
 - Hospital-wide average instead of cohorts/segments; overall CAC without channels.
@@ -133,6 +133,22 @@ Conclusion checklist: p.p. and % not mixed · identical periods and cohorts · n
 - Not defining the counter-metric and threshold in advance; showing an honest chart only if it looks nice.
 - Accepting a correlation (in a tree arrow) as causality without verification.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+"Activity grew by 30%": monthly actives went from 10,000 to 13,000. The metric passport clarifies: active means "opened the app", including by tapping an ad notification. By "made an entry" actives went from 4,100 to 4,000. The growth came from mailing. A guardrail stands next to it: 6% switched notifications off against 2% a month earlier. The first metric says "mail more", the second and third say "mail less". One word in the definition reversed the decision, so the passport is written before the chart.
+
+## When it does not fit
+- A talk with five customers closes the question.
+- The metric will be used to punish: people will game it.
+- No action follows from the number.
+
+## Quality criteria
+- There is a definition, formula, source and owner.
+- A guardrail stands next to the main metric.
+- The metric reflects value to a person, not a tap.
+- It is written what we do on a rise and on a fall.
+
 ## Questions that can change the decision
 - How exactly is the metric defined in this project's data (event, window, deduplication), and do all teams count it the same way?
 - Which period and which cohort underlie the number? Is there seasonality/a promo?
@@ -140,5 +156,12 @@ Conclusion checklist: p.p. and % not mixed · identical periods and cohorts · n
 - Which counter-metrics and thresholds are needed so growth is not bought at the cost of loyalty or economics?
 - Is the data sufficient (sample size, length of history) for a conclusion about significance?
 
-## Related cards
+## Related maps
 [[M-success-metrics]], [[M-loyalty-metrics]], [[M-unit-economics]], [[M-traction-model]], [[M-quant-methods]], [[M-cjm]], [[M-mvp-pilots]], [[M-pmf-scaling]], [[M-solution-design]], [[M-product-context]], [[M-goals-drivers-bets]], [[M-ab-testing]], [[M-basic-statistics-pm]], [[M-sql-for-pm]], [[M-dashboards-visualization]], [[M-forecasting-product]]
+
+## Sources
+- [Measuring the User Experience on a Large Scale: User-Centered Metrics for Web Applications](https://research.google/pubs/measuring-the-user-experience-on-a-large-scale-user-centered-metrics-for-web-applications/)
+- [North Star Playbook - Amplitude — Amplitude](https://amplitude.com/books/north-star)
+- [16 Startup Metrics — Andreessen Horowitz](https://a16z.com/16-startup-metrics/)
+
+Links opened and checked on 31.12.2026.

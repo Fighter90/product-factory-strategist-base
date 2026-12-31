@@ -11,7 +11,7 @@ related: [M-usability-testing, M-ux-frameworks, M-ux-heuristics, M-cjm, M-design
 
 # Prototyping for UX testing: fidelity levels and hypothesis checks
 
-## When to use
+## When to apply
 When you need to check whether users understand the path and whether the interface solves their
 task — before development: a design dispute is cheaper to settle with a prototype than with a
 release; preparation for a usability test; verifying the to-be CJM ([[M-cjm]]; defending a
@@ -95,7 +95,7 @@ from low to high levels, never the other way around.
 - The test runs on 5–8 users of the target segment; behavior is recorded, not opinions.
 - The loop is closed: findings led to fixes and a re-test of the critical steps; exit by the target task-completion rate.
 
-## Common mistakes
+## Typical mistakes
 | Mistake | Outcome | Right move |
 |---|---|---|
 | Polishing the mock-up instead of testing | Time goes to beauty, the hypothesis is untested | Fidelity by hypothesis, not ambition |
@@ -107,6 +107,16 @@ from low to high levels, never the other way around.
 | Skipping dogfooding | User sessions wasted on internal bugs | 1–2 colleague passes before the test |
 | A prototype without version/date | Iterations incomparable, conclusions mixed | Version it like code ([[M-ux-backlog]]) |
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+You need to know whether people understand the order of steps in an application. A detailed mock-up takes five days, a paper one three hours. Paper is enough for the order question: of six people four started with the wrong step, the sheets were swapped right in the session, and the next two got through. Paper does not close the question of trust in a payment page; that needs a near-real look. In total three hours of paper and one screen for a day instead of a week. Every sheet states at the bottom which question it tests; sheets without a question are not drawn.
+
+## When it does not fit
+- You are checking speed, load or links with other systems.
+- The solution is proven, it is time to build.
+- The mock-up is wanted by management "for beauty".
+
 ## Questions that can change the decision
 - Which hypothesis does this prototype test, and which user behavior measures it?
 - What is the minimum sufficient fidelity — are we building clickable where paper would do?
@@ -116,3 +126,9 @@ from low to high levels, never the other way around.
 
 ## Related maps
 [[M-usability-testing]], [[M-ux-frameworks]], [[M-ux-heuristics]], [[M-cjm]], [[M-design-thinking]], [[M-genai-prototyping]], [[M-mvp-pilots]], [[M-solution-design]], [[M-guerrilla-research]], [[M-ux-backlog]], [[M-dogfooding]]
+
+## Sources
+- [UX Prototypes: Low Fidelity vs. High Fidelity — NN/G](https://www.nngroup.com/articles/ux-prototype-hi-lo-fidelity/)
+- [Why You Only Need to Test with 5 Users — NN/G](https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/)
+
+Links opened and checked on 31.12.2026.

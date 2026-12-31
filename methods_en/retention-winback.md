@@ -76,12 +76,35 @@ the win-back budget is not taken away from channels with better CAC without a ca
   long-term.
 - Average churn across the base: first-year payers and veterans leave differently; compute by cohort.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+5,000 subscribers left. A letter with a 300 discount brought back 250, or 5%. In the control group without a letter 3.6% returned, so the letter added 1.4 pp, 70 people. They will bring 1,200 each, 84,000. But all 250 who returned got the discount, 75,000: what remains is 9,000, almost nothing. Separately, 900 had left because of a card failure: a link "update your card" without a discount was enough, and 27%, or 243 people, returned. The cheapest people to win back are those who never meant to leave.
+
+## When it does not fit
+- The reason for leaving is not fixed: the person will return and leave again.
+- There is no consent for letters.
+- Newcomers leave without getting value: fix the first days.
+
+## Quality criteria
+- There is a group that received nothing.
+- Returns above it and the discount cost for everyone are calculated.
+- The offer depends on the reason for leaving.
+- It is checked whether returners stayed after two or three months.
+
 ## Questions that could change the decision
 - What share of churn is actually involuntary (a fast win without product work)?
 - Will the save offer cost more margin than it saves in subscriptions?
 - Do churned users have a "natural" return cycle (seasonality, events) to lean on?
 
-## Related cards
+## Related maps
 [[M-retention-curves]] — curves and cohorts; [[M-product-metrics]] — the retention metrics tree;
 [[M-loyalty-metrics]] — NPS/CSAT as early signals; [[M-pricing-ladder]] — downgrade instead of cancellation;
 [[M-ab-testing]] — validating the mechanics; [[M-cannibalization]] — discount cannibalization.
+
+## Sources
+- [Subscription lifecycle — Google Play Billing](https://developer.android.com/google/play/billing/lifecycle/subscriptions)
+- [Enable billing grace period for auto-renewable subscriptions - Manage subscriptions - App Store Connect - Help](https://developer.apple.com/help/app-store-connect/manage-subscriptions/enable-billing-grace-period-for-auto-renewable-subscriptions/)
+- [SaaS Metrics 2.0 - A Guide to Measuring and Improving what Matters - For Entrepreneurs](https://www.forentrepreneurs.com/saas-metrics-2/)
+
+Links opened and checked on 31.12.2026.

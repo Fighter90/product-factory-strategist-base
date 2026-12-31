@@ -76,6 +76,22 @@ The "PMF proven" checklist (from the notes): high NPS/CSAT for 2 quarters · ret
 - Applying the benchmarks (LTV/CAC ≥ 3, NPS ≥ 70) without checking whether they fit the industry and the model.
 - Surveying users who have not experienced the core value, or surveying the same people several times.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+We asked 120 active users what would happen if the product disappeared. "Very disappointed" was chosen by 36, or 30% against a guide of 40%. On average it is too early. By role: among 45 designers 24 said so (53%), among the other 75 only 12 (16%). Market fit exists, but for one group. Retention confirms it: 41% of designers remain after six months and the curve has flattened, others are at 9% and falling. Scale only to designers: ads, examples, prices. Money spent on "everyone else" would only speed up their departure.
+
+## When it does not fit
+- Fewer than forty active users: talk, do not count.
+- Scaling is an order and conclusions are not wanted.
+- Demand rests on a one-off discount.
+
+## Quality criteria
+- Active users were asked, not everyone registered.
+- The result is shown by group.
+- Answers are confirmed by retention.
+- There is a condition that stops growth.
+
 ## Questions that could change the decision
 - What is the share of "very disappointed" in the target segment versus the whole base? Is it not averaged away?
 - Do the metrics hold for ≥ 2 quarters, and is there seasonality/promotions that explain the growth?
@@ -85,3 +101,9 @@ The "PMF proven" checklist (from the notes): high NPS/CSAT for 2 quarters · ret
 
 ## Related maps
 [[M-traction-model]], [[M-unit-economics]], [[M-loyalty-metrics]], [[M-product-metrics]], [[M-mvp-pilots]], [[M-jtbd]], [[M-roadmap]], [[M-risks]], [[M-product-context]], [[M-product-communication]], [[M-strategy-growth]], [[M-monetization]]
+
+## Sources
+- [How Superhuman Built an Engine to Find Product Market Fit](https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/)
+- [What is good retention - by Lenny Rachitsky](https://www.lennysnewsletter.com/p/what-is-good-retention-issue-29)
+
+Links opened and checked on 31.12.2026.

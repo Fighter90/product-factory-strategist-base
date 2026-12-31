@@ -98,7 +98,7 @@ Example: the tech team — adopt another vertical's payments experience and set 
 - [ ] Agreements fixed with an owner and a deadline
 - [ ] A revision date and rituals planned
 
-## Common mistakes
+## Typical mistakes
 - "There are no risks" or "everything is average" — no focus and no trust.
 - Risks without assessment and without plan B; risks written but not updated.
 - Treating mitigation as mandatory: some risks are cheaper to accept.
@@ -108,6 +108,22 @@ Example: the tech team — adopt another vertical's payments experience and set 
 - Requesting resources without a reserve; stakeholders learn of the risk when it materializes.
 - A list of only internal risks (legal, market, fraud forgotten).
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+The risk "the map supplier delays the contract": the team puts probability at 0.3 and the loss at 4 million, expected 1.2 million. The measure is a backup supplier for 300,000; probability falls to 0.1 and the expected loss to 0.4 million. The gain is 0.8 − 0.3 = 0.5 million, take it. The risk "not enough analysts": 0.5 × 0.2 = 0.1 million, the measure costs 0.25, so accept it and record that. Of 23 lines in the register four remained, with an owner and a signal. For the first the signal is: no signed contract by 15 February.
+
+## When it does not fit
+- The decision can be undone in a day.
+- The register is for an inspection, not for work.
+- The event has already happened: it is a task, not a risk.
+
+## Quality criteria
+- A risk is written as an event with a consequence, not the word "deadlines".
+- The cost of a measure is compared with what it saves.
+- Main risks have an owner, a signal and a date.
+- Consciously accepted risks are recorded.
+
 ## Questions that can change the decision
 - Which risk is in the red zone, and is the pilot cheap enough to test it before major investment?
 - Which strategy assumption, if false, kills the whole bet (pre-mortem: "in a year the bet failed — why")?
@@ -116,5 +132,11 @@ Example: the tech team — adopt another vertical's payments experience and set 
 - Who decides on switching to plan B, and within what time?
 - Which risks depend on stakeholders with whom there are no agreements?
 
-## Related cards
+## Related maps
 [[M-strategy-growth]], [[M-external-environment]], [[M-goals-drivers-bets]], [[M-outcome-roadmap]], [[M-team]], [[M-decision-daci]], [[M-mvp-pilots]], [[M-landscapes]], [[M-unit-economics]]
+
+## Sources
+- [How to Run Pre-Mortem Exercises [Templates Included] — Atlassian](https://www.atlassian.com/team-playbook/plays/pre-mortem)
+- [AI Risk Management Framework — NIST](https://www.nist.gov/itl/ai-risk-management-framework)
+
+Links opened and checked on 31.12.2026.

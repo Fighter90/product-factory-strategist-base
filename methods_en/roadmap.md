@@ -58,7 +58,7 @@ Data status: fact | hypothesis | forecast
 ```
 Checklist: linked to the strategy · priorities are clear · milestones, timelines, owners visible · success is measurable · dependencies and risks accounted for · a revision process exists · the format suits the audience · not overloaded · respects capacity · any new hire understands the direction in ~3 minutes.
 
-## Common mistakes
+## Typical mistakes
 - No link to the strategy: the roadmap is a "wish list".
 - Unrealistic timelines (10 releases in a quarter for 3 people); ignoring capacity and seasonality.
 - Over-detail: hundreds of tasks, quickly goes stale. Solution: levels of abstraction (leadership — initiatives, the team — tasks).
@@ -69,6 +69,22 @@ Checklist: linked to the strategy · priorities are clear · milestones, timelin
 - Launching "everything at once" without phasing and without an entry point/channel for the user.
 - Validating a solution hypothesis in parallel for a problem not yet confirmed.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+A team of 100 person-weeks a quarter has a wish list of 170. First take off the mandatory: law 20, support 25, leaving 55. Three wishes fit: 25, 18 and 10, a total of 53. Two weeks of slack is too little, since past quarters spent 15% on surprises. Remove the third item, slack becomes 12 weeks. The page has three columns: now, next, later, and "later" has no dates. A separate "not doing" list proved the most read: sales stopped promising export to a third-party system.
+
+## When it does not fit
+- The plan covers two weeks: a board is enough.
+- The direction is not chosen: a plan will cement a random list.
+- You need contractual commitments with exact dates.
+
+## Quality criteria
+- Work is matched against team capacity and slack.
+- Mandatory work is separated from chosen work.
+- There is a list of what we do not do.
+- Dependencies and the next review date are stated.
+
 ## Questions that can change the decision
 - What is the real capacity of the teams, and which external teams are critical for the path?
 - Which milestones are "go/no-go" points, and by which threshold values?
@@ -76,5 +92,11 @@ Checklist: linked to the strategy · priorities are clear · milestones, timelin
 - Which stakeholders must approve the forks so the decision does not collapse later?
 - Are there urgent leadership "drop-ins", and how are they built in (what exactly do they displace, what is the cost of delay)?
 
-## Related cards
+## Related maps
 [[M-outcome-roadmap]], [[M-goals-drivers-bets]], [[M-problem-design]], [[M-solution-design]], [[M-mvp-pilots]], [[M-pmf-scaling]], [[M-risks]], [[M-product-communication]], [[M-delivery]], [[M-team]], [[M-decision-daci]]
+
+## Sources
+- [Product Roadmaps — SVPG](https://www.svpg.com/product-roadmaps/)
+- [Extended Guidance - WSJF - Scaled Agile Framework](https://framework.scaledagile.com/wsjf/)
+
+Links opened and checked on 31.12.2026.

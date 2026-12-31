@@ -11,7 +11,7 @@ related: [M-hypothesis-testing, M-source-criticism, M-brief-hypotheses, M-ab-tes
 
 # Evidence design — how much and which data a decision needs
 
-## When to use
+## When to apply
 Before an expensive or irreversible decision: decide in advance what evidence it will rest on, how much is enough, and of what quality. Also — when a research result is "on the edge" and you need to know whether you can decide on it. This card answers "how much data is enough", not "how to collect data" (methods — [[M-hypothesis-testing]]).
 
 ## Core idea
@@ -79,6 +79,16 @@ Fix in advance: the metric threshold (what counts as success), sample size/MDE (
 - Confirmatory search: the study design cannot produce a refutation.
 - Confidence not named: the decision document does not show what the conclusion rests on and how much to trust it.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+The claim: "a discount will bring back those who left". Levels of support: a manager's opinion, five interviews, last campaign's data, a test. The decision costs 3 million, so opinion is not enough, and a three-month test is too much. Last campaign: of 2,000 who got the discount 160 returned (8%). Without a comparison this means nothing. A similar group without the letter: 110 of 2,000 returned (5.5%). The difference is 2.5 pp or 50 people, at 1,500 each 75,000 of revenue. The evidence is of medium strength because the groups are not random, but it was enough not to spend 3 million.
+
+## When it does not fit
+- The decision is reversible and costs less than the check.
+- One database query settles the fact.
+- Evidence is being collected for a decision already made.
+
 ## Questions that can change the decision
 - What is the single cheapest observation that could refute the hypothesis — and has it been made?
 - If the strongest input in the set turned out to be wrong, would the decision change? If yes — the set is insufficient.
@@ -88,3 +98,9 @@ Fix in advance: the metric threshold (what counts as success), sample size/MDE (
 
 ## Related maps
 [[M-hypothesis-testing]], [[M-source-criticism]], [[M-brief-hypotheses]], [[M-ab-testing]], [[M-quant-methods]], [[M-in-depth-interviews]], [[M-b2b-validation]], [[M-six-pager]]
+
+## Sources
+- [GRADE — grading the strength of evidence](https://www.gradeworkinggroup.org/)
+- [SIFT (The Four Moves) – Hapgood](https://hapgood.us/2019/06/19/sift-the-four-moves/)
+
+Links opened and checked on 31.12.2026.

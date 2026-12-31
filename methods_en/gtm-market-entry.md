@@ -71,12 +71,34 @@ channel, one language, entry metrics (CR, CAC, churn, ARPU — local, not global
 - One market "for all of Europe": countries differ in payments, languages, and laws — "Europe" is not a market.
 - Legal conclusions from this card: the checklist names the questions; a consultant makes the decisions.
 
+## Worked example
+*Teaching example: the numbers are illustrative.*
+
+Entering a neighbouring country costs 6 million: translation, contracts, payments, support. A customer brings 300 of margin a month and stays 12 months, 3,600 in total; acquisition is 1,500, leaving 2,100. To recover the investment you need 6,000,000 / 2,100 ≈ 2,860 customers. At home it took 14 months to get that many with a known name. Before spending 6 million, check the shakiest part for 200,000: a local-language page, payment through an intermediary, 500 visits. If people pay less often than at home, postpone.
+
+## When it does not fit
+- The product does not retain customers at home yet.
+- Entry is wanted for the news, not for the market.
+- The law prohibits the service and this has not been checked.
+
+## Quality criteria
+- The number of customers that recovers the investment is calculated.
+- Law, payments, language and support are checked separately.
+- Local habits are confirmed by talks with residents.
+- There is an exit condition and its cost.
+
 ## Questions that could change the decision
 - Is the niche already taken by a local player who is cheaper and "one of their own"?
 - Does the country's CAC pay back at local conversion and VAT-inclusive prices?
 - In which country will data regulation not require local infrastructure (entry cost ×2)?
 
-## Related cards
+## Related maps
 [[M-gtm-launch]] — launch and channels; [[M-market-sizing]] — the size of the country's market;
 [[M-external-environment]] — PESTEL and the macro environment; [[M-unit-economics]] — the unit economics of
 the country; [[M-risks]] — the entry risk register.
+
+## Sources
+- [Porter's five forces analysis — Wikipedia](https://en.wikipedia.org/wiki/Porter%27s_five_forces_analysis)
+- [PESTLE analysis — CIPD](https://www.cipd.org/uk/knowledge/factsheets/pestle-analysis-factsheet/)
+
+Links opened and checked on 31.12.2026.
