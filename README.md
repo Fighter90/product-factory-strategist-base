@@ -54,3 +54,7 @@
 |---|---|
 | [product-factory-strategist](https://github.com/Fighter90/product-factory-strategist-agent) | Агент: CLI `pfs`, скиллы, субагенты, тесты |
 | [product-factory-strategist-site](https://github.com/Fighter90/product-factory-strategist-site) | Лендинг и демо strategyproduct.ru |
+
+## Лицензия
+
+[MIT](LICENSE). Книги, статьи и отчёты из разделов «Источники» принадлежат их авторам.
